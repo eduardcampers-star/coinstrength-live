@@ -5155,10 +5155,90 @@
       "spot_return_pct": -0.248036,
       "leveraged_return_pct": -0.744109,
       "gross_pnl_usd": -0.037205
+    },
+    {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 64.388,
+      "entry_time": "2026-11-29T23:36:13.965469+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-11-29T23:31:00+00:00",
+      "market_confirm_time": "2026-11-29T23:35:00+00:00",
+      "market_momentum_2_4_pct": 0.140523,
+      "move60_rank": 1,
+      "move60_pct": 1.276201,
+      "basket_id": "V05B:2026-11-29T23:36:13.958088+00:00:FET,HBAR,HYPE,PEPE"
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 3.4485e-06,
+      "entry_time": "2026-11-29T23:36:13.965502+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-11-29T23:31:00+00:00",
+      "market_confirm_time": "2026-11-29T23:35:00+00:00",
+      "market_momentum_2_4_pct": 0.140523,
+      "move60_rank": 2,
+      "move60_pct": 0.972409,
+      "basket_id": "V05B:2026-11-29T23:36:13.958088+00:00:FET,HBAR,HYPE,PEPE"
+    },
+    {
+      "coin": "HBAR",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.05178,
+      "entry_time": "2026-11-29T23:36:13.965509+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-11-29T23:31:00+00:00",
+      "market_confirm_time": "2026-11-29T23:35:00+00:00",
+      "market_momentum_2_4_pct": 0.140523,
+      "move60_rank": 3,
+      "move60_pct": 0.915287,
+      "basket_id": "V05B:2026-11-29T23:36:13.958088+00:00:FET,HBAR,HYPE,PEPE"
+    },
+    {
+      "coin": "FET",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.12291,
+      "entry_time": "2026-11-29T23:36:13.965515+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-11-29T23:31:00+00:00",
+      "market_confirm_time": "2026-11-29T23:35:00+00:00",
+      "market_momentum_2_4_pct": 0.140523,
+      "move60_rank": 4,
+      "move60_pct": 0.889035,
+      "basket_id": "V05B:2026-11-29T23:36:13.958088+00:00:FET,HBAR,HYPE,PEPE"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-11-29T23:31:00+00:00",
     "breadth_prev": {
       "green": 26,
@@ -5170,9 +5250,44 @@
       "red": 1,
       "flat": 1
     },
-    "created_at": "2026-11-29T23:32:13.517199+00:00"
+    "created_at": "2026-11-29T23:32:13.517199+00:00",
+    "confirm_time": "2026-11-29T23:35:00+00:00",
+    "market_momentum_2_4_pct": 0.140523,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "HYPE",
+        "move60_pct": 1.276201
+      },
+      {
+        "rank": 2,
+        "coin": "PEPE",
+        "move60_pct": 0.972409
+      },
+      {
+        "rank": 3,
+        "coin": "HBAR",
+        "move60_pct": 0.915287
+      },
+      {
+        "rank": 4,
+        "coin": "FET",
+        "move60_pct": 0.889035
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-11-29T23:36:13.958088+00:00",
+    "basket_id": "V05B:2026-11-29T23:36:13.958088+00:00:FET,HBAR,HYPE,PEPE",
+    "entry_time": "2026-11-29T23:36:13.965542+00:00",
+    "opened_coins": [
+      "HYPE",
+      "PEPE",
+      "HBAR",
+      "FET"
+    ]
   },
-  "last_market_breadth_green": 2,
+  "last_market_breadth_green": 15,
   "market_burst_locked": false,
   "pending_events": []
 }
