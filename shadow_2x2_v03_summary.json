@@ -1,41 +1,15 @@
 {
-  "generated_at": "2026-11-29T13:26:01.850435+00:00",
+  "generated_at": "2026-11-29T13:31:01.673210+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 24.6138,
-  "open_pnl_eur": 0.0195,
-  "paper_equity_gross_eur": 44.6333,
-  "open_count": 5,
-  "closed_count": 801,
+  "realized_gross_eur": 25.0218,
+  "open_pnl_eur": -0.036,
+  "paper_equity_gross_eur": 44.9858,
+  "open_count": 3,
+  "closed_count": 803,
   "last_selection_hour": "2026-11-29T14",
   "latest_timestamp": "2026-11-29T14:15:01+01:00",
   "open_legs": [
-    {
-      "coin": "HYPE",
-      "direction": "LONG",
-      "entry_eur": 57.04439784848209,
-      "current_eur": 57.594658862264495,
-      "spot_return_pct": 0.9646,
-      "leveraged_return_pct": 2.8939,
-      "open_pnl_eur": 0.1447,
-      "roll_active": false,
-      "hard_sl_usdt": 60.69484,
-      "roll_activation_usdt": 63.51058,
-      "roll_stop_usdt": null
-    },
-    {
-      "coin": "NEAR",
-      "direction": "LONG",
-      "entry_eur": 2.6856254572055596,
-      "current_eur": 2.6696542893725996,
-      "spot_return_pct": -0.5947,
-      "leveraged_return_pct": -1.7841,
-      "open_pnl_eur": -0.0892,
-      "roll_active": false,
-      "hard_sl_usdt": 2.84889,
-      "roll_activation_usdt": 2.9810549999999996,
-      "roll_stop_usdt": null
-    },
     {
       "coin": "AVAX",
       "direction": "SHORT",
@@ -70,29 +44,13 @@
       "spot_return_pct": 0.9334,
       "leveraged_return_pct": 2.8003,
       "open_pnl_eur": 0.14,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 0.049392399999999996,
       "roll_activation_usdt": 0.051683799999999995,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 0.05187885
     }
   ],
   "closed_legs": [
-    {
-      "coin": "VET",
-      "direction": "LONG",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0000000000000027,
-      "leveraged_return_pct": -9.000000000000007,
-      "gross_pnl_eur": -0.45000000000000034
-    },
-    {
-      "coin": "DOGE",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.6317222125283684,
-      "leveraged_return_pct": 1.895166637585105,
-      "gross_pnl_eur": 0.09475833187925525
-    },
     {
       "coin": "PEPE",
       "direction": "SHORT",
@@ -126,12 +84,28 @@
       "gross_pnl_eur": -0.45000000000000034
     },
     {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.2919452790385533,
+      "leveraged_return_pct": 3.87583583711566,
+      "gross_pnl_eur": 0.193791791855783
+    },
+    {
       "coin": "XLM",
       "direction": "SHORT",
       "reason": "ROLLING_09",
       "spot_return_pct": 0.8361086194242926,
       "leveraged_return_pct": 2.508325858272878,
       "gross_pnl_eur": 0.1254162929136439
+    },
+    {
+      "coin": "NEAR",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.428192032686404,
+      "leveraged_return_pct": 4.284576098059212,
+      "gross_pnl_eur": 0.2142288049029606
     },
     {
       "coin": "WLD",
