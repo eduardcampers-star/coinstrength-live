@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 38.861116425337535,
+  "realized_gross_eur": 39.07021199902436,
   "legs": [
     {
       "coin": "FET",
@@ -15628,7 +15628,7 @@
     {
       "coin": "TRX",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.2774155359256898,
       "entry_time": "2026-11-26T09:08:09.223661+00:00",
       "entry_move_8h_pct": 0.42195483764628783,
@@ -15658,7 +15658,13 @@
         "ret_5m_pct": -0.08209641402864287,
         "ret_15m_pct": -0.13784502281007915,
         "ret_60m_pct": 0.12175057584731253
-      }
+      },
+      "exit_eur": 0.2735484452167551,
+      "exit_time": "2026-11-29T15:02:11.414326+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.39397,
+      "leveraged_return_pct": 4.181911,
+      "gross_pnl_eur": 0.209096
     },
     {
       "coin": "QNT",
@@ -16009,6 +16015,41 @@
         "ret_5m_pct": -0.09243043393656336,
         "ret_15m_pct": -0.26709401709400504,
         "ret_60m_pct": 0.6469002695417725
+      }
+    },
+    {
+      "coin": "SOL",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 65.74328030718594,
+      "entry_time": "2026-11-29T15:02:11.414724+00:00",
+      "entry_move_8h_pct": 1.8266779949022816,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 65.74328030718594,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 8,
+          "red": 9,
+          "flat": 10
+        },
+        "15m": {
+          "green": 2,
+          "red": 24,
+          "flat": 1
+        },
+        "60m": {
+          "green": 24,
+          "red": 2,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.05563282336579212,
+        "ret_15m_pct": -0.4019404019404149,
+        "ret_60m_pct": 0.36312849162012384
       }
     }
   ]

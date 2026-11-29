@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 61.78453720073734,
+  "realized_gross_eur": 61.993632774424164,
   "legs": [
     {
       "coin": "HBAR",
@@ -15247,7 +15247,7 @@
     {
       "coin": "TRX",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.2774155359256898,
       "entry_time": "2026-11-26T09:08:01.826749+00:00",
       "margin_eur": 5.0,
@@ -15276,7 +15276,13 @@
         "ret_5m_pct": -0.08209641402864287,
         "ret_15m_pct": -0.13784502281007915,
         "ret_60m_pct": 0.12175057584731253
-      }
+      },
+      "exit_eur": 0.2735484452167551,
+      "exit_time": "2026-11-29T15:02:02.568414+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.39397,
+      "leveraged_return_pct": 4.181911,
+      "gross_pnl_eur": 0.209096
     },
     {
       "coin": "MOODENG",
@@ -15858,6 +15864,40 @@
         "ret_5m_pct": -0.25284450063212116,
         "ret_15m_pct": -0.1687051876845258,
         "ret_60m_pct": 0.9381663113006367
+      }
+    },
+    {
+      "coin": "BTC",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 54764.12506856829,
+      "entry_time": "2026-11-29T15:02:02.568887+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 54764.12506856829,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 8,
+          "red": 9,
+          "flat": 10
+        },
+        "15m": {
+          "green": 2,
+          "red": 24,
+          "flat": 1
+        },
+        "60m": {
+          "green": 24,
+          "red": 2,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.02937068305194357,
+        "ret_15m_pct": -0.35877169346227866,
+        "ret_60m_pct": 0.5248912209929513
       }
     }
   ]
