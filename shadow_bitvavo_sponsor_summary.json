@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T13:58:02.302244+00:00",
+  "generated_at": "2026-11-30T14:03:02.574598+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-11-30T14:45:01+01:00",
-  "film_timestamp": "2026-11-30T13:57:01.563542+00:00",
+  "latest_timestamp": "2026-11-30T15:00:01+01:00",
+  "film_timestamp": "2026-11-30T14:02:01.383159+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
       "green": 0,
-      "red": 20,
-      "flat": 7
+      "red": 26,
+      "flat": 1
     },
     "breadth_15m": {
-      "green": 3,
-      "red": 21,
-      "flat": 3
+      "green": 0,
+      "red": 27,
+      "flat": 0
     },
     "breadth_60m": {
       "green": 0,
@@ -24,23 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 42.7759,
-  "open_pnl_eur": -0.3307,
-  "paper_equity_gross_eur": 62.4452,
+  "realized_gross_eur": 42.3259,
+  "open_pnl_eur": 0.1323,
+  "paper_equity_gross_eur": 62.4582,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 29.97,
-  "paper_equity_est_net_eur": 32.4752,
-  "open_count": 3,
-  "closed_count": 333,
+  "estimated_costs_eur": 30.06,
+  "paper_equity_est_net_eur": 32.3982,
+  "open_count": 2,
+  "closed_count": 334,
   "open_legs": [
     {
       "coin": "PEPE",
       "direction": "SHORT",
       "entry_eur": 3.189784356725146e-06,
-      "current_eur": 3.191655204034846e-06,
-      "spot_return_pct": -0.0587,
-      "leveraged_return_pct": -0.176,
-      "open_pnl_eur": -0.0088,
+      "current_eur": 3.1658719970658352e-06,
+      "spot_return_pct": 0.7497,
+      "leveraged_return_pct": 2.249,
+      "open_pnl_eur": 0.1124,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-11-30T00:23:01.828789+00:00",
@@ -68,47 +68,13 @@
       }
     },
     {
-      "coin": "FET",
-      "direction": "LONG",
-      "entry_eur": 0.11372369624885635,
-      "current_eur": 0.1108665749656121,
-      "spot_return_pct": -2.5123,
-      "leveraged_return_pct": -7.537,
-      "open_pnl_eur": -0.3769,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-11-30T07:53:01.756225+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 24,
-          "red": 1,
-          "flat": 2
-        },
-        "15m": {
-          "green": 23,
-          "red": 2,
-          "flat": 2
-        },
-        "60m": {
-          "green": 3,
-          "red": 21,
-          "flat": 3
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.24135156878519748,
-        "ret_15m_pct": 0.24135156878519748,
-        "ret_60m_pct": -0.0801924619085792
-      }
-    },
-    {
       "coin": "DOGE",
       "direction": "LONG",
       "entry_eur": 0.05300146412884334,
-      "current_eur": 0.05319578175149014,
-      "spot_return_pct": 0.3666,
-      "leveraged_return_pct": 1.0999,
-      "open_pnl_eur": 0.055,
+      "current_eur": 0.05307170364936732,
+      "spot_return_pct": 0.1325,
+      "leveraged_return_pct": 0.3976,
+      "open_pnl_eur": 0.0199,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-11-30T08:03:01.996350+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "FET",
-      "direction": "SHORT",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0,
-      "leveraged_return_pct": -9.0,
-      "gross_pnl_eur": -0.45,
-      "entry_time": "2026-11-27T02:48:03.167318+00:00",
-      "exit_time": "2026-11-27T06:48:02.171646+00:00"
-    },
     {
       "coin": "HYPE",
       "direction": "SHORT",
@@ -336,6 +292,16 @@
       "gross_pnl_eur": -0.45,
       "entry_time": "2026-11-30T04:48:02.447187+00:00",
       "exit_time": "2026-11-30T12:03:02.738662+00:00"
+    },
+    {
+      "coin": "FET",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45,
+      "entry_time": "2026-11-30T07:53:01.756225+00:00",
+      "exit_time": "2026-11-30T14:03:02.573275+00:00"
     }
   ]
 }
