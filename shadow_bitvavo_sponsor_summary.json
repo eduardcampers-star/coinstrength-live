@@ -1,80 +1,46 @@
 {
-  "generated_at": "2026-12-02T06:58:02.004623+00:00",
+  "generated_at": "2026-12-02T07:03:02.273971+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-02T07:45:01+01:00",
-  "film_timestamp": "2026-12-02T06:57:01.847395+00:00",
+  "latest_timestamp": "2026-12-02T08:00:01+01:00",
+  "film_timestamp": "2026-12-02T07:02:01.541527+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 16,
-      "red": 4,
-      "flat": 7
+      "green": 3,
+      "red": 14,
+      "flat": 10
     },
     "breadth_15m": {
-      "green": 9,
-      "red": 6,
-      "flat": 12
+      "green": 12,
+      "red": 4,
+      "flat": 11
     },
     "breadth_60m": {
-      "green": 13,
-      "red": 8,
-      "flat": 6
+      "green": 14,
+      "red": 10,
+      "flat": 3
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 43.72,
-  "open_pnl_eur": -0.4383,
-  "paper_equity_gross_eur": 63.2816,
+  "realized_gross_eur": 43.27,
+  "open_pnl_eur": 0.0231,
+  "paper_equity_gross_eur": 63.2931,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 30.78,
-  "paper_equity_est_net_eur": 32.5016,
-  "open_count": 3,
-  "closed_count": 342,
+  "estimated_costs_eur": 30.87,
+  "paper_equity_est_net_eur": 32.4231,
+  "open_count": 2,
+  "closed_count": 343,
   "open_legs": [
-    {
-      "coin": "QNT",
-      "direction": "SHORT",
-      "entry_eur": 131.84193637113782,
-      "current_eur": 135.62298850574714,
-      "spot_return_pct": -2.8679,
-      "leveraged_return_pct": -8.6036,
-      "open_pnl_eur": -0.4302,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-01T03:18:01.863965+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 1,
-          "red": 25,
-          "flat": 1
-        },
-        "15m": {
-          "green": 4,
-          "red": 21,
-          "flat": 2
-        },
-        "60m": {
-          "green": 26,
-          "red": 0,
-          "flat": 1
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": -0.5071205279610913,
-        "ret_15m_pct": -0.16729401923881726,
-        "ret_60m_pct": 1.6609880749574035
-      }
-    },
     {
       "coin": "DOT",
       "direction": "LONG",
       "entry_eur": 0.6118523971657311,
-      "current_eur": 0.6098390804597702,
-      "spot_return_pct": -0.3291,
-      "leveraged_return_pct": -0.9872,
-      "open_pnl_eur": -0.0494,
+      "current_eur": 0.60980320029428,
+      "spot_return_pct": -0.3349,
+      "leveraged_return_pct": -1.0048,
+      "open_pnl_eur": -0.0502,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-02T01:33:02.358111+00:00",
@@ -105,10 +71,10 @@
       "coin": "MOODENG",
       "direction": "LONG",
       "entry_eur": 0.026914580265095727,
-      "current_eur": 0.02698850574712644,
-      "spot_return_pct": 0.2747,
-      "leveraged_return_pct": 0.824,
-      "open_pnl_eur": 0.0412,
+      "current_eur": 0.027046165164612838,
+      "spot_return_pct": 0.4889,
+      "leveraged_return_pct": 1.4667,
+      "open_pnl_eur": 0.0733,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-02T02:03:01.850631+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "MOODENG",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.606836,
-      "leveraged_return_pct": 1.820508,
-      "gross_pnl_eur": 0.091025,
-      "entry_time": "2026-11-28T10:28:01.901592+00:00",
-      "exit_time": "2026-11-28T15:48:02.829193+00:00"
-    },
     {
       "coin": "LTC",
       "direction": "SHORT",
@@ -316,6 +272,16 @@
       "gross_pnl_eur": 0.369985,
       "entry_time": "2026-12-01T01:08:02.614087+00:00",
       "exit_time": "2026-12-01T05:18:03.225045+00:00"
+    },
+    {
+      "coin": "QNT",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45,
+      "entry_time": "2026-12-01T03:18:01.863965+00:00",
+      "exit_time": "2026-12-02T07:03:02.273214+00:00"
     },
     {
       "coin": "NEAR",
