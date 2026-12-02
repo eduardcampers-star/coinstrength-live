@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T04:44:02.383585+00:00",
+  "generated_at": "2026-12-02T04:49:02.859475+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-02T05:30:01+01:00",
-  "film_timestamp": "2026-12-02T04:42:01.469030+00:00",
+  "latest_timestamp": "2026-12-02T05:45:01+01:00",
+  "film_timestamp": "2026-12-02T04:47:01.165590+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 11,
-      "red": 4,
-      "flat": 12
+      "green": 5,
+      "red": 6,
+      "flat": 16
     },
     "breadth_15m": {
-      "green": 26,
+      "green": 21,
       "red": 1,
-      "flat": 0
+      "flat": 5
     },
     "breadth_60m": {
       "green": 27,
@@ -24,23 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 62.0311,
-  "open_pnl_eur": 0.53,
-  "paper_equity_gross_eur": 82.5611,
+  "realized_gross_eur": 62.3025,
+  "open_pnl_eur": 0.216,
+  "paper_equity_gross_eur": 82.5185,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 36.9,
-  "paper_equity_est_net_eur": 45.6611,
-  "open_count": 3,
-  "closed_count": 410,
+  "estimated_costs_eur": 36.99,
+  "paper_equity_est_net_eur": 45.5285,
+  "open_count": 2,
+  "closed_count": 411,
   "open_legs": [
     {
       "coin": "BTC",
       "direction": "SHORT",
       "entry_eur": 55481.98404694233,
-      "current_eur": 55262.18951241951,
-      "spot_return_pct": 0.3962,
-      "leveraged_return_pct": 1.1885,
-      "open_pnl_eur": 0.0594,
+      "current_eur": 55378.64434838591,
+      "spot_return_pct": 0.1863,
+      "leveraged_return_pct": 0.5588,
+      "open_pnl_eur": 0.0279,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-01T04:18:02.176320+00:00",
@@ -68,47 +68,13 @@
       }
     },
     {
-      "coin": "TAO",
-      "direction": "SHORT",
-      "entry_eur": 170.63237851194287,
-      "current_eur": 167.01931922723094,
-      "spot_return_pct": 2.1175,
-      "leveraged_return_pct": 6.3524,
-      "open_pnl_eur": 0.3176,
-      "roll_active": true,
-      "roll_stop_eur": 167.5445150009203,
-      "entry_time": "2026-12-01T09:53:02.233233+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 2,
-          "red": 23,
-          "flat": 2
-        },
-        "15m": {
-          "green": 1,
-          "red": 24,
-          "flat": 2
-        },
-        "60m": {
-          "green": 24,
-          "red": 2,
-          "flat": 1
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.06966773847802976,
-        "ret_15m_pct": 0.01606855918585559,
-        "ret_60m_pct": 1.5388798259923675
-      }
-    },
-    {
       "coin": "VET",
       "direction": "LONG",
       "entry_eur": 0.004215514861507316,
-      "current_eur": 0.004258509659613616,
-      "spot_return_pct": 1.0199,
-      "leveraged_return_pct": 3.0598,
-      "open_pnl_eur": 0.153,
+      "current_eur": 0.004268371194702475,
+      "spot_return_pct": 1.2539,
+      "leveraged_return_pct": 3.7616,
+      "open_pnl_eur": 0.1881,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-02T01:33:02.390434+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "VET",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 4.762397,
-      "leveraged_return_pct": 14.287191,
-      "gross_pnl_eur": 0.71436,
-      "entry_time": "2026-11-27T18:32:01.548154+00:00",
-      "exit_time": "2026-11-28T22:32:02.456813+00:00"
-    },
     {
       "coin": "WLD",
       "direction": "LONG",
@@ -326,6 +282,16 @@
       "gross_pnl_eur": 0.150583,
       "entry_time": "2026-12-01T03:18:01.896674+00:00",
       "exit_time": "2026-12-01T09:32:01.602160+00:00"
+    },
+    {
+      "coin": "TAO",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.809659,
+      "leveraged_return_pct": 5.428976,
+      "gross_pnl_eur": 0.271449,
+      "entry_time": "2026-12-01T09:53:02.233233+00:00",
+      "exit_time": "2026-12-02T04:47:02.028712+00:00"
     },
     {
       "coin": "WLD",
