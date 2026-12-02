@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 41.72301722809998,
+  "realized_gross_eur": 41.83854426875499,
   "legs": [
     {
       "coin": "FET",
@@ -16537,8 +16537,8 @@
       "margin_eur": 5.0,
       "leverage": 3.0,
       "roll_active": true,
-      "best_eur": 0.11262654150561384,
-      "roll_stop_eur": 0.11364018037916435,
+      "best_eur": 0.11249539933750459,
+      "roll_stop_eur": 0.11350785793154212,
       "entry_breadth": {
         "5m": {
           "green": 2,
@@ -16881,7 +16881,7 @@
     {
       "coin": "RENDER",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 1.175441826215022,
       "entry_time": "2026-12-02T02:03:10.127086+00:00",
       "entry_move_8h_pct": -2.7418126428027434,
@@ -16911,6 +16911,47 @@
         "ret_5m_pct": 0.0783085356304003,
         "ret_15m_pct": 0.31397174254317317,
         "ret_60m_pct": -0.07818608287724071
+      },
+      "exit_eur": 1.184494847258005,
+      "exit_time": "2026-12-02T15:17:09.627499+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.77018,
+      "leveraged_return_pct": 2.310541,
+      "gross_pnl_eur": 0.115527
+    },
+    {
+      "coin": "LTC",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 38.875598086124405,
+      "entry_time": "2026-12-02T15:17:09.627987+00:00",
+      "entry_move_8h_pct": -0.6817113305124578,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 38.875598086124405,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 24,
+          "flat": 3
+        },
+        "15m": {
+          "green": 0,
+          "red": 27,
+          "flat": 0
+        },
+        "60m": {
+          "green": 17,
+          "red": 8,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.25900635742877043,
+        "ret_15m_pct": -0.819480215406232,
+        "ret_60m_pct": -0.23551577955723824
       }
     }
   ]
