@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T14:34:13.580114+00:00",
+  "generated_at": "2026-12-03T14:39:13.440877+00:00",
   "strategy": "KRAKEN_V05_CANDIDATE_B",
-  "kraken_live_timestamp": "2026-12-03T14:34:13.567037+00:00",
-  "film_timestamp": "2026-12-03T14:34:08.221412+00:00",
+  "kraken_live_timestamp": "2026-12-03T14:39:12.816674+00:00",
+  "film_timestamp": "2026-12-03T14:39:08.092764+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
@@ -12,9 +12,9 @@
       "flat": 1
     },
     "breadth_15m": {
-      "green": 25,
+      "green": 26,
       "red": 1,
-      "flat": 1
+      "flat": 0
     },
     "breadth_60m": {
       "green": 27,
@@ -24,76 +24,19 @@
   },
   "opened_this_run": [],
   "start_pot_usd": 20.0,
-  "realized_gross_usd": -3.3911,
-  "open_pnl_usd": 0.4352,
-  "paper_equity_gross_usd": 17.0441,
-  "estimated_costs_usd": 2.6385,
-  "paper_equity_est_net_usd": 14.4056,
-  "open_count": 2,
-  "closed_count": 174,
-  "strategy_closed_count": 114,
+  "realized_gross_usd": -2.8096,
+  "open_pnl_usd": 0.0,
+  "paper_equity_gross_usd": 17.1904,
+  "estimated_costs_usd": 2.6386,
+  "paper_equity_est_net_usd": 14.5518,
+  "open_count": 0,
+  "closed_count": 176,
+  "strategy_closed_count": 116,
   "technical_closed_count": 60,
-  "strategy_win_count": 30,
-  "strategy_win_rate_pct": 26.31578947368421,
-  "open_legs": [
-    {
-      "coin": "HYPE",
-      "direction": "LONG",
-      "entry_usd": 61.371,
-      "current_usd": 62.855,
-      "spot_return_pct": 2.4181,
-      "leveraged_return_pct": 7.2542,
-      "open_pnl_usd": 0.3627,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-03T14:07:13.505267+00:00",
-      "entry_breadth": null,
-      "entry_move": null
-    },
-    {
-      "coin": "SOL",
-      "direction": "LONG",
-      "entry_usd": 66.18,
-      "current_usd": 66.5,
-      "spot_return_pct": 0.4835,
-      "leveraged_return_pct": 1.4506,
-      "open_pnl_usd": 0.0725,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-03T14:07:13.505281+00:00",
-      "entry_breadth": null,
-      "entry_move": null
-    }
-  ],
+  "strategy_win_count": 32,
+  "strategy_win_rate_pct": 27.586206896551722,
+  "open_legs": [],
   "closed_legs": [
-    {
-      "coin": "HYPE",
-      "direction": "LONG",
-      "reason": "EXIT4_MOMENTUM",
-      "spot_return_pct": 0.061386,
-      "leveraged_return_pct": 0.184159,
-      "gross_pnl_usd": 0.009208,
-      "fee_entry_usd": 0.0075,
-      "fee_exit_usd": 0.007504603977190121,
-      "net_pnl_usd": -0.005796649596949541,
-      "technical_close": false,
-      "entry_time": "2026-11-22T09:55:14.001427+00:00",
-      "exit_time": "2026-11-22T10:00:13.885419+00:00"
-    },
-    {
-      "coin": "TAO",
-      "direction": "LONG",
-      "reason": "EXIT4_MOMENTUM",
-      "spot_return_pct": -0.104015,
-      "leveraged_return_pct": -0.312045,
-      "gross_pnl_usd": -0.015602,
-      "fee_entry_usd": 0.0075,
-      "fee_exit_usd": 0.007492198876638236,
-      "net_pnl_usd": -0.030594445600166404,
-      "technical_close": false,
-      "entry_time": "2026-11-22T09:55:14.001434+00:00",
-      "exit_time": "2026-11-22T10:00:13.905340+00:00"
-    },
     {
       "coin": "SUI",
       "direction": "LONG",
@@ -333,6 +276,20 @@
       "exit_time": "2026-12-03T14:12:13.607602+00:00"
     },
     {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "reason": "TIME30",
+      "spot_return_pct": 3.151326,
+      "leveraged_return_pct": 9.453977,
+      "gross_pnl_usd": 0.472699,
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007736349415847875,
+      "net_pnl_usd": 0.457462482279902,
+      "technical_close": false,
+      "entry_time": "2026-12-03T14:07:13.505267+00:00",
+      "exit_time": "2026-12-03T14:37:13.669624+00:00"
+    },
+    {
       "coin": "PEPE",
       "direction": "LONG",
       "reason": "EXIT4_MOMENTUM",
@@ -345,6 +302,20 @@
       "technical_close": false,
       "entry_time": "2026-12-03T14:07:13.505275+00:00",
       "exit_time": "2026-12-03T14:12:13.625716+00:00"
+    },
+    {
+      "coin": "SOL",
+      "direction": "LONG",
+      "reason": "TIME30",
+      "spot_return_pct": 0.725295,
+      "leveraged_return_pct": 2.175884,
+      "gross_pnl_usd": 0.108794,
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007554397098821395,
+      "net_pnl_usd": 0.09373980054396745,
+      "technical_close": false,
+      "entry_time": "2026-12-03T14:07:13.505281+00:00",
+      "exit_time": "2026-12-03T14:37:13.684877+00:00"
     }
   ]
 }
