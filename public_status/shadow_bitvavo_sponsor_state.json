@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-26T06:23:47.342463+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 43.47807978262206,
+  "realized_gross_eur": 43.02807978262206,
   "legs": [
     {
       "coin": "SUI",
@@ -14292,9 +14292,9 @@
       "entry_time": "2026-12-03T19:08:03.165774+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 0.0462497690744504,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 0.04703112014036384,
+      "roll_stop_eur": 0.04660784005910057,
       "entry_breadth": {
         "5m": {
           "green": 24,
@@ -14321,7 +14321,7 @@
     {
       "coin": "NEAR",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 3.11928300840802,
       "entry_time": "2026-12-03T21:08:02.231158+00:00",
       "margin_eur": 5.0,
@@ -14350,7 +14350,13 @@
         "ret_5m_pct": -0.35419126328217754,
         "ret_15m_pct": 1.1384062312762122,
         "ret_60m_pct": 4.004929143561298
-      }
+      },
+      "exit_eur": 3.2128614986602604,
+      "exit_time": "2026-12-03T21:33:02.083620+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     }
   ]
 }
