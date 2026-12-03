@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 69.57171389311422,
+  "realized_gross_eur": 70.8334206565306,
   "legs": [
     {
       "coin": "HBAR",
@@ -17207,7 +17207,7 @@
     {
       "coin": "VET",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.004213104149339247,
       "entry_time": "2026-12-03T14:48:01.744606+00:00",
       "margin_eur": 5.0,
@@ -17236,7 +17236,13 @@
         "ret_5m_pct": -1.9548218940052098,
         "ret_15m_pct": -1.2685914260717412,
         "ret_60m_pct": 2.2192028985507317
-      }
+      },
+      "exit_eur": 0.004013830317577548,
+      "exit_time": "2026-12-03T20:17:02.000467+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 4.729858,
+      "leveraged_return_pct": 14.189573,
+      "gross_pnl_eur": 0.709479
     },
     {
       "coin": "PEPE",
@@ -17321,7 +17327,7 @@
     {
       "coin": "NEAR",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 3.1219422136065726,
       "entry_time": "2026-12-03T19:18:02.714331+00:00",
       "margin_eur": 5.0,
@@ -17350,12 +17356,18 @@
         "ret_5m_pct": -0.32438808611029435,
         "ret_15m_pct": -0.41249263406011316,
         "ret_60m_pct": 0.5653079440642639
-      }
+      },
+      "exit_eur": 3.0440511589251082,
+      "exit_time": "2026-12-03T20:17:02.000644+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 2.494955,
+      "leveraged_return_pct": 7.484865,
+      "gross_pnl_eur": 0.374243
     },
     {
       "coin": "DOT",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.5922643773654573,
       "entry_time": "2026-12-03T19:19:02.249487+00:00",
       "margin_eur": 5.0,
@@ -17384,7 +17396,13 @@
         "ret_5m_pct": -0.10930668332290727,
         "ret_15m_pct": -0.6831237385499067,
         "ret_60m_pct": 0.42386185243328267
-      }
+      },
+      "exit_eur": 0.5852367716317295,
+      "exit_time": "2026-12-03T20:17:02.000724+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.186566,
+      "leveraged_return_pct": 3.559697,
+      "gross_pnl_eur": 0.177985
     },
     {
       "coin": "XRP",
@@ -17394,9 +17412,9 @@
       "entry_time": "2026-12-03T19:48:02.490600+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 0.7786907949404488,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 0.7974133949191685,
+      "roll_stop_eur": 0.790236674364896,
       "entry_breadth": {
         "5m": {
           "green": 27,
