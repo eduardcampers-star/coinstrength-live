@@ -1,30 +1,28 @@
 {
-  "generated_at": "2026-12-03T07:19:04.475043+00:00",
+  "generated_at": "2026-12-03T07:24:02.104148+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-03T08:15:01+01:00",
-  "film_timestamp": "2026-12-03T07:17:01.439722+00:00",
+  "film_timestamp": "2026-12-03T07:22:02.114924+00:00",
   "trigger": {
-    "direction": "SHORT",
-    "target_legs": 5,
+    "direction": null,
+    "target_legs": 0,
     "breadth_5m": {
       "green": 0,
-      "red": 25,
-      "flat": 2
+      "red": 26,
+      "flat": 1
     },
     "breadth_15m": {
-      "green": 1,
-      "red": 24,
+      "green": 3,
+      "red": 22,
       "flat": 2
     },
     "breadth_60m": {
-      "green": 23,
-      "red": 3,
-      "flat": 1
+      "green": 3,
+      "red": 24,
+      "flat": 0
     }
   },
-  "opened_this_run": [
-    "BTC"
-  ],
+  "opened_this_run": [],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 64.2453,
   "open_pnl_eur": 0.0,
@@ -32,7 +30,7 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 37.8,
   "paper_equity_est_net_eur": 46.4453,
-  "open_count": 2,
+  "open_count": 4,
   "closed_count": 420,
   "open_legs": [
     {
@@ -101,6 +99,74 @@
         "ret_5m_pct": -0.3427592116537981,
         "ret_15m_pct": -0.6650240245201111,
         "ret_60m_pct": 0.30612625179018416
+      }
+    },
+    {
+      "coin": "LINK",
+      "direction": "SHORT",
+      "entry_eur": 7.97029246240428,
+      "current_eur": 7.97029246240428,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-03T07:20:02.231718+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 25,
+          "flat": 2
+        },
+        "15m": {
+          "green": 1,
+          "red": 24,
+          "flat": 2
+        },
+        "60m": {
+          "green": 23,
+          "red": 3,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.18509949097640366,
+        "ret_15m_pct": -0.4384952688668342,
+        "ret_60m_pct": 0.30225528946756786
+      }
+    },
+    {
+      "coin": "SHIB",
+      "direction": "SHORT",
+      "entry_eur": 3.244764277147338e-06,
+      "current_eur": 3.244764277147338e-06,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-03T07:21:02.207565+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 25,
+          "flat": 2
+        },
+        "15m": {
+          "green": 1,
+          "red": 24,
+          "flat": 2
+        },
+        "60m": {
+          "green": 23,
+          "red": 3,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.2272081794944536,
+        "ret_15m_pct": -0.48158640226628746,
+        "ret_60m_pct": 0.14253135689852314
       }
     }
   ],
