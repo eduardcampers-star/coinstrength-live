@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T21:21:01.650352+00:00",
+  "generated_at": "2026-12-03T21:26:01.983897+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 28.6792,
-  "open_pnl_eur": -0.3367,
-  "paper_equity_gross_eur": 48.3424,
-  "open_count": 5,
-  "closed_count": 868,
+  "realized_gross_eur": 28.4916,
+  "open_pnl_eur": -0.0173,
+  "paper_equity_gross_eur": 48.4743,
+  "open_count": 3,
+  "closed_count": 870,
   "last_selection_hour": "2026-12-03T22",
   "latest_timestamp": "2026-12-03T22:15:01+01:00",
   "open_legs": [
@@ -18,23 +18,10 @@
       "spot_return_pct": -0.0474,
       "leveraged_return_pct": -0.1422,
       "open_pnl_eur": -0.0071,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 66.08609999999999,
       "roll_activation_usdt": 69.15194999999999,
-      "roll_stop_usdt": null
-    },
-    {
-      "coin": "AVAX",
-      "direction": "SHORT",
-      "entry_eur": 5.600701819189215,
-      "current_eur": 5.702410640066501,
-      "spot_return_pct": -1.7836,
-      "leveraged_return_pct": -5.3508,
-      "open_pnl_eur": -0.2675,
-      "roll_active": false,
-      "hard_sl_usdt": 6.246950000000001,
-      "roll_activation_usdt": 5.974025,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 69.16189
     },
     {
       "coin": "NEAR",
@@ -44,23 +31,10 @@
       "spot_return_pct": 0.1407,
       "leveraged_return_pct": 0.4221,
       "open_pnl_eur": 0.0211,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 3.27472,
       "roll_activation_usdt": 3.4266399999999995,
-      "roll_stop_usdt": null
-    },
-    {
-      "coin": "PEPE",
-      "direction": "LONG",
-      "entry_eur": 3.0483230157996858e-06,
-      "current_eur": 3.03777593054401e-06,
-      "spot_return_pct": -0.346,
-      "leveraged_return_pct": -1.038,
-      "open_pnl_eur": -0.0519,
-      "roll_active": false,
-      "hard_sl_usdt": 3.200224e-06,
-      "roll_activation_usdt": 3.348688e-06,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 3.4823739999999996
     },
     {
       "coin": "WLD",
@@ -70,29 +44,13 @@
       "spot_return_pct": -0.2086,
       "leveraged_return_pct": -0.6257,
       "open_pnl_eur": -0.0313,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 0.22601000000000002,
       "roll_activation_usdt": 0.23649499999999998,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 0.23734449999999999
     }
   ],
   "closed_legs": [
-    {
-      "coin": "SOL",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.63479859090212,
-      "leveraged_return_pct": 4.90439577270636,
-      "gross_pnl_eur": 0.245219788635318
-    },
-    {
-      "coin": "BCH",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.9680694186688052,
-      "leveraged_return_pct": 5.904208256006416,
-      "gross_pnl_eur": 0.2952104128003208
-    },
     {
       "coin": "RENDER",
       "direction": "LONG",
@@ -172,6 +130,22 @@
       "spot_return_pct": -3.000000000000011,
       "leveraged_return_pct": -9.000000000000034,
       "gross_pnl_eur": -0.45000000000000173
+    },
+    {
+      "coin": "AVAX",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.000000000000008,
+      "leveraged_return_pct": -9.000000000000025,
+      "gross_pnl_eur": -0.4500000000000013
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.7493149854510115,
+      "leveraged_return_pct": 5.2479449563530345,
+      "gross_pnl_eur": 0.2623972478176517
     }
   ]
 }
