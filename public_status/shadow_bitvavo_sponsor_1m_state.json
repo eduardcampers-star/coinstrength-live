@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 72.55312964126819,
+  "realized_gross_eur": 72.72918937151867,
   "legs": [
     {
       "coin": "HBAR",
@@ -18167,7 +18167,7 @@
     {
       "coin": "XRP",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.7181734317343172,
       "entry_time": "2026-12-04T19:03:02.380482+00:00",
       "margin_eur": 5.0,
@@ -18196,7 +18196,13 @@
         "ret_5m_pct": -0.1540832049306773,
         "ret_15m_pct": -0.7403625223385224,
         "ret_60m_pct": 0.11587485515642815
-      }
+      },
+      "exit_eur": 0.7097440036900368,
+      "exit_time": "2026-12-04T21:02:02.256004+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.173732,
+      "leveraged_return_pct": 3.521195,
+      "gross_pnl_eur": 0.17606
     },
     {
       "coin": "NEAR",
@@ -18206,9 +18212,9 @@
       "entry_time": "2026-12-04T20:38:02.611658+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 2.901291512915129,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 2.991973429283144,
+      "roll_stop_eur": 2.9650456684195956,
       "entry_breadth": {
         "5m": {
           "green": 27,
@@ -18241,8 +18247,8 @@
       "margin_eur": 5.0,
       "leverage": 3.0,
       "roll_active": true,
-      "best_eur": 0.5607123085440118,
-      "roll_stop_eur": 0.5556658977671156,
+      "best_eur": 0.5670264784574223,
+      "roll_stop_eur": 0.5619232401513055,
       "entry_breadth": {
         "5m": {
           "green": 27,
