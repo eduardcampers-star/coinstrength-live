@@ -5523,10 +5523,90 @@
       "spot_return_pct": -0.990379,
       "leveraged_return_pct": -2.971138,
       "gross_pnl_usd": -0.148557
+    },
+    {
+      "coin": "UNI",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 4.32,
+      "entry_time": "2026-12-04T10:26:13.625157+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-04T10:21:00+00:00",
+      "market_confirm_time": "2026-12-04T10:25:00+00:00",
+      "market_momentum_2_4_pct": 0.451427,
+      "move60_rank": 1,
+      "move60_pct": 1.795417,
+      "basket_id": "V05B:2026-12-04T10:26:13.617935+00:00:BCH,ETH,HYPE,UNI"
+    },
+    {
+      "coin": "ETH",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 1580.5,
+      "entry_time": "2026-12-04T10:26:13.625177+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-04T10:21:00+00:00",
+      "market_confirm_time": "2026-12-04T10:25:00+00:00",
+      "market_momentum_2_4_pct": 0.451427,
+      "move60_rank": 2,
+      "move60_pct": 1.629065,
+      "basket_id": "V05B:2026-12-04T10:26:13.617935+00:00:BCH,ETH,HYPE,UNI"
+    },
+    {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 63.397,
+      "entry_time": "2026-12-04T10:26:13.625185+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-04T10:21:00+00:00",
+      "market_confirm_time": "2026-12-04T10:25:00+00:00",
+      "market_momentum_2_4_pct": 0.451427,
+      "move60_rank": 3,
+      "move60_pct": 1.611294,
+      "basket_id": "V05B:2026-12-04T10:26:13.617935+00:00:BCH,ETH,HYPE,UNI"
+    },
+    {
+      "coin": "BCH",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 202.43,
+      "entry_time": "2026-12-04T10:26:13.625191+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-04T10:21:00+00:00",
+      "market_confirm_time": "2026-12-04T10:25:00+00:00",
+      "market_momentum_2_4_pct": 0.451427,
+      "move60_rank": 4,
+      "move60_pct": 1.361672,
+      "basket_id": "V05B:2026-12-04T10:26:13.617935+00:00:BCH,ETH,HYPE,UNI"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-12-04T10:21:00+00:00",
     "breadth_prev": {
       "green": 25,
@@ -5538,9 +5618,44 @@
       "red": 1,
       "flat": 2
     },
-    "created_at": "2026-12-04T10:22:13.206106+00:00"
+    "created_at": "2026-12-04T10:22:13.206106+00:00",
+    "confirm_time": "2026-12-04T10:25:00+00:00",
+    "market_momentum_2_4_pct": 0.451427,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "UNI",
+        "move60_pct": 1.795417
+      },
+      {
+        "rank": 2,
+        "coin": "ETH",
+        "move60_pct": 1.629065
+      },
+      {
+        "rank": 3,
+        "coin": "HYPE",
+        "move60_pct": 1.611294
+      },
+      {
+        "rank": 4,
+        "coin": "BCH",
+        "move60_pct": 1.361672
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-12-04T10:26:13.617935+00:00",
+    "basket_id": "V05B:2026-12-04T10:26:13.617935+00:00:BCH,ETH,HYPE,UNI",
+    "entry_time": "2026-12-04T10:26:13.625207+00:00",
+    "opened_coins": [
+      "UNI",
+      "ETH",
+      "HYPE",
+      "BCH"
+    ]
   },
-  "last_market_breadth_green": 1,
+  "last_market_breadth_green": 7,
   "market_burst_locked": false,
   "pending_events": []
 }
