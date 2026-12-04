@@ -2,8 +2,8 @@
   "strategy": "EARLY_KRAKEN_PAPER_V1",
   "mode": "RESEARCH_PAPER",
   "created_at": "2026-10-14T18:24:17.972527+00:00",
-  "realized_pnl_usd": -0.4358516000000332,
-  "total_fees_usd": 5.758584931500004,
+  "realized_pnl_usd": -0.2771516000000318,
+  "total_fees_usd": 5.774158681500004,
   "max_positions": 4,
   "target_margin_usd": 5.0,
   "min_margin_usd": 4.0,
@@ -9022,14 +9022,19 @@
       "margin_usd": 5.1333,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": 0.1863,
+      "unrealized_gross_pnl_usd": 0.15869999999999998,
       "coin": "BTC",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_time": "2026-12-04T08:35:51.184012+00:00",
       "roll_active": true,
-      "current_exit_price_usd": 51954.0,
+      "current_exit_price_usd": 51862.0,
       "best_exit_price_usd": 52398.0,
-      "roll_stop_usd": 51926.418
+      "roll_stop_usd": 51926.418,
+      "exit_time": "2026-12-04T12:56:51.954656+00:00",
+      "exit_reason": "ROLLING_09",
+      "exit_price": 51862.0,
+      "gross_pnl_usd": 0.1587000000000014,
+      "net_pnl_usd": 0.1432207500000014
     },
     {
       "direction": "SHORT",
@@ -9041,12 +9046,12 @@
       "margin_usd": 5.002736666666666,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": -0.24088999999999888,
+      "unrealized_gross_pnl_usd": -0.21908999999999826,
       "coin": "ADA",
       "status": "OPEN",
       "entry_time": "2026-12-04T09:52:51.719853+00:00",
       "roll_active": false,
-      "current_exit_price_usd": 0.1399
+      "current_exit_price_usd": 0.1397
     },
     {
       "direction": "SHORT",
@@ -9058,18 +9063,35 @@
       "margin_usd": 4.9346,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": 0.3080000000000013,
+      "unrealized_gross_pnl_usd": 0.272800000000002,
       "coin": "SOL",
       "status": "OPEN",
       "entry_time": "2026-12-04T10:43:51.833713+00:00",
       "roll_active": true,
-      "current_exit_price_usd": 65.89,
-      "best_exit_price_usd": 65.89,
-      "roll_stop_usd": 66.48301
+      "current_exit_price_usd": 66.05,
+      "best_exit_price_usd": 65.72,
+      "roll_stop_usd": 66.31147999999999
+    },
+    {
+      "direction": "SHORT",
+      "quantity": 0.0003,
+      "entry_bid": 51963.0,
+      "entry_ask": 51964.0,
+      "entry_price": 51963.0,
+      "notional_usd": 15.5889,
+      "margin_usd": 5.1963,
+      "leverage": 3.0,
+      "fee_rate": 0.0005,
+      "unrealized_gross_pnl_usd": 0.011699999999999999,
+      "coin": "BTC",
+      "status": "OPEN",
+      "entry_time": "2026-12-04T12:57:51.307312+00:00",
+      "roll_active": false,
+      "current_exit_price_usd": 51924.0
     }
   ],
-  "closed_trades": 386,
+  "closed_trades": 387,
   "start_capital_usd": 25.0,
-  "last_paper_cycle_utc": "2026-12-04T12:54:51.301885+00:00",
-  "last_entry_film_minute": "2026-12-04T10:42:00+00:00"
+  "last_paper_cycle_utc": "2026-12-04T12:59:51.959629+00:00",
+  "last_entry_film_minute": "2026-12-04T12:56:00+00:00"
 }
