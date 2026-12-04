@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-04T06:48:02.142923+00:00",
+  "generated_at": "2026-12-04T06:53:01.842187+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-04T07:45:01+01:00",
-  "film_timestamp": "2026-12-04T06:47:01.355131+00:00",
+  "film_timestamp": "2026-12-04T06:52:02.080397+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 17,
-      "red": 1,
-      "flat": 9
+      "green": 0,
+      "red": 27,
+      "flat": 0
     },
     "breadth_15m": {
-      "green": 27,
-      "red": 0,
+      "green": 1,
+      "red": 26,
       "flat": 0
     },
     "breadth_60m": {
-      "green": 27,
-      "red": 0,
-      "flat": 0
+      "green": 21,
+      "red": 4,
+      "flat": 2
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "NEAR"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 44.0086,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 32.58,
   "paper_equity_est_net_eur": 31.4286,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 362,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "NEAR",
+      "direction": "SHORT",
+      "entry_eur": 3.0925549602808053,
+      "current_eur": 3.0925549602808053,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T06:53:01.841630+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 27,
+          "flat": 0
+        },
+        "15m": {
+          "green": 1,
+          "red": 26,
+          "flat": 0
+        },
+        "60m": {
+          "green": 21,
+          "red": 4,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -1.105467582910069,
+        "ret_15m_pct": 0.6384919428397584,
+        "ret_60m_pct": 1.007018614586519
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "NEAR",
