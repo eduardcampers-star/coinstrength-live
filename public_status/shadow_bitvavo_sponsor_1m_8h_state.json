@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 56.016684918598564,
+  "realized_gross_eur": 55.116684918598565,
   "legs": [
     {
       "coin": "FET",
@@ -18710,8 +18710,8 @@
       "margin_eur": 5.0,
       "leverage": 3.0,
       "roll_active": true,
-      "best_eur": 110.08496490579978,
-      "roll_stop_eur": 111.07572958995196,
+      "best_eur": 107.92198188204843,
+      "roll_stop_eur": 108.89327971898685,
       "entry_breadth": {
         "5m": {
           "green": 0,
@@ -18744,9 +18744,9 @@
       "entry_move_8h_pct": -4.861944777911164,
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 2.924624042808377,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 2.7278609724533185,
+      "roll_stop_eur": 2.752411721205398,
       "entry_breadth": {
         "5m": {
           "green": 0,
@@ -18773,7 +18773,7 @@
     {
       "coin": "TAO",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 146.83520944823766,
       "entry_time": "2026-12-04T22:13:11.149281+00:00",
       "entry_move_8h_pct": -5.873306914295862,
@@ -18803,12 +18803,18 @@
         "ret_5m_pct": 0.2074036829865955,
         "ret_15m_pct": 0.4409726596950936,
         "ret_60m_pct": -1.3244213392746729
-      }
+      },
+      "exit_eur": 142.43015316479054,
+      "exit_time": "2026-12-04T23:02:10.832970+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     },
     {
       "coin": "SHIB",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 2.9977855692932275e-06,
       "entry_time": "2026-12-04T22:14:10.226286+00:00",
       "entry_move_8h_pct": -5.689404934687959,
@@ -18838,7 +18844,13 @@
         "ret_5m_pct": 0.12338062924122095,
         "ret_15m_pct": 0.09250693802036469,
         "ret_60m_pct": -1.427269966595801
-      }
+      },
+      "exit_eur": 2.9078520022144305e-06,
+      "exit_time": "2026-12-04T23:02:10.833150+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     }
   ]
 }
