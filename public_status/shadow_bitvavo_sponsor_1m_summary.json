@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-04T18:59:02.606384+00:00",
+  "generated_at": "2026-12-04T19:04:02.359043+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-04T19:45:01+01:00",
-  "film_timestamp": "2026-12-04T18:57:02.071197+00:00",
+  "latest_timestamp": "2026-12-04T20:00:01+01:00",
+  "film_timestamp": "2026-12-04T19:02:02.053281+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 5,
     "breadth_5m": {
+      "green": 8,
+      "red": 12,
+      "flat": 7
+    },
+    "breadth_15m": {
       "green": 1,
       "red": 26,
       "flat": 0
     },
-    "breadth_15m": {
-      "green": 0,
-      "red": 27,
-      "flat": 0
-    },
     "breadth_60m": {
-      "green": 2,
-      "red": 25,
-      "flat": 0
+      "green": 19,
+      "red": 7,
+      "flat": 1
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 71.0137,
-  "open_pnl_eur": 1.5141,
-  "paper_equity_gross_eur": 92.5277,
+  "open_pnl_eur": 1.9271,
+  "paper_equity_gross_eur": 92.9408,
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 40.59,
-  "paper_equity_est_net_eur": 51.9377,
-  "open_count": 3,
+  "paper_equity_est_net_eur": 52.3508,
+  "open_count": 4,
   "closed_count": 451,
   "open_legs": [
     {
       "coin": "LINK",
       "direction": "SHORT",
       "entry_eur": 7.845656192236599,
-      "current_eur": 7.616718951836132,
-      "spot_return_pct": 2.918,
-      "leveraged_return_pct": 8.754,
-      "open_pnl_eur": 0.4377,
+      "current_eur": 7.556273062730628,
+      "spot_return_pct": 3.6885,
+      "leveraged_return_pct": 11.0654,
+      "open_pnl_eur": 0.5533,
       "roll_active": true,
-      "roll_stop_eur": 7.680836793062088,
+      "roll_stop_eur": 7.624279520295203,
       "entry_time": "2026-12-04T07:17:02.347957+00:00",
       "entry_breadth": {
         "5m": {
@@ -71,12 +71,12 @@
       "coin": "ONDO",
       "direction": "SHORT",
       "entry_eur": 0.236533308694447,
-      "current_eur": 0.2294703819892969,
-      "spot_return_pct": 2.986,
-      "leveraged_return_pct": 8.9581,
-      "open_pnl_eur": 0.4479,
+      "current_eur": 0.2276752767527675,
+      "spot_return_pct": 3.7449,
+      "leveraged_return_pct": 11.2348,
+      "open_pnl_eur": 0.5617,
       "roll_active": true,
-      "roll_stop_eur": 0.2305833563981917,
+      "roll_stop_eur": 0.22972435424354237,
       "entry_time": "2026-12-04T09:23:02.383636+00:00",
       "entry_breadth": {
         "5m": {
@@ -105,12 +105,12 @@
       "coin": "BTC",
       "direction": "SHORT",
       "entry_eur": 47746.877601998334,
-      "current_eur": 45746.44768407455,
-      "spot_return_pct": 4.1897,
-      "leveraged_return_pct": 12.569,
-      "open_pnl_eur": 0.6284,
+      "current_eur": 45161.900369003684,
+      "spot_return_pct": 5.4139,
+      "leveraged_return_pct": 16.2418,
+      "open_pnl_eur": 0.8121,
       "roll_active": true,
-      "roll_stop_eur": 46158.16571323122,
+      "roll_stop_eur": 45568.357472324715,
       "entry_time": "2026-12-04T10:48:02.050971+00:00",
       "entry_breadth": {
         "5m": {
@@ -133,6 +133,40 @@
         "ret_5m_pct": 0.030123467347142885,
         "ret_15m_pct": -0.09452804882071897,
         "ret_60m_pct": 1.6357963745507798
+      }
+    },
+    {
+      "coin": "XRP",
+      "direction": "SHORT",
+      "entry_eur": 0.7181734317343172,
+      "current_eur": 0.7181734317343172,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T19:03:02.380482+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 8,
+          "red": 12,
+          "flat": 7
+        },
+        "15m": {
+          "green": 1,
+          "red": 26,
+          "flat": 0
+        },
+        "60m": {
+          "green": 19,
+          "red": 7,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.1540832049306773,
+        "ret_15m_pct": -0.7403625223385224,
+        "ret_60m_pct": 0.11587485515642815
       }
     }
   ],
