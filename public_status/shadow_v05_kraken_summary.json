@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T23:39:13.915560+00:00",
+  "generated_at": "2026-12-04T23:44:13.771079+00:00",
   "strategy": "KRAKEN_V05_CANDIDATE_B",
-  "kraken_live_timestamp": "2026-12-04T23:39:13.883448+00:00",
-  "film_timestamp": "2026-12-04T23:39:09.088180+00:00",
+  "kraken_live_timestamp": "2026-12-04T23:44:13.120350+00:00",
+  "film_timestamp": "2026-12-04T23:44:08.383641+00:00",
   "trigger": {
     "direction": "LONG",
-    "target_legs": 2,
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 22,
-      "red": 4,
+      "green": 24,
+      "red": 2,
       "flat": 1
     },
     "breadth_15m": {
-      "green": 18,
-      "red": 5,
-      "flat": 4
+      "green": 26,
+      "red": 1,
+      "flat": 0
     },
     "breadth_60m": {
       "green": 0,
@@ -22,20 +22,82 @@
       "flat": 0
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "MOODENG",
+    "DOT",
+    "DOGE",
+    "WLD"
+  ],
   "start_pot_usd": 20.0,
   "realized_gross_usd": -3.7744,
-  "open_pnl_usd": 0.0,
-  "paper_equity_gross_usd": 16.2256,
-  "estimated_costs_usd": 2.7581,
-  "paper_equity_est_net_usd": 13.4675,
-  "open_count": 0,
+  "open_pnl_usd": -0.1419,
+  "paper_equity_gross_usd": 16.0837,
+  "estimated_costs_usd": 2.818,
+  "paper_equity_est_net_usd": 13.2657,
+  "open_count": 4,
   "closed_count": 184,
   "strategy_closed_count": 120,
   "technical_closed_count": 64,
   "strategy_win_count": 32,
   "strategy_win_rate_pct": 26.666666666666668,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "MOODENG",
+      "direction": "LONG",
+      "entry_usd": 0.02224,
+      "current_usd": 0.02213,
+      "spot_return_pct": -0.4946,
+      "leveraged_return_pct": -1.4838,
+      "open_pnl_usd": -0.0742,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T23:44:13.723912+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "DOT",
+      "direction": "LONG",
+      "entry_usd": 0.5059,
+      "current_usd": 0.5051,
+      "spot_return_pct": -0.1581,
+      "leveraged_return_pct": -0.4744,
+      "open_pnl_usd": -0.0237,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T23:44:13.723934+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "DOGE",
+      "direction": "LONG",
+      "entry_usd": 0.04738,
+      "current_usd": 0.04734,
+      "spot_return_pct": -0.0844,
+      "leveraged_return_pct": -0.2533,
+      "open_pnl_usd": -0.0127,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T23:44:13.723941+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "entry_usd": 0.1916,
+      "current_usd": 0.1912,
+      "spot_return_pct": -0.2088,
+      "leveraged_return_pct": -0.6263,
+      "open_pnl_usd": -0.0313,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-04T23:44:13.723947+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    }
+  ],
   "closed_legs": [
     {
       "coin": "PEPE",
