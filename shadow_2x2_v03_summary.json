@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T01:21:01.980667+00:00",
+  "generated_at": "2026-12-04T01:26:01.789549+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 29.9573,
-  "open_pnl_eur": 0.2438,
-  "paper_equity_gross_eur": 50.2011,
-  "open_count": 3,
-  "closed_count": 875,
+  "realized_gross_eur": 30.1562,
+  "open_pnl_eur": -0.0453,
+  "paper_equity_gross_eur": 50.1109,
+  "open_count": 2,
+  "closed_count": 876,
   "last_selection_hour": "2026-12-04T02",
   "latest_timestamp": "2026-12-04T02:15:01+01:00",
   "open_legs": [
@@ -35,30 +35,9 @@
       "hard_sl_usdt": 6.50342,
       "roll_activation_usdt": 6.21929,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "SUI",
-      "direction": "LONG",
-      "entry_eur": 0.6002400960384154,
-      "current_eur": 0.6118092773978931,
-      "spot_return_pct": 1.9274,
-      "leveraged_return_pct": 5.7823,
-      "open_pnl_eur": 0.2891,
-      "roll_active": true,
-      "hard_sl_usdt": 0.6305,
-      "roll_activation_usdt": 0.65975,
-      "roll_stop_usdt": 0.6586185999999999
     }
   ],
   "closed_legs": [
-    {
-      "coin": "HBAR",
-      "direction": "LONG",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0000000000000027,
-      "leveraged_return_pct": -9.000000000000007,
-      "gross_pnl_eur": -0.45000000000000034
-    },
     {
       "coin": "WLD",
       "direction": "SHORT",
@@ -146,6 +125,14 @@
       "spot_return_pct": 0.724571228561442,
       "leveraged_return_pct": 2.173713685684326,
       "gross_pnl_eur": 0.10868568428421631
+    },
+    {
+      "coin": "SUI",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.3259384615384562,
+      "leveraged_return_pct": 3.9778153846153685,
+      "gross_pnl_eur": 0.19889076923076843
     }
   ]
 }
