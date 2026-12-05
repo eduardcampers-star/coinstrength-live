@@ -2,7 +2,7 @@
   "strategy": "KRAKEN_V05_CANDIDATE_B",
   "created_at": "2026-10-10T17:08:41.058147+00:00",
   "start_pot_usd": 20.0,
-  "realized_gross_usd": -4.567046596156208,
+  "realized_gross_usd": -3.7388937839738983,
   "legs": [
     {
       "coin": "QNT",
@@ -6007,7 +6007,7 @@
     {
       "coin": "ETH",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 1280.3,
       "entry_time": "2026-12-05T13:31:14.076852+00:00",
       "margin_usd": 5.0,
@@ -6024,12 +6024,21 @@
       "move60_pct": -3.446459,
       "basket_id": "V05B:2026-12-05T13:31:14.068972+00:00:BCH,ETH,LINK,UNI",
       "momentum_2_4_pct": 0.376766,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007562680621729282,
+      "net_pnl_usd": 0.11029856283683408,
+      "exit_usd": 1291.0,
+      "exit_time": "2026-12-05T14:01:14.100393+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": 0.835742,
+      "leveraged_return_pct": 2.507225,
+      "gross_pnl_usd": 0.125361
     },
     {
       "coin": "BCH",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 152.08,
       "entry_time": "2026-12-05T13:31:14.076872+00:00",
       "margin_usd": 5.0,
@@ -6046,12 +6055,21 @@
       "move60_pct": -2.838595,
       "basket_id": "V05B:2026-12-05T13:31:14.068972+00:00:BCH,ETH,LINK,UNI",
       "momentum_2_4_pct": 0.18477,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.0076080023671751705,
+      "net_pnl_usd": 0.2008967319831652,
+      "exit_usd": 154.27,
+      "exit_time": "2026-12-05T14:01:14.119363+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": 1.440032,
+      "leveraged_return_pct": 4.320095,
+      "gross_pnl_usd": 0.216005
     },
     {
       "coin": "LINK",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 7.027,
       "entry_time": "2026-12-05T13:31:14.076879+00:00",
       "margin_usd": 5.0,
@@ -6068,12 +6086,21 @@
       "move60_pct": -1.97634,
       "basket_id": "V05B:2026-12-05T13:31:14.068972+00:00:BCH,ETH,LINK,UNI",
       "momentum_2_4_pct": 0.313972,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.0076056638679379545,
+      "net_pnl_usd": 0.1962220720079705,
+      "exit_usd": 7.126,
+      "exit_time": "2026-12-05T14:01:14.135377+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": 1.408852,
+      "leveraged_return_pct": 4.226555,
+      "gross_pnl_usd": 0.211328
     },
     {
       "coin": "UNI",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 3.594,
       "entry_time": "2026-12-05T13:31:14.076885+00:00",
       "margin_usd": 5.0,
@@ -6090,60 +6117,20 @@
       "move60_pct": -1.826111,
       "basket_id": "V05B:2026-12-05T13:31:14.068972+00:00:BCH,ETH,LINK,UNI",
       "momentum_2_4_pct": 0.39128,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007637729549248749,
+      "net_pnl_usd": 0.2603213689482491,
+      "exit_usd": 3.66,
+      "exit_time": "2026-12-05T14:01:14.152388+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": 1.836394,
+      "leveraged_return_pct": 5.509182,
+      "gross_pnl_usd": 0.275459
     }
   ],
-  "market_event": {
-    "status": "ACTIVE",
-    "go_time": "2026-12-05T13:26:00+00:00",
-    "breadth_prev": {
-      "green": 22,
-      "red": 0,
-      "flat": 5
-    },
-    "breadth_go": {
-      "green": 24,
-      "red": 1,
-      "flat": 2
-    },
-    "created_at": "2026-12-05T13:27:13.513518+00:00",
-    "confirm_time": "2026-12-05T13:30:00+00:00",
-    "market_momentum_2_4_pct": 0.226415,
-    "confirm_n": 27,
-    "top4": [
-      {
-        "rank": 1,
-        "coin": "ETH",
-        "move60_pct": -3.446459
-      },
-      {
-        "rank": 2,
-        "coin": "BCH",
-        "move60_pct": -2.838595
-      },
-      {
-        "rank": 3,
-        "coin": "LINK",
-        "move60_pct": -1.97634
-      },
-      {
-        "rank": 4,
-        "coin": "UNI",
-        "move60_pct": -1.826111
-      }
-    ],
-    "top4_locked": true,
-    "top4_lock_time": "2026-12-05T13:31:14.068972+00:00",
-    "basket_id": "V05B:2026-12-05T13:31:14.068972+00:00:BCH,ETH,LINK,UNI",
-    "entry_time": "2026-12-05T13:31:14.076900+00:00",
-    "opened_coins": [
-      "ETH",
-      "BCH",
-      "LINK",
-      "UNI"
-    ]
-  },
-  "last_market_breadth_green": 1,
+  "market_event": null,
+  "last_market_breadth_green": 4,
   "market_burst_locked": false,
   "pending_events": []
 }
