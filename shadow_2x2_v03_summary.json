@@ -1,28 +1,15 @@
 {
-  "generated_at": "2026-12-05T09:26:01.994822+00:00",
+  "generated_at": "2026-12-05T09:31:01.808167+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 32.3475,
-  "open_pnl_eur": -0.1735,
-  "paper_equity_gross_eur": 52.1739,
-  "open_count": 4,
-  "closed_count": 907,
+  "realized_gross_eur": 32.7144,
+  "open_pnl_eur": -0.2945,
+  "paper_equity_gross_eur": 52.4199,
+  "open_count": 2,
+  "closed_count": 909,
   "last_selection_hour": "2026-12-05T10",
   "latest_timestamp": "2026-12-05T10:15:01+01:00",
   "open_legs": [
-    {
-      "coin": "DOT",
-      "direction": "SHORT",
-      "entry_eur": 0.46762124711316394,
-      "current_eur": 0.46637061707836064,
-      "spot_return_pct": 0.2682,
-      "leveraged_return_pct": 0.8045,
-      "open_pnl_eur": 0.0402,
-      "roll_active": true,
-      "hard_sl_usdt": 0.521386,
-      "roll_activation_usdt": 0.49860699999999997,
-      "roll_stop_usdt": 0.501473
-    },
     {
       "coin": "VET",
       "direction": "SHORT",
@@ -35,19 +22,6 @@
       "hard_sl_usdt": 0.00381821,
       "roll_activation_usdt": 0.0036513949999999996,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "HYPE",
-      "direction": "SHORT",
-      "entry_eur": 54.498660012937805,
-      "current_eur": 54.206679618836155,
-      "spot_return_pct": 0.5386,
-      "leveraged_return_pct": 1.6159,
-      "open_pnl_eur": 0.0808,
-      "roll_active": true,
-      "hard_sl_usdt": 60.74219,
-      "roll_activation_usdt": 58.088405,
-      "roll_stop_usdt": 58.130508
     },
     {
       "coin": "SHIB",
@@ -64,22 +38,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "XRP",
-      "direction": "LONG",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0000000000000027,
-      "leveraged_return_pct": -9.000000000000007,
-      "gross_pnl_eur": -0.45000000000000034
-    },
-    {
-      "coin": "DOGE",
-      "direction": "LONG",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0000000000000027,
-      "leveraged_return_pct": -9.000000000000007,
-      "gross_pnl_eur": -0.45000000000000034
-    },
     {
       "coin": "ETH",
       "direction": "SHORT",
@@ -145,6 +103,14 @@
       "gross_pnl_eur": -0.45000000000000007
     },
     {
+      "coin": "DOT",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.9338206242591934,
+      "leveraged_return_pct": 2.80146187277758,
+      "gross_pnl_eur": 0.14007309363887901
+    },
+    {
       "coin": "SHIB",
       "direction": "SHORT",
       "reason": "HARD_SL",
@@ -159,6 +125,14 @@
       "spot_return_pct": 0.7768806327018485,
       "leveraged_return_pct": 2.3306418981055455,
       "gross_pnl_eur": 0.11653209490527727
+    },
+    {
+      "coin": "HYPE",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.5124429823817707,
+      "leveraged_return_pct": 4.537328947145312,
+      "gross_pnl_eur": 0.2268664473572656
     }
   ]
 }
