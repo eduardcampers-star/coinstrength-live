@@ -5883,10 +5883,90 @@
       "spot_return_pct": 0.582617,
       "leveraged_return_pct": 1.747852,
       "gross_pnl_usd": 0.087393
+    },
+    {
+      "coin": "ETH",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 1273.0,
+      "entry_time": "2026-12-05T13:03:13.693360+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T12:58:00+00:00",
+      "market_confirm_time": "2026-12-05T13:02:00+00:00",
+      "market_momentum_2_4_pct": 0.445848,
+      "move60_rank": 1,
+      "move60_pct": -6.998615,
+      "basket_id": "V05B:2026-12-05T13:03:13.685654+00:00:BCH,ETH,MOODENG,WLD"
+    },
+    {
+      "coin": "MOODENG",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.02213,
+      "entry_time": "2026-12-05T13:03:13.693381+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T12:58:00+00:00",
+      "market_confirm_time": "2026-12-05T13:02:00+00:00",
+      "market_momentum_2_4_pct": 0.445848,
+      "move60_rank": 2,
+      "move60_pct": -5.562687,
+      "basket_id": "V05B:2026-12-05T13:03:13.685654+00:00:BCH,ETH,MOODENG,WLD"
+    },
+    {
+      "coin": "BCH",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 152.42,
+      "entry_time": "2026-12-05T13:03:13.693389+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T12:58:00+00:00",
+      "market_confirm_time": "2026-12-05T13:02:00+00:00",
+      "market_momentum_2_4_pct": 0.445848,
+      "move60_rank": 3,
+      "move60_pct": -5.477921,
+      "basket_id": "V05B:2026-12-05T13:03:13.685654+00:00:BCH,ETH,MOODENG,WLD"
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.1794,
+      "entry_time": "2026-12-05T13:03:13.693394+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T12:58:00+00:00",
+      "market_confirm_time": "2026-12-05T13:02:00+00:00",
+      "market_momentum_2_4_pct": 0.445848,
+      "move60_rank": 4,
+      "move60_pct": -5.341089,
+      "basket_id": "V05B:2026-12-05T13:03:13.685654+00:00:BCH,ETH,MOODENG,WLD"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-12-05T12:58:00+00:00",
     "breadth_prev": {
       "green": 23,
@@ -5898,9 +5978,44 @@
       "red": 1,
       "flat": 2
     },
-    "created_at": "2026-12-05T12:59:13.582212+00:00"
+    "created_at": "2026-12-05T12:59:13.582212+00:00",
+    "confirm_time": "2026-12-05T13:02:00+00:00",
+    "market_momentum_2_4_pct": 0.445848,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "ETH",
+        "move60_pct": -6.998615
+      },
+      {
+        "rank": 2,
+        "coin": "MOODENG",
+        "move60_pct": -5.562687
+      },
+      {
+        "rank": 3,
+        "coin": "BCH",
+        "move60_pct": -5.477921
+      },
+      {
+        "rank": 4,
+        "coin": "WLD",
+        "move60_pct": -5.341089
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-12-05T13:03:13.685654+00:00",
+    "basket_id": "V05B:2026-12-05T13:03:13.685654+00:00:BCH,ETH,MOODENG,WLD",
+    "entry_time": "2026-12-05T13:03:13.693410+00:00",
+    "opened_coins": [
+      "ETH",
+      "MOODENG",
+      "BCH",
+      "WLD"
+    ]
   },
-  "last_market_breadth_green": 24,
-  "market_burst_locked": true,
+  "last_market_breadth_green": 6,
+  "market_burst_locked": false,
   "pending_events": []
 }
