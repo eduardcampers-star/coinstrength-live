@@ -6247,10 +6247,90 @@
       "spot_return_pct": -1.032316,
       "leveraged_return_pct": -3.096948,
       "gross_pnl_usd": -0.154847
+    },
+    {
+      "coin": "NEAR",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 2.8036,
+      "entry_time": "2026-12-05T17:47:14.080502+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T17:42:00+00:00",
+      "market_confirm_time": "2026-12-05T17:46:00+00:00",
+      "market_momentum_2_4_pct": 0.368121,
+      "move60_rank": 1,
+      "move60_pct": 7.327355,
+      "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD"
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 3.0147e-06,
+      "entry_time": "2026-12-05T17:47:14.080522+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T17:42:00+00:00",
+      "market_confirm_time": "2026-12-05T17:46:00+00:00",
+      "market_momentum_2_4_pct": 0.368121,
+      "move60_rank": 2,
+      "move60_pct": 7.295102,
+      "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD"
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.1966,
+      "entry_time": "2026-12-05T17:47:14.080530+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T17:42:00+00:00",
+      "market_confirm_time": "2026-12-05T17:46:00+00:00",
+      "market_momentum_2_4_pct": 0.368121,
+      "move60_rank": 3,
+      "move60_pct": 7.201309,
+      "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD"
+    },
+    {
+      "coin": "MOODENG",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.02373,
+      "entry_time": "2026-12-05T17:47:14.080536+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T17:42:00+00:00",
+      "market_confirm_time": "2026-12-05T17:46:00+00:00",
+      "market_momentum_2_4_pct": 0.368121,
+      "move60_rank": 4,
+      "move60_pct": 7.010403,
+      "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-12-05T17:42:00+00:00",
     "breadth_prev": {
       "green": 22,
@@ -6262,9 +6342,44 @@
       "red": 0,
       "flat": 5
     },
-    "created_at": "2026-12-05T17:43:13.991279+00:00"
+    "created_at": "2026-12-05T17:43:13.991279+00:00",
+    "confirm_time": "2026-12-05T17:46:00+00:00",
+    "market_momentum_2_4_pct": 0.368121,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "NEAR",
+        "move60_pct": 7.327355
+      },
+      {
+        "rank": 2,
+        "coin": "PEPE",
+        "move60_pct": 7.295102
+      },
+      {
+        "rank": 3,
+        "coin": "WLD",
+        "move60_pct": 7.201309
+      },
+      {
+        "rank": 4,
+        "coin": "MOODENG",
+        "move60_pct": 7.010403
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-12-05T17:47:14.072933+00:00",
+    "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD",
+    "entry_time": "2026-12-05T17:47:14.080552+00:00",
+    "opened_coins": [
+      "NEAR",
+      "PEPE",
+      "WLD",
+      "MOODENG"
+    ]
   },
-  "last_market_breadth_green": 22,
-  "market_burst_locked": true,
+  "last_market_breadth_green": 2,
+  "market_burst_locked": false,
   "pending_events": []
 }
