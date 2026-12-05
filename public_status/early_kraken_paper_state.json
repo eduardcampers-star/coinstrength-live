@@ -2,8 +2,8 @@
   "strategy": "EARLY_KRAKEN_PAPER_V1",
   "mode": "RESEARCH_PAPER",
   "created_at": "2026-10-14T18:24:17.972527+00:00",
-  "realized_pnl_usd": -0.7995571000000243,
-  "total_fees_usd": 6.133805157750003,
+  "realized_pnl_usd": -1.751417100000026,
+  "total_fees_usd": 6.149287347750003,
   "max_positions": 4,
   "target_margin_usd": 5.0,
   "min_margin_usd": 4.0,
@@ -9606,12 +9606,14 @@
       "margin_usd": 4.3077,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": 0.0702,
+      "unrealized_gross_pnl_usd": 0.48869999999999997,
       "coin": "BTC",
       "status": "OPEN",
       "entry_time": "2026-12-05T16:40:52.136029+00:00",
-      "roll_active": false,
-      "current_exit_price_usd": 43311.0
+      "roll_active": true,
+      "current_exit_price_usd": 44706.0,
+      "best_exit_price_usd": 44706.0,
+      "roll_stop_usd": 44303.646
     },
     {
       "direction": "SHORT",
@@ -9623,12 +9625,17 @@
       "margin_usd": 4.99698,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": -0.10404000000000044,
+      "unrealized_gross_pnl_usd": -0.4926600000000001,
       "coin": "DOT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_time": "2026-12-05T17:13:51.285743+00:00",
       "roll_active": false,
-      "current_exit_price_usd": 0.4933
+      "current_exit_price_usd": 0.506,
+      "exit_time": "2026-12-05T17:23:51.180420+00:00",
+      "exit_reason": "HARD_SL",
+      "exit_price": 0.506,
+      "gross_pnl_usd": -0.49266000000000076,
+      "net_pnl_usd": -0.5078972700000007
     },
     {
       "direction": "SHORT",
@@ -9640,16 +9647,21 @@
       "margin_usd": 5.007193333333333,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": -0.05165999999999941,
+      "unrealized_gross_pnl_usd": -0.45920000000000044,
       "coin": "AVAX",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_time": "2026-12-05T17:14:51.677389+00:00",
       "roll_active": false,
-      "current_exit_price_usd": 5.252
+      "current_exit_price_usd": 5.394,
+      "exit_time": "2026-12-05T17:23:51.180420+00:00",
+      "exit_reason": "HARD_SL",
+      "exit_price": 5.394,
+      "gross_pnl_usd": -0.45920000000000094,
+      "net_pnl_usd": -0.4744511800000009
     }
   ],
-  "closed_trades": 411,
+  "closed_trades": 413,
   "start_capital_usd": 25.0,
-  "last_paper_cycle_utc": "2026-12-05T17:19:51.573008+00:00",
+  "last_paper_cycle_utc": "2026-12-05T17:24:51.593390+00:00",
   "last_entry_film_minute": "2026-12-05T17:13:00+00:00"
 }
