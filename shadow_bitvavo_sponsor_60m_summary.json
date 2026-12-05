@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-05T00:04:02.200655+00:00",
+  "generated_at": "2026-12-05T00:09:02.162625+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-05T01:00:01+01:00",
-  "film_timestamp": "2026-12-05T00:02:01.646848+00:00",
+  "film_timestamp": "2026-12-05T00:07:01.464207+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 10,
-      "red": 12,
-      "flat": 5
+      "green": 0,
+      "red": 27,
+      "flat": 0
     },
     "breadth_15m": {
       "green": 1,
-      "red": 23,
-      "flat": 3
+      "red": 26,
+      "flat": 0
     },
     "breadth_60m": {
-      "green": 7,
-      "red": 20,
-      "flat": 0
+      "green": 21,
+      "red": 3,
+      "flat": 3
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "HBAR"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 47.7118,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 36.9,
   "paper_equity_est_net_eur": 30.8118,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 410,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "HBAR",
+      "direction": "SHORT",
+      "entry_eur": 0.04069175991861648,
+      "current_eur": 0.04069175991861648,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-05T00:09:02.162121+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 27,
+          "flat": 0
+        },
+        "15m": {
+          "green": 1,
+          "red": 26,
+          "flat": 0
+        },
+        "60m": {
+          "green": 21,
+          "red": 3,
+          "flat": 3
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.47999999999999154,
+        "ret_15m_pct": -0.5027422303473417,
+        "ret_60m_pct": 5.219913001449972
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "NEAR",
