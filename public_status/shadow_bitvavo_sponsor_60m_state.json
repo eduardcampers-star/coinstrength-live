@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 48.01730623442794,
+  "realized_gross_eur": 49.57234411056748,
   "legs": [
     {
       "coin": "SUI",
@@ -16565,7 +16565,7 @@
     {
       "coin": "NEAR",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 2.665063806177178,
       "entry_time": "2026-12-05T07:39:02.665619+00:00",
       "margin_eur": 5.0,
@@ -16594,7 +16594,13 @@
         "ret_5m_pct": -0.8316008316008316,
         "ret_15m_pct": -0.2439874520739016,
         "ret_60m_pct": 2.3971377459749643
-      }
+      },
+      "exit_eur": 2.3887787954482373,
+      "exit_time": "2026-12-05T13:34:01.742806+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 10.366919,
+      "leveraged_return_pct": 31.100758,
+      "gross_pnl_eur": 1.555038
     },
     {
       "coin": "DOT",
@@ -16724,9 +16730,9 @@
       "entry_time": "2026-12-05T13:29:01.949520+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 51.32112128781571,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 52.16233706203198,
+      "roll_stop_eur": 51.69287602847369,
       "entry_breadth": {
         "5m": {
           "green": 27,

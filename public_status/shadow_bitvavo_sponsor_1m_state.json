@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 76.50652224384397,
+  "realized_gross_eur": 79.38616788929382,
   "legs": [
     {
       "coin": "HBAR",
@@ -18801,7 +18801,7 @@
     {
       "coin": "NEAR",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 2.665063806177178,
       "entry_time": "2026-12-05T07:38:02.855061+00:00",
       "margin_eur": 5.0,
@@ -18830,7 +18830,13 @@
         "ret_5m_pct": -0.8316008316008316,
         "ret_15m_pct": -0.2439874520739016,
         "ret_60m_pct": 2.3971377459749643
-      }
+      },
+      "exit_eur": 2.3887787954482373,
+      "exit_time": "2026-12-05T13:32:01.759118+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 10.366919,
+      "leveraged_return_pct": 31.100758,
+      "gross_pnl_eur": 1.555038
     },
     {
       "coin": "XLM",
@@ -18875,7 +18881,7 @@
     {
       "coin": "ETH",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 1304.0991949662255,
       "entry_time": "2026-12-05T10:28:02.012066+00:00",
       "margin_eur": 5.0,
@@ -18904,6 +18910,46 @@
         "ret_5m_pct": -0.22897245950448397,
         "ret_15m_pct": -0.17873100983020196,
         "ret_60m_pct": 0.8671845884814955
+      },
+      "exit_eur": 1188.9378665926542,
+      "exit_time": "2026-12-05T13:32:01.759305+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 8.830718,
+      "leveraged_return_pct": 26.492155,
+      "gross_pnl_eur": 1.324608
+    },
+    {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 52.16233706203198,
+      "entry_time": "2026-12-05T13:33:02.549147+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 52.16233706203198,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 7,
+          "red": 19,
+          "flat": 1
+        },
+        "15m": {
+          "green": 26,
+          "red": 0,
+          "flat": 1
+        },
+        "60m": {
+          "green": 1,
+          "red": 26,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.054724875103706605,
+        "ret_15m_pct": 1.7193984800301765,
+        "ret_60m_pct": 1.0981946750950877
       }
     }
   ]
