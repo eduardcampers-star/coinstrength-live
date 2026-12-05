@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 63.93925332879804,
+  "realized_gross_eur": 65.57845885159733,
   "legs": [
     {
       "coin": "FET",
@@ -19564,7 +19564,7 @@
     {
       "coin": "ETH",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 1178.3328707558517,
       "entry_time": "2026-12-05T13:28:11.690030+00:00",
       "entry_move_8h_pct": -9.895085353688982,
@@ -19594,12 +19594,18 @@
         "ret_5m_pct": 1.1032407697611601,
         "ret_15m_pct": 2.171193285295736,
         "ret_60m_pct": -2.818322864416234
-      }
+      },
+      "exit_eur": 1224.7016574074075,
+      "exit_time": "2026-12-05T14:47:10.164287+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 3.935118,
+      "leveraged_return_pct": 11.805353,
+      "gross_pnl_eur": 0.590268
     },
     {
       "coin": "HYPE",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 52.16233706203198,
       "entry_time": "2026-12-05T13:33:10.276135+00:00",
       "entry_move_8h_pct": -6.075839797582983,
@@ -19629,12 +19635,18 @@
         "ret_5m_pct": -0.054724875103706605,
         "ret_15m_pct": 1.7193984800301765,
         "ret_60m_pct": 1.0981946750950877
-      }
+      },
+      "exit_eur": 53.65897962962963,
+      "exit_time": "2026-12-05T14:47:10.164469+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 2.869202,
+      "leveraged_return_pct": 8.607605,
+      "gross_pnl_eur": 0.43038
     },
     {
       "coin": "NEAR",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 2.4128686327077746,
       "entry_time": "2026-12-05T13:34:09.612377+00:00",
       "entry_move_8h_pct": -8.130939809926097,
@@ -19664,7 +19676,13 @@
         "ret_5m_pct": 0.038211692777978534,
         "ret_15m_pct": 2.1857923497267784,
         "ret_60m_pct": -1.0207939508506625
-      }
+      },
+      "exit_eur": 2.5123685185185187,
+      "exit_time": "2026-12-05T14:47:10.164535+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 4.123717,
+      "leveraged_return_pct": 12.371152,
+      "gross_pnl_eur": 0.618558
     },
     {
       "coin": "XRP",
@@ -19675,9 +19693,9 @@
       "entry_move_8h_pct": -0.33602150537633824,
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 0.6865740740740741,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 0.6726548754514307,
+      "roll_stop_eur": 0.6787087693304935,
       "entry_breadth": {
         "5m": {
           "green": 2,
