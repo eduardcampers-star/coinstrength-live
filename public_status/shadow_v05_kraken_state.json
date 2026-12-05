@@ -5763,10 +5763,90 @@
       "spot_return_pct": -1.148225,
       "leveraged_return_pct": -3.444676,
       "gross_pnl_usd": -0.172234
+    },
+    {
+      "coin": "MOODENG",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.02303,
+      "entry_time": "2026-12-05T02:11:13.791311+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T02:06:00+00:00",
+      "market_confirm_time": "2026-12-05T02:10:00+00:00",
+      "market_momentum_2_4_pct": 1.100152,
+      "move60_rank": 1,
+      "move60_pct": 2.039891,
+      "basket_id": "V05B:2026-12-05T02:11:13.782063+00:00:HYPE,MOODENG,PEPE,SHIB"
+    },
+    {
+      "coin": "HYPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 58.73,
+      "entry_time": "2026-12-05T02:11:13.791332+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T02:06:00+00:00",
+      "market_confirm_time": "2026-12-05T02:10:00+00:00",
+      "market_momentum_2_4_pct": 1.100152,
+      "move60_rank": 2,
+      "move60_pct": -1.76027,
+      "basket_id": "V05B:2026-12-05T02:11:13.782063+00:00:HYPE,MOODENG,PEPE,SHIB"
+    },
+    {
+      "coin": "SHIB",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 2.912e-06,
+      "entry_time": "2026-12-05T02:11:13.791340+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T02:06:00+00:00",
+      "market_confirm_time": "2026-12-05T02:10:00+00:00",
+      "market_momentum_2_4_pct": 1.100152,
+      "move60_rank": 3,
+      "move60_pct": -1.277624,
+      "basket_id": "V05B:2026-12-05T02:11:13.782063+00:00:HYPE,MOODENG,PEPE,SHIB"
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 2.7119e-06,
+      "entry_time": "2026-12-05T02:11:13.791346+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": null,
+      "price_m2_time": null,
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-05T02:06:00+00:00",
+      "market_confirm_time": "2026-12-05T02:10:00+00:00",
+      "market_momentum_2_4_pct": 1.100152,
+      "move60_rank": 4,
+      "move60_pct": -1.111314,
+      "basket_id": "V05B:2026-12-05T02:11:13.782063+00:00:HYPE,MOODENG,PEPE,SHIB"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-12-05T02:06:00+00:00",
     "breadth_prev": {
       "green": 22,
@@ -5778,9 +5858,44 @@
       "red": 0,
       "flat": 5
     },
-    "created_at": "2026-12-05T02:07:13.455303+00:00"
+    "created_at": "2026-12-05T02:07:13.455303+00:00",
+    "confirm_time": "2026-12-05T02:10:00+00:00",
+    "market_momentum_2_4_pct": 1.100152,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "MOODENG",
+        "move60_pct": 2.039891
+      },
+      {
+        "rank": 2,
+        "coin": "HYPE",
+        "move60_pct": -1.76027
+      },
+      {
+        "rank": 3,
+        "coin": "SHIB",
+        "move60_pct": -1.277624
+      },
+      {
+        "rank": 4,
+        "coin": "PEPE",
+        "move60_pct": -1.111314
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-12-05T02:11:13.782063+00:00",
+    "basket_id": "V05B:2026-12-05T02:11:13.782063+00:00:HYPE,MOODENG,PEPE,SHIB",
+    "entry_time": "2026-12-05T02:11:13.791362+00:00",
+    "opened_coins": [
+      "MOODENG",
+      "HYPE",
+      "SHIB",
+      "PEPE"
+    ]
   },
-  "last_market_breadth_green": 2,
+  "last_market_breadth_green": 5,
   "market_burst_locked": false,
   "pending_events": []
 }
