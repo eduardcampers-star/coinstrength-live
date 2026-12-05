@@ -2,7 +2,7 @@
   "strategy": "KRAKEN_V05_CANDIDATE_B",
   "created_at": "2026-10-10T17:08:41.058147+00:00",
   "start_pot_usd": 20.0,
-  "realized_gross_usd": -4.54656707428636,
+  "realized_gross_usd": -5.527077709854012,
   "legs": [
     {
       "coin": "QNT",
@@ -6282,7 +6282,7 @@
     {
       "coin": "PEPE",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 3.0147e-06,
       "entry_time": "2026-12-05T17:47:14.080522+00:00",
       "margin_usd": 5.0,
@@ -6299,12 +6299,21 @@
       "move60_pct": 7.295102,
       "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD",
       "momentum_2_4_pct": 0.530201,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007409194944770624,
+      "net_pnl_usd": -0.19651930540352305,
+      "exit_usd": 2.9782e-06,
+      "exit_time": "2026-12-05T18:18:14.010317+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": -1.210734,
+      "leveraged_return_pct": -3.632202,
+      "gross_pnl_usd": -0.18161
     },
     {
       "coin": "WLD",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 0.1966,
       "entry_time": "2026-12-05T17:47:14.080530+00:00",
       "margin_usd": 5.0,
@@ -6321,12 +6330,21 @@
       "move60_pct": 7.201309,
       "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD",
       "momentum_2_4_pct": 0.102881,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007290183112919633,
+      "net_pnl_usd": -0.43442395727365263,
+      "exit_usd": 0.1911,
+      "exit_time": "2026-12-05T18:18:14.030959+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": -2.797558,
+      "leveraged_return_pct": -8.392675,
+      "gross_pnl_usd": -0.419634
     },
     {
       "coin": "MOODENG",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_usd": 0.02373,
       "entry_time": "2026-12-05T17:47:14.080536+00:00",
       "margin_usd": 5.0,
@@ -6343,60 +6361,20 @@
       "move60_pct": 7.010403,
       "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD",
       "momentum_2_4_pct": 0.12766,
-      "coin_check": "HOLD"
+      "coin_check": "HOLD",
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007310366624525917,
+      "net_pnl_usd": -0.39407711757269304,
+      "exit_usd": 0.02313,
+      "exit_time": "2026-12-05T18:18:14.096667+00:00",
+      "reason": "TIME30",
+      "spot_return_pct": -2.528445,
+      "leveraged_return_pct": -7.585335,
+      "gross_pnl_usd": -0.379267
     }
   ],
-  "market_event": {
-    "status": "ACTIVE",
-    "go_time": "2026-12-05T17:42:00+00:00",
-    "breadth_prev": {
-      "green": 22,
-      "red": 2,
-      "flat": 3
-    },
-    "breadth_go": {
-      "green": 22,
-      "red": 0,
-      "flat": 5
-    },
-    "created_at": "2026-12-05T17:43:13.991279+00:00",
-    "confirm_time": "2026-12-05T17:46:00+00:00",
-    "market_momentum_2_4_pct": 0.368121,
-    "confirm_n": 27,
-    "top4": [
-      {
-        "rank": 1,
-        "coin": "NEAR",
-        "move60_pct": 7.327355
-      },
-      {
-        "rank": 2,
-        "coin": "PEPE",
-        "move60_pct": 7.295102
-      },
-      {
-        "rank": 3,
-        "coin": "WLD",
-        "move60_pct": 7.201309
-      },
-      {
-        "rank": 4,
-        "coin": "MOODENG",
-        "move60_pct": 7.010403
-      }
-    ],
-    "top4_locked": true,
-    "top4_lock_time": "2026-12-05T17:47:14.072933+00:00",
-    "basket_id": "V05B:2026-12-05T17:47:14.072933+00:00:MOODENG,NEAR,PEPE,WLD",
-    "entry_time": "2026-12-05T17:47:14.080552+00:00",
-    "opened_coins": [
-      "NEAR",
-      "PEPE",
-      "WLD",
-      "MOODENG"
-    ]
-  },
-  "last_market_breadth_green": 0,
+  "market_event": null,
+  "last_market_breadth_green": 13,
   "market_burst_locked": false,
   "pending_events": []
 }
