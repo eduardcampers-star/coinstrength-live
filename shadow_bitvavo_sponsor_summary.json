@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-06T10:08:02.106100+00:00",
+  "generated_at": "2026-12-06T10:13:02.090867+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-06T11:00:01+01:00",
-  "film_timestamp": "2026-12-06T10:07:02.036260+00:00",
+  "film_timestamp": "2026-12-06T10:12:01.915369+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 3,
     "breadth_5m": {
+      "green": 2,
+      "red": 24,
+      "flat": 1
+    },
+    "breadth_15m": {
       "green": 5,
       "red": 21,
       "flat": 1
     },
-    "breadth_15m": {
-      "green": 22,
-      "red": 3,
-      "flat": 2
-    },
     "breadth_60m": {
-      "green": 27,
-      "red": 0,
+      "green": 23,
+      "red": 4,
       "flat": 0
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "HBAR"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 45.9871,
   "open_pnl_eur": 0.3919,
@@ -30,7 +32,7 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 33.39,
   "paper_equity_est_net_eur": 32.989,
-  "open_count": 3,
+  "open_count": 4,
   "closed_count": 371,
   "open_legs": [
     {
@@ -133,6 +135,40 @@
         "ret_5m_pct": -1.079193778765286,
         "ret_15m_pct": -0.6534905961109394,
         "ret_60m_pct": -2.3989226770223304
+      }
+    },
+    {
+      "coin": "HBAR",
+      "direction": "SHORT",
+      "entry_eur": 0.04548067117827014,
+      "current_eur": 0.04548067117827014,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-06T10:13:02.090146+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 2,
+          "red": 24,
+          "flat": 1
+        },
+        "15m": {
+          "green": 5,
+          "red": 21,
+          "flat": 1
+        },
+        "60m": {
+          "green": 23,
+          "red": 4,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.42865890998162737,
+        "ret_15m_pct": -0.8939455505891925,
+        "ret_60m_pct": 0.08206811653672652
       }
     }
   ],
