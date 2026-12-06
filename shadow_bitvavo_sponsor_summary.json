@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-06T18:03:02.945853+00:00",
+  "generated_at": "2026-12-06T18:08:02.584238+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-06T19:00:02+01:00",
-  "film_timestamp": "2026-12-06T18:02:01.700636+00:00",
+  "film_timestamp": "2026-12-06T18:07:01.626148+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 19,
-      "red": 3,
-      "flat": 5
+      "green": 26,
+      "red": 0,
+      "flat": 1
     },
     "breadth_15m": {
-      "green": 12,
-      "red": 5,
-      "flat": 10
+      "green": 25,
+      "red": 0,
+      "flat": 2
     },
     "breadth_60m": {
-      "green": 3,
-      "red": 23,
+      "green": 5,
+      "red": 21,
       "flat": 1
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "PEPE"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 45.6917,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 33.93,
   "paper_equity_est_net_eur": 31.7617,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 377,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "entry_eur": 3.2262787249814683e-06,
+      "current_eur": 3.2262787249814683e-06,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-06T18:08:02.583724+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 26,
+          "red": 0,
+          "flat": 1
+        },
+        "15m": {
+          "green": 25,
+          "red": 0,
+          "flat": 2
+        },
+        "60m": {
+          "green": 5,
+          "red": 21,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.40762429670455624,
+        "ret_15m_pct": 0.32410727090206315,
+        "ret_60m_pct": -2.118371344620118
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "HBAR",
