@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 80.04500499527126,
+  "realized_gross_eur": 80.27780230768555,
   "legs": [
     {
       "coin": "HBAR",
@@ -20121,7 +20121,7 @@
     {
       "coin": "BCH",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 169.4608023555392,
       "entry_time": "2026-12-07T14:13:01.747085+00:00",
       "margin_eur": 5.0,
@@ -20150,7 +20150,13 @@
         "ret_5m_pct": 0.2756756756756795,
         "ret_15m_pct": 0.40593201991772077,
         "ret_60m_pct": 0.4657460059572127
-      }
+      },
+      "exit_eur": 172.0908036454018,
+      "exit_time": "2026-12-07T16:31:02.395480+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.551982,
+      "leveraged_return_pct": 4.655946,
+      "gross_pnl_eur": 0.232797
     },
     {
       "coin": "HYPE",
@@ -20160,9 +20166,9 @@
       "entry_time": "2026-12-07T15:28:02.628245+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 54.969144330846454,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 53.961708394698086,
+      "roll_stop_eur": 54.44736377025036,
       "entry_breadth": {
         "5m": {
           "green": 3,
