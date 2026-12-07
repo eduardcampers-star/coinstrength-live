@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T00:41:01.578826+00:00",
+  "generated_at": "2026-12-07T00:46:02.312962+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 35.9311,
-  "open_pnl_eur": -0.7123,
-  "paper_equity_gross_eur": 55.2188,
-  "open_count": 7,
-  "closed_count": 946,
+  "realized_gross_eur": 35.4811,
+  "open_pnl_eur": -0.3044,
+  "paper_equity_gross_eur": 55.1767,
+  "open_count": 6,
+  "closed_count": 947,
   "last_selection_hour": "2026-12-07T01",
   "latest_timestamp": "2026-12-07T01:30:01+01:00",
   "open_legs": [
@@ -50,19 +50,6 @@
       "roll_stop_usdt": null
     },
     {
-      "coin": "FET",
-      "direction": "LONG",
-      "entry_eur": 0.08915194673078702,
-      "current_eur": 0.08672762538099196,
-      "spot_return_pct": -2.7193,
-      "leveraged_return_pct": -8.1579,
-      "open_pnl_eur": -0.4079,
-      "roll_active": false,
-      "hard_sl_usdt": 0.093508,
-      "roll_activation_usdt": 0.09784599999999999,
-      "roll_stop_usdt": null
-    },
-    {
       "coin": "XLM",
       "direction": "SHORT",
       "entry_eur": 0.11044210136884944,
@@ -103,14 +90,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "ETH",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.5972181583323355,
-      "leveraged_return_pct": 1.7916544749970065,
-      "gross_pnl_eur": 0.08958272374985032
-    },
     {
       "coin": "SOL",
       "direction": "LONG",
@@ -174,6 +153,14 @@
       "spot_return_pct": 0.8074773711137477,
       "leveraged_return_pct": 2.422432113341243,
       "gross_pnl_eur": 0.12112160566706215
+    },
+    {
+      "coin": "FET",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000027,
+      "leveraged_return_pct": -9.000000000000007,
+      "gross_pnl_eur": -0.45000000000000034
     },
     {
       "coin": "NEAR",
