@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 51.964014148261256,
+  "realized_gross_eur": 52.05806786561664,
   "legs": [
     {
       "coin": "SUI",
@@ -17399,7 +17399,7 @@
     {
       "coin": "PEPE",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 3.282124711316397e-06,
       "entry_time": "2026-12-07T00:29:01.874900+00:00",
       "margin_eur": 5.0,
@@ -17428,7 +17428,13 @@
         "ret_5m_pct": -0.14617417214819461,
         "ret_15m_pct": -0.039396668167490656,
         "ret_60m_pct": 1.3611071479526338
-      }
+      },
+      "exit_eur": 3.2615449759881785e-06,
+      "exit_time": "2026-12-07T05:04:02.014351+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.627025,
+      "leveraged_return_pct": 1.881074,
+      "gross_pnl_eur": 0.094054
     },
     {
       "coin": "HBAR",
@@ -17502,6 +17508,40 @@
         "ret_5m_pct": 0.5450372920252411,
         "ret_15m_pct": 0.3435442313197701,
         "ret_60m_pct": 0.5162030398623507
+      }
+    },
+    {
+      "coin": "MOODENG",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 0.025205580707752008,
+      "entry_time": "2026-12-07T05:04:02.014765+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 0.025205580707752008,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 2,
+          "red": 22,
+          "flat": 3
+        },
+        "15m": {
+          "green": 5,
+          "red": 18,
+          "flat": 4
+        },
+        "60m": {
+          "green": 24,
+          "red": 3,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.07363770250368162,
+        "ret_15m_pct": -0.18389113644721178,
+        "ret_60m_pct": 1.9534184823440937
       }
     }
   ]
