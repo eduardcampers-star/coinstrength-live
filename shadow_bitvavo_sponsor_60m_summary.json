@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-07T13:29:02.251286+00:00",
+  "generated_at": "2026-12-07T13:34:01.903738+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-07T14:15:01+01:00",
-  "film_timestamp": "2026-12-07T13:27:02.001082+00:00",
+  "latest_timestamp": "2026-12-07T14:30:02+01:00",
+  "film_timestamp": "2026-12-07T13:32:01.787054+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 1,
     "breadth_5m": {
-      "green": 10,
-      "red": 6,
-      "flat": 11
+      "green": 18,
+      "red": 5,
+      "flat": 4
     },
     "breadth_15m": {
-      "green": 9,
-      "red": 15,
-      "flat": 3
+      "green": 17,
+      "red": 6,
+      "flat": 4
     },
     "breadth_60m": {
-      "green": 1,
+      "green": 2,
       "red": 25,
-      "flat": 1
+      "flat": 0
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "HBAR"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 51.6349,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 39.69,
   "paper_equity_est_net_eur": 31.9449,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 441,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "HBAR",
+      "direction": "LONG",
+      "entry_eur": 0.045817612956657774,
+      "current_eur": 0.045817612956657774,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-07T13:34:01.903045+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 18,
+          "red": 5,
+          "flat": 4
+        },
+        "15m": {
+          "green": 17,
+          "red": 6,
+          "flat": 4
+        },
+        "60m": {
+          "green": 2,
+          "red": 25,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.2411575562700996,
+        "ret_15m_pct": 0.523982265215639,
+        "ret_60m_pct": 1.0125556905629773
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "LTC",
