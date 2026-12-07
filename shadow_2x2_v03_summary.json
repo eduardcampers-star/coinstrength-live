@@ -1,59 +1,16 @@
 {
-  "generated_at": "2026-12-07T15:46:01.684919+00:00",
+  "generated_at": "2026-12-07T15:51:01.417511+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 36.9961,
-  "open_pnl_eur": -0.0584,
-  "paper_equity_gross_eur": 56.9377,
-  "open_count": 2,
-  "closed_count": 961,
+  "realized_gross_eur": 37.3507,
+  "open_pnl_eur": 0.0,
+  "paper_equity_gross_eur": 57.3507,
+  "open_count": 0,
+  "closed_count": 963,
   "last_selection_hour": "2026-12-07T16",
-  "latest_timestamp": "2026-12-07T16:30:02+01:00",
-  "open_legs": [
-    {
-      "coin": "BCH",
-      "direction": "LONG",
-      "entry_eur": 172.32906966043987,
-      "current_eur": 170.7052108267354,
-      "spot_return_pct": -0.9423,
-      "leveraged_return_pct": -2.8269,
-      "open_pnl_eur": -0.1413,
-      "roll_active": true,
-      "hard_sl_usdt": 181.6519,
-      "roll_activation_usdt": 190.07905,
-      "roll_stop_usdt": 188.6864
-    },
-    {
-      "coin": "RENDER",
-      "direction": "LONG",
-      "entry_eur": 0.9824141423441671,
-      "current_eur": 0.9878475418891548,
-      "spot_return_pct": 0.5531,
-      "leveraged_return_pct": 1.6592,
-      "open_pnl_eur": 0.083,
-      "roll_active": true,
-      "hard_sl_usdt": 1.0349899999999999,
-      "roll_activation_usdt": 1.0830049999999998,
-      "roll_stop_usdt": 1.084154
-    }
-  ],
+  "latest_timestamp": "2026-12-07T16:45:02+01:00",
+  "open_legs": [],
   "closed_legs": [
-    {
-      "coin": "BTC",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.2781395818908405,
-      "leveraged_return_pct": 3.8344187456725214,
-      "gross_pnl_eur": 0.19172093728362608
-    },
-    {
-      "coin": "XLM",
-      "direction": "SHORT",
-      "reason": "HARD_SL",
-      "spot_return_pct": -2.9999999999999973,
-      "leveraged_return_pct": -8.999999999999991,
-      "gross_pnl_eur": -0.44999999999999957
-    },
     {
       "coin": "ADA",
       "direction": "SHORT",
@@ -127,12 +84,28 @@
       "gross_pnl_eur": 0.35388967115923475
     },
     {
+      "coin": "BCH",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.7563411117637475,
+      "leveraged_return_pct": 2.2690233352912426,
+      "gross_pnl_eur": 0.11345116676456213
+    },
+    {
       "coin": "BTC",
       "direction": "LONG",
       "reason": "ROLLING_09",
       "spot_return_pct": 1.017847273446737,
       "leveraged_return_pct": 3.053541820340211,
       "gross_pnl_eur": 0.15267709101701055
+    },
+    {
+      "coin": "RENDER",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.6076850984067637,
+      "leveraged_return_pct": 4.823055295220291,
+      "gross_pnl_eur": 0.24115276476101458
     }
   ]
 }
