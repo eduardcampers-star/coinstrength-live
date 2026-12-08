@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T18:11:01.729066+00:00",
+  "generated_at": "2026-12-08T18:16:01.713378+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 38.5217,
-  "open_pnl_eur": -0.52,
-  "paper_equity_gross_eur": 58.0017,
-  "open_count": 8,
-  "closed_count": 976,
+  "realized_gross_eur": 38.0717,
+  "open_pnl_eur": -0.3442,
+  "paper_equity_gross_eur": 57.7274,
+  "open_count": 7,
+  "closed_count": 977,
   "last_selection_hour": "2026-12-08T19",
   "latest_timestamp": "2026-12-08T19:00:01+01:00",
   "open_legs": [
@@ -63,19 +63,6 @@
       "roll_stop_usdt": null
     },
     {
-      "coin": "BTC",
-      "direction": "SHORT",
-      "entry_eur": 42631.69027036969,
-      "current_eur": 43137.220638278304,
-      "spot_return_pct": -1.1719,
-      "leveraged_return_pct": -3.5157,
-      "open_pnl_eur": -0.1758,
-      "roll_active": false,
-      "hard_sl_usdt": 47748.431,
-      "roll_activation_usdt": 45662.3345,
-      "roll_stop_usdt": null
-    },
-    {
       "coin": "DOT",
       "direction": "LONG",
       "entry_eur": 0.4830313620895797,
@@ -86,7 +73,7 @@
       "roll_active": true,
       "hard_sl_usdt": 0.509444,
       "roll_activation_usdt": 0.5330779999999999,
-      "roll_stop_usdt": 0.5286985
+      "roll_stop_usdt": 0.5317706
     },
     {
       "coin": "NEAR",
@@ -99,7 +86,7 @@
       "roll_active": true,
       "hard_sl_usdt": 2.8731400000000002,
       "roll_activation_usdt": 3.00643,
-      "roll_stop_usdt": 2.981919
+      "roll_stop_usdt": 3.005703
     },
     {
       "coin": "SOL",
@@ -109,21 +96,13 @@
       "spot_return_pct": 0.0,
       "leveraged_return_pct": 0.0,
       "open_pnl_eur": 0.0,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 58.2388,
       "roll_activation_usdt": 60.940599999999996,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 60.49064
     }
   ],
   "closed_legs": [
-    {
-      "coin": "DOT",
-      "direction": "SHORT",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.00000000000001,
-      "leveraged_return_pct": -9.00000000000003,
-      "gross_pnl_eur": -0.4500000000000015
-    },
     {
       "coin": "MOODENG",
       "direction": "SHORT",
@@ -211,6 +190,14 @@
       "spot_return_pct": 0.641765704584053,
       "leveraged_return_pct": 1.9252971137521593,
       "gross_pnl_eur": 0.09626485568760795
+    },
+    {
+      "coin": "BTC",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -2.9999999999999996,
+      "leveraged_return_pct": -8.999999999999998,
+      "gross_pnl_eur": -0.44999999999999996
     }
   ]
 }
