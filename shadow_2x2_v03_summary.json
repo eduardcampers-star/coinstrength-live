@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T15:06:02.046150+00:00",
+  "generated_at": "2026-12-09T15:11:01.736898+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 39.2804,
-  "open_pnl_eur": 0.0673,
-  "paper_equity_gross_eur": 59.3477,
-  "open_count": 5,
-  "closed_count": 991,
+  "realized_gross_eur": 38.8304,
+  "open_pnl_eur": 0.4342,
+  "paper_equity_gross_eur": 59.2646,
+  "open_count": 4,
+  "closed_count": 992,
   "last_selection_hour": "2026-12-09T16",
   "latest_timestamp": "2026-12-09T16:00:01+01:00",
   "open_legs": [
@@ -50,19 +50,6 @@
       "roll_stop_usdt": null
     },
     {
-      "coin": "TAO",
-      "direction": "SHORT",
-      "entry_eur": 137.92596674933407,
-      "current_eur": 141.3847002574476,
-      "spot_return_pct": -2.4463,
-      "leveraged_return_pct": -7.339,
-      "open_pnl_eur": -0.3669,
-      "roll_active": false,
-      "hard_sl_usdt": 154.6648,
-      "roll_activation_usdt": 147.9076,
-      "roll_stop_usdt": null
-    },
-    {
       "coin": "XRP",
       "direction": "LONG",
       "entry_eur": 0.7624126517101877,
@@ -77,14 +64,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "NEAR",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.641765704584053,
-      "leveraged_return_pct": 1.9252971137521593,
-      "gross_pnl_eur": 0.09626485568760795
-    },
     {
       "coin": "BTC",
       "direction": "SHORT",
@@ -172,6 +151,14 @@
       "spot_return_pct": -3.0000000000000013,
       "leveraged_return_pct": -9.000000000000004,
       "gross_pnl_eur": -0.4500000000000001
+    },
+    {
+      "coin": "TAO",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000115,
+      "leveraged_return_pct": -9.000000000000036,
+      "gross_pnl_eur": -0.4500000000000018
     }
   ]
 }
