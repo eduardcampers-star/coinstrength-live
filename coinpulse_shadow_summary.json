@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T12:01:04.521284+00:00",
+  "generated_at": "2026-12-09T12:16:03.558503+00:00",
   "window": "rolling_24h",
   "strategy": "CoinPulse-BEAR-Reversal-v0.1",
-  "events_24h": 14,
-  "strong_24h": 5,
+  "events_24h": 15,
+  "strong_24h": 6,
   "results": {
     "5m": {
       "canonical": {
-        "n": 14,
-        "avg_return_pct": -0.0056,
-        "positive": 6
-      },
-      "mover3d": {
-        "n": 14,
-        "avg_return_pct": 0.0285,
+        "n": 15,
+        "avg_return_pct": 0.0091,
         "positive": 7
       },
-      "hybrid_rebound_v2": {
-        "n": 14,
-        "avg_return_pct": 0.0645,
+      "mover3d": {
+        "n": 15,
+        "avg_return_pct": 0.0331,
         "positive": 8
+      },
+      "hybrid_rebound_v2": {
+        "n": 15,
+        "avg_return_pct": 0.0612,
+        "positive": 9
       }
     },
     "15m": {
@@ -80,26 +80,6 @@
     "snapshots": 289
   },
   "recent_events": [
-    {
-      "trigger_time": "2026-12-08T16:02:00+00:00",
-      "level": "TRIGGER",
-      "signals": [
-        "RENDER",
-        "XLM"
-      ],
-      "canonical": [
-        "VET",
-        "PEPE"
-      ],
-      "mover3d": [
-        "NEAR",
-        "PEPE"
-      ],
-      "hybrid": [
-        "XLM",
-        "BTC"
-      ]
-    },
     {
       "trigger_time": "2026-12-08T16:52:00+00:00",
       "level": "TRIGGER",
@@ -290,6 +270,27 @@
       "hybrid": [
         "NEAR",
         "QNT"
+      ]
+    },
+    {
+      "trigger_time": "2026-12-09T12:06:00+00:00",
+      "level": "STRONG",
+      "signals": [
+        "FET",
+        "HYPE",
+        "ONDO"
+      ],
+      "canonical": [
+        "HYPE",
+        "BTC"
+      ],
+      "mover3d": [
+        "PEPE",
+        "NEAR"
+      ],
+      "hybrid": [
+        "PEPE",
+        "ONDO"
       ]
     }
   ]
