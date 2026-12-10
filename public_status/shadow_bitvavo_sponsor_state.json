@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-26T06:23:47.342463+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 47.122561403678795,
+  "realized_gross_eur": 47.32011139946968,
   "legs": [
     {
       "coin": "SUI",
@@ -15961,7 +15961,7 @@
     {
       "coin": "ETH",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 1369.9742505057939,
       "entry_time": "2026-12-09T20:18:02.531999+00:00",
       "margin_eur": 5.0,
@@ -15990,7 +15990,13 @@
         "ret_5m_pct": -0.4944160464134817,
         "ret_15m_pct": -0.43972249220766146,
         "ret_60m_pct": 0.3303161307754543
-      }
+      },
+      "exit_eur": 1351.9316900110578,
+      "exit_time": "2026-12-10T11:18:01.629752+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.317,
+      "leveraged_return_pct": 3.951,
+      "gross_pnl_eur": 0.19755
     },
     {
       "coin": "HYPE",
@@ -16000,9 +16006,9 @@
       "entry_time": "2026-12-10T02:23:02.486173+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 57.484369253401994,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 58.51558907385267,
+      "roll_stop_eur": 57.98894877218799,
       "entry_breadth": {
         "5m": {
           "green": 25,
