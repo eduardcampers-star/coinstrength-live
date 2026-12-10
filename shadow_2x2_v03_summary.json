@@ -1,28 +1,15 @@
 {
-  "generated_at": "2026-12-10T20:51:02.200530+00:00",
+  "generated_at": "2026-12-10T20:56:01.864602+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 38.7953,
-  "open_pnl_eur": -0.1561,
-  "paper_equity_gross_eur": 58.6392,
-  "open_count": 7,
-  "closed_count": 1009,
+  "realized_gross_eur": 38.3453,
+  "open_pnl_eur": 0.0892,
+  "paper_equity_gross_eur": 58.4345,
+  "open_count": 6,
+  "closed_count": 1010,
   "last_selection_hour": "2026-12-10T21",
   "latest_timestamp": "2026-12-10T21:45:02+01:00",
   "open_legs": [
-    {
-      "coin": "XRP",
-      "direction": "LONG",
-      "entry_eur": 0.7475433924143631,
-      "current_eur": 0.7353214418431809,
-      "spot_return_pct": -1.6349,
-      "leveraged_return_pct": -4.9048,
-      "open_pnl_eur": -0.2452,
-      "roll_active": false,
-      "hard_sl_usdt": 0.78958,
-      "roll_activation_usdt": 0.8262099999999999,
-      "roll_stop_usdt": null
-    },
     {
       "coin": "BCH",
       "direction": "SHORT",
@@ -96,21 +83,13 @@
       "spot_return_pct": 0.9577,
       "leveraged_return_pct": 2.873,
       "open_pnl_eur": 0.1437,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 121.89020000000001,
       "roll_activation_usdt": 116.56490000000001,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 117.57876999999999
     }
   ],
   "closed_legs": [
-    {
-      "coin": "LTC",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.4072504182933687,
-      "leveraged_return_pct": 4.221751254880106,
-      "gross_pnl_eur": 0.21108756274400528
-    },
     {
       "coin": "RENDER",
       "direction": "SHORT",
@@ -134,6 +113,14 @@
       "spot_return_pct": 0.7269435055528684,
       "leveraged_return_pct": 2.180830516658605,
       "gross_pnl_eur": 0.10904152583293027
+    },
+    {
+      "coin": "XRP",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000027,
+      "leveraged_return_pct": -9.000000000000007,
+      "gross_pnl_eur": -0.45000000000000034
     },
     {
       "coin": "SUI",
