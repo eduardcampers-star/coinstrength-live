@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T07:21:01.859128+00:00",
+  "generated_at": "2026-12-11T07:26:01.346674+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 38.7136,
-  "open_pnl_eur": -0.9951,
-  "paper_equity_gross_eur": 57.7185,
-  "open_count": 6,
-  "closed_count": 1019,
+  "realized_gross_eur": 38.2636,
+  "open_pnl_eur": -0.5667,
+  "paper_equity_gross_eur": 57.6969,
+  "open_count": 5,
+  "closed_count": 1020,
   "last_selection_hour": "2026-12-11T08",
   "latest_timestamp": "2026-12-11T08:15:01+01:00",
   "open_legs": [
@@ -74,30 +74,9 @@
       "hard_sl_usdt": 48140.758,
       "roll_activation_usdt": 46037.521,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "FET",
-      "direction": "LONG",
-      "entry_eur": 0.0826837416481069,
-      "current_eur": 0.08032240133407449,
-      "spot_return_pct": -2.8559,
-      "leveraged_return_pct": -8.5676,
-      "open_pnl_eur": -0.4284,
-      "roll_active": false,
-      "hard_sl_usdt": 0.08642699999999999,
-      "roll_activation_usdt": 0.09043649999999999,
-      "roll_stop_usdt": null
     }
   ],
   "closed_legs": [
-    {
-      "coin": "AVAX",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.6178240335840426,
-      "leveraged_return_pct": 1.853472100752128,
-      "gross_pnl_eur": 0.09267360503760641
-    },
     {
       "coin": "BCH",
       "direction": "SHORT",
@@ -185,6 +164,14 @@
       "spot_return_pct": 0.617081999164703,
       "leveraged_return_pct": 1.851245997494109,
       "gross_pnl_eur": 0.09256229987470543
+    },
+    {
+      "coin": "FET",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000138,
+      "leveraged_return_pct": -9.00000000000004,
+      "gross_pnl_eur": -0.45000000000000207
     }
   ]
 }
