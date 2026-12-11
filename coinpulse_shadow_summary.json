@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T07:26:03.398527+00:00",
+  "generated_at": "2026-12-11T07:46:04.036391+00:00",
   "window": "rolling_24h",
   "strategy": "CoinPulse-BEAR-Reversal-v0.1",
-  "events_24h": 12,
+  "events_24h": 13,
   "strong_24h": 3,
   "results": {
     "5m": {
       "canonical": {
-        "n": 12,
-        "avg_return_pct": 0.0218,
-        "positive": 6
-      },
-      "mover3d": {
-        "n": 12,
-        "avg_return_pct": -0.0549,
+        "n": 13,
+        "avg_return_pct": 0.0223,
         "positive": 7
       },
+      "mover3d": {
+        "n": 13,
+        "avg_return_pct": -0.0477,
+        "positive": 8
+      },
       "hybrid_rebound_v2": {
-        "n": 12,
-        "avg_return_pct": -0.0875,
+        "n": 13,
+        "avg_return_pct": -0.0866,
         "positive": 6
       }
     },
@@ -41,19 +41,19 @@
     },
     "30m": {
       "canonical": {
-        "n": 11,
-        "avg_return_pct": -0.2937,
+        "n": 12,
+        "avg_return_pct": -0.3587,
         "positive": 4
       },
       "mover3d": {
-        "n": 11,
-        "avg_return_pct": -0.3682,
+        "n": 12,
+        "avg_return_pct": -0.4714,
         "positive": 4
       },
       "hybrid_rebound_v2": {
-        "n": 11,
-        "avg_return_pct": -0.3096,
-        "positive": 3
+        "n": 12,
+        "avg_return_pct": -0.2791,
+        "positive": 4
       }
     },
     "rolling_09": {
@@ -80,28 +80,6 @@
     "snapshots": 289
   },
   "recent_events": [
-    {
-      "trigger_time": "2026-12-10T15:24:00+00:00",
-      "level": "STRONG",
-      "signals": [
-        "DOT",
-        "SUI",
-        "TAO",
-        "WLD"
-      ],
-      "canonical": [
-        "FET",
-        "PEPE"
-      ],
-      "mover3d": [
-        "NEAR",
-        "FET"
-      ],
-      "hybrid": [
-        "FET",
-        "HYPE"
-      ]
-    },
     {
       "trigger_time": "2026-12-10T17:08:00+00:00",
       "level": "TRIGGER",
@@ -286,6 +264,26 @@
       "hybrid": [
         "QNT",
         "LTC"
+      ]
+    },
+    {
+      "trigger_time": "2026-12-11T07:32:00+00:00",
+      "level": "TRIGGER",
+      "signals": [
+        "PEPE",
+        "SUI"
+      ],
+      "canonical": [
+        "LTC",
+        "XLM"
+      ],
+      "mover3d": [
+        "FET",
+        "NEAR"
+      ],
+      "hybrid": [
+        "FET",
+        "PEPE"
       ]
     }
   ]
