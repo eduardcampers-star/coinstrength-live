@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-11T18:38:02.661477+00:00",
+  "generated_at": "2026-12-11T18:43:01.755200+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-11T19:30:01+01:00",
-  "film_timestamp": "2026-12-11T18:37:01.285800+00:00",
+  "film_timestamp": "2026-12-11T18:42:01.940131+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 3,
     "breadth_5m": {
-      "green": 7,
-      "red": 13,
-      "flat": 7
-    },
-    "breadth_15m": {
-      "green": 23,
-      "red": 1,
+      "green": 1,
+      "red": 23,
       "flat": 3
     },
+    "breadth_15m": {
+      "green": 2,
+      "red": 21,
+      "flat": 4
+    },
     "breadth_60m": {
-      "green": 21,
-      "red": 4,
-      "flat": 2
+      "green": 17,
+      "red": 9,
+      "flat": 1
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "LTC"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 46.562,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 36.99,
   "paper_equity_est_net_eur": 29.572,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 411,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "LTC",
+      "direction": "SHORT",
+      "entry_eur": 37.336548270425666,
+      "current_eur": 37.336548270425666,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-11T18:43:01.754696+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 1,
+          "red": 23,
+          "flat": 3
+        },
+        "15m": {
+          "green": 2,
+          "red": 21,
+          "flat": 4
+        },
+        "60m": {
+          "green": 17,
+          "red": 9,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.5198019801980203,
+        "ret_15m_pct": 0.2744510978043957,
+        "ret_60m_pct": 1.5668435683598547
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "NEAR",
