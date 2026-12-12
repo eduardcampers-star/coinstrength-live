@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-30T13:57:56.192235+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 85.18327021149801,
+  "realized_gross_eur": 85.86398907737701,
   "legs": [
     {
       "coin": "HBAR",
@@ -21007,7 +21007,7 @@
     {
       "coin": "AVAX",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 5.248481501932634,
       "entry_time": "2026-12-10T09:48:01.899714+00:00",
       "margin_eur": 5.0,
@@ -21036,7 +21036,13 @@
         "ret_5m_pct": 0.19301631865240587,
         "ret_15m_pct": 0.3867791842475432,
         "ret_60m_pct": 0.10518934081347187
-      }
+      },
+      "exit_eur": 5.486664193638134,
+      "exit_time": "2026-12-12T05:16:02.356343+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 4.538126,
+      "leveraged_return_pct": 13.614377,
+      "gross_pnl_eur": 0.680719
     },
     {
       "coin": "DOT",
@@ -21458,6 +21464,40 @@
         "ret_5m_pct": 0.030845157310288585,
         "ret_15m_pct": 0.2163164400494244,
         "ret_60m_pct": 0.09259259259259967
+      }
+    },
+    {
+      "coin": "LTC",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 35.91764814986553,
+      "entry_time": "2026-12-12T05:18:01.837273+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 35.91764814986553,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 1,
+          "red": 25,
+          "flat": 1
+        },
+        "15m": {
+          "green": 2,
+          "red": 23,
+          "flat": 2
+        },
+        "60m": {
+          "green": 18,
+          "red": 6,
+          "flat": 3
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.4912099276111581,
+        "ret_15m_pct": 0.1040312093627982,
+        "ret_60m_pct": 1.5835312747426888
       }
     }
   ]
