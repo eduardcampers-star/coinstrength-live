@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 70.23427475815237,
+  "realized_gross_eur": 70.45263349743912,
   "legs": [
     {
       "coin": "FET",
@@ -22053,7 +22053,7 @@
     {
       "coin": "AVAX",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 5.410672853828307,
       "entry_time": "2026-12-12T14:58:10.343684+00:00",
       "entry_move_8h_pct": -1.370326509896791,
@@ -22083,7 +22083,13 @@
         "ret_5m_pct": -0.36076275554027815,
         "ret_15m_pct": -0.5145797598627877,
         "ret_60m_pct": 0.20732550103661485
-      }
+      },
+      "exit_eur": 5.331908340291306,
+      "exit_time": "2026-12-13T01:17:11.700898+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.455725,
+      "leveraged_return_pct": 4.367175,
+      "gross_pnl_eur": 0.218359
     },
     {
       "coin": "PEPE",
@@ -22094,9 +22100,9 @@
       "entry_move_8h_pct": -2.706505545439497,
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 3.272246450774798e-06,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 3.3222005751925037e-06,
+      "roll_stop_eur": 3.292300770015771e-06,
       "entry_breadth": {
         "5m": {
           "green": 19,
