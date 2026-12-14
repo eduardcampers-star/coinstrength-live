@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T20:14:02.689381+00:00",
+  "generated_at": "2026-12-14T20:19:02.109418+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-14T21:00:01+01:00",
-  "film_timestamp": "2026-12-14T20:12:01.435673+00:00",
+  "latest_timestamp": "2026-12-14T21:15:01+01:00",
+  "film_timestamp": "2026-12-14T20:17:02.047327+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
       "green": 0,
-      "red": 24,
-      "flat": 3
+      "red": 25,
+      "flat": 2
     },
     "breadth_15m": {
       "green": 0,
@@ -17,64 +17,30 @@
       "flat": 0
     },
     "breadth_60m": {
-      "green": 3,
-      "red": 22,
-      "flat": 2
+      "green": 0,
+      "red": 26,
+      "flat": 1
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 57.7181,
-  "open_pnl_eur": -0.0782,
-  "paper_equity_gross_eur": 77.6399,
+  "realized_gross_eur": 57.2681,
+  "open_pnl_eur": 0.3435,
+  "paper_equity_gross_eur": 77.6116,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 43.47,
-  "paper_equity_est_net_eur": 34.1699,
-  "open_count": 3,
-  "closed_count": 483,
+  "estimated_costs_eur": 43.56,
+  "paper_equity_est_net_eur": 34.0516,
+  "open_count": 2,
+  "closed_count": 484,
   "open_legs": [
-    {
-      "coin": "WLD",
-      "direction": "LONG",
-      "entry_eur": 0.19354240118760438,
-      "current_eur": 0.18873894834806887,
-      "spot_return_pct": -2.4819,
-      "leveraged_return_pct": -7.4456,
-      "open_pnl_eur": -0.3723,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-13T11:19:01.590651+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 22,
-          "red": 2,
-          "flat": 3
-        },
-        "15m": {
-          "green": 18,
-          "red": 2,
-          "flat": 7
-        },
-        "60m": {
-          "green": 5,
-          "red": 22,
-          "flat": 0
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.575539568345329,
-        "ret_15m_pct": 0.8658008658008587,
-        "ret_60m_pct": 0.2869440459110528
-      }
-    },
     {
       "coin": "TRX",
       "direction": "LONG",
       "entry_eur": 0.25582429802613293,
-      "current_eur": 0.25911586784550955,
-      "spot_return_pct": 1.2867,
-      "leveraged_return_pct": 3.86,
-      "open_pnl_eur": 0.193,
+      "current_eur": 0.258825718805248,
+      "spot_return_pct": 1.1732,
+      "leveraged_return_pct": 3.5197,
+      "open_pnl_eur": 0.176,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-13T22:34:02.323996+00:00",
@@ -105,10 +71,10 @@
       "coin": "HYPE",
       "direction": "SHORT",
       "entry_eur": 58.325118571561426,
-      "current_eur": 57.9320614239181,
-      "spot_return_pct": 0.6739,
-      "leveraged_return_pct": 2.0217,
-      "open_pnl_eur": 0.1011,
+      "current_eur": 57.67376942402531,
+      "spot_return_pct": 1.1168,
+      "leveraged_return_pct": 3.3503,
+      "open_pnl_eur": 0.1675,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-14T15:24:01.548883+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "DOT",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.16793,
-      "leveraged_return_pct": 3.503789,
-      "gross_pnl_eur": 0.175189,
-      "entry_time": "2026-12-10T07:19:02.470560+00:00",
-      "exit_time": "2026-12-10T11:49:01.698230+00:00"
-    },
     {
       "coin": "FET",
       "direction": "LONG",
@@ -296,6 +252,16 @@
       "gross_pnl_eur": 0.443188,
       "entry_time": "2026-12-13T08:24:02.240421+00:00",
       "exit_time": "2026-12-13T18:04:02.635817+00:00"
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45,
+      "entry_time": "2026-12-13T11:19:01.590651+00:00",
+      "exit_time": "2026-12-14T20:19:02.108581+00:00"
     },
     {
       "coin": "HYPE",
