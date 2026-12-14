@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04",
   "created_at": "2026-09-26T06:23:47.342463+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 48.08031935283489,
+  "realized_gross_eur": 48.41552471453148,
   "legs": [
     {
       "coin": "SUI",
@@ -16801,7 +16801,7 @@
     {
       "coin": "DOT",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.5114079020589872,
       "entry_time": "2026-12-13T12:38:01.380446+00:00",
       "margin_eur": 5.0,
@@ -16830,7 +16830,13 @@
         "ret_5m_pct": 0.2542218994007861,
         "ret_15m_pct": -0.05430847212164469,
         "ret_60m_pct": -0.5045954225986526
-      }
+      },
+      "exit_eur": 0.5228363467779322,
+      "exit_time": "2026-12-14T03:48:01.800486+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 2.234702,
+      "leveraged_return_pct": 6.704107,
+      "gross_pnl_eur": 0.335205
     },
     {
       "coin": "HYPE",
@@ -16944,6 +16950,40 @@
         "ret_5m_pct": -0.3357314148680901,
         "ret_15m_pct": -0.6217120994739367,
         "ret_60m_pct": 0.33800096571705573
+      }
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 3.3698553948832037e-06,
+      "entry_time": "2026-12-14T03:48:01.801334+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 3.3698553948832037e-06,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 25,
+          "red": 0,
+          "flat": 2
+        },
+        "15m": {
+          "green": 21,
+          "red": 4,
+          "flat": 2
+        },
+        "60m": {
+          "green": 1,
+          "red": 25,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.36887163817547197,
+        "ret_15m_pct": -0.03838245373543048,
+        "ret_60m_pct": -0.8160822610919105
       }
     }
   ]
