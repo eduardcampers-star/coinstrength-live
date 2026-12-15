@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T19:26:01.882213+00:00",
+  "generated_at": "2026-12-15T19:31:01.651189+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 39.6593,
-  "open_pnl_eur": -0.2966,
-  "paper_equity_gross_eur": 59.3627,
-  "open_count": 5,
-  "closed_count": 1066,
+  "realized_gross_eur": 39.2093,
+  "open_pnl_eur": -0.0576,
+  "paper_equity_gross_eur": 59.1517,
+  "open_count": 4,
+  "closed_count": 1067,
   "last_selection_hour": "2026-12-15T20",
   "latest_timestamp": "2026-12-15T20:15:01+01:00",
   "open_legs": [
@@ -18,10 +18,10 @@
       "spot_return_pct": 0.2581,
       "leveraged_return_pct": 0.7744,
       "open_pnl_eur": 0.0387,
-      "roll_active": false,
+      "roll_active": true,
       "hard_sl_usdt": 5.3951400000000005,
       "roll_activation_usdt": 5.64543,
-      "roll_stop_usdt": null
+      "roll_stop_usdt": 5.596177
     },
     {
       "coin": "LTC",
@@ -50,19 +50,6 @@
       "roll_stop_usdt": null
     },
     {
-      "coin": "LINK",
-      "direction": "SHORT",
-      "entry_eur": 6.474031403883675,
-      "current_eur": 6.578849721706864,
-      "spot_return_pct": -1.5933,
-      "leveraged_return_pct": -4.7798,
-      "open_pnl_eur": -0.239,
-      "roll_active": false,
-      "hard_sl_usdt": 7.17704,
-      "roll_activation_usdt": 6.86348,
-      "roll_stop_usdt": null
-    },
-    {
       "coin": "HBAR",
       "direction": "SHORT",
       "entry_eur": 0.041983102775972524,
@@ -77,14 +64,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "SHIB",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.7360461490489819,
-      "leveraged_return_pct": 2.2081384471469456,
-      "gross_pnl_eur": 0.11040692235734728
-    },
     {
       "coin": "RENDER",
       "direction": "SHORT",
@@ -172,6 +151,14 @@
       "spot_return_pct": 1.5117058222676256,
       "leveraged_return_pct": 4.535117466802877,
       "gross_pnl_eur": 0.22675587334014385
+    },
+    {
+      "coin": "LINK",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -2.9999999999999987,
+      "leveraged_return_pct": -8.999999999999995,
+      "gross_pnl_eur": -0.44999999999999973
     }
   ]
 }
