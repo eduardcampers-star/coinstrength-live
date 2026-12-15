@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-15T06:16:04.221688+00:00",
+  "generated_at": "2026-12-15T06:31:03.783681+00:00",
   "window": "rolling_24h",
   "strategy": "CoinPulse-BEAR-Reversal-v0.1",
   "events_24h": 11,
-  "strong_24h": 7,
+  "strong_24h": 6,
   "results": {
     "5m": {
       "canonical": {
         "n": 11,
-        "avg_return_pct": -0.0678,
+        "avg_return_pct": -0.0656,
         "positive": 5
       },
       "mover3d": {
         "n": 11,
-        "avg_return_pct": -0.0843,
-        "positive": 5
+        "avg_return_pct": -0.1082,
+        "positive": 4
       },
       "hybrid_rebound_v2": {
         "n": 11,
-        "avg_return_pct": -0.0985,
-        "positive": 6
+        "avg_return_pct": -0.1555,
+        "positive": 5
       }
     },
     "15m": {
       "canonical": {
-        "n": 11,
-        "avg_return_pct": -0.0947,
-        "positive": 5
+        "n": 10,
+        "avg_return_pct": -0.125,
+        "positive": 4
       },
       "mover3d": {
-        "n": 11,
-        "avg_return_pct": -0.1002,
-        "positive": 6
+        "n": 10,
+        "avg_return_pct": -0.1288,
+        "positive": 5
       },
       "hybrid_rebound_v2": {
-        "n": 11,
-        "avg_return_pct": -0.0684,
-        "positive": 6
+        "n": 10,
+        "avg_return_pct": -0.0976,
+        "positive": 5
       }
     },
     "30m": {
       "canonical": {
-        "n": 11,
-        "avg_return_pct": -0.178,
-        "positive": 6
+        "n": 10,
+        "avg_return_pct": -0.1976,
+        "positive": 5
       },
       "mover3d": {
-        "n": 11,
+        "n": 10,
         "avg_return_pct": -0.1659,
         "positive": 4
       },
       "hybrid_rebound_v2": {
-        "n": 11,
-        "avg_return_pct": -0.2237,
-        "positive": 4
+        "n": 10,
+        "avg_return_pct": -0.2557,
+        "positive": 3
       }
     },
     "rolling_09": {
       "canonical": {
         "n": 10,
-        "avg_return_pct": -5.8507,
+        "avg_return_pct": -0.8654,
         "positive": 0
       },
       "mover3d": {
         "n": 10,
-        "avg_return_pct": -0.8619,
+        "avg_return_pct": -0.816,
         "positive": 3
       },
       "hybrid_rebound_v2": {
         "n": 10,
-        "avg_return_pct": -1.1054,
+        "avg_return_pct": -1.183,
         "positive": 1
       }
     }
@@ -80,26 +80,6 @@
     "snapshots": 289
   },
   "recent_events": [
-    {
-      "trigger_time": "2026-12-14T07:01:00+00:00",
-      "level": "TRIGGER",
-      "signals": [
-        "FET",
-        "ONDO"
-      ],
-      "canonical": [
-        "DOT",
-        "TRX"
-      ],
-      "mover3d": [
-        "QNT",
-        "NEAR"
-      ],
-      "hybrid": [
-        "FET",
-        "QNT"
-      ]
-    },
     {
       "trigger_time": "2026-12-14T07:20:00+00:00",
       "level": "TRIGGER",
@@ -289,6 +269,26 @@
       ],
       "hybrid": [
         "FET",
+        "WLD"
+      ]
+    },
+    {
+      "trigger_time": "2026-12-15T06:20:00+00:00",
+      "level": "TRIGGER",
+      "signals": [
+        "AVAX",
+        "FET"
+      ],
+      "canonical": [
+        "DOT",
+        "QNT"
+      ],
+      "mover3d": [
+        "QNT",
+        "FET"
+      ],
+      "hybrid": [
+        "QNT",
         "WLD"
       ]
     }
