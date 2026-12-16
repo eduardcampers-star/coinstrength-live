@@ -1,71 +1,42 @@
 {
-  "generated_at": "2026-12-16T05:34:13.325618+00:00",
+  "generated_at": "2026-12-16T05:39:13.853771+00:00",
   "strategy": "KRAKEN_V05_CANDIDATE_B",
-  "kraken_live_timestamp": "2026-12-16T05:34:13.010469+00:00",
-  "film_timestamp": "2026-12-16T05:34:07.746481+00:00",
+  "kraken_live_timestamp": "2026-12-16T05:39:13.256209+00:00",
+  "film_timestamp": "2026-12-16T05:39:08.263381+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 3,
-      "red": 10,
-      "flat": 14
+      "green": 17,
+      "red": 3,
+      "flat": 7
     },
     "breadth_15m": {
-      "green": 7,
-      "red": 14,
-      "flat": 6
+      "green": 8,
+      "red": 12,
+      "flat": 7
     },
     "breadth_60m": {
-      "green": 12,
-      "red": 12,
-      "flat": 3
+      "green": 14,
+      "red": 11,
+      "flat": 2
     }
   },
   "opened_this_run": [],
   "start_pot_usd": 20.0,
-  "realized_gross_usd": -5.4778,
-  "open_pnl_usd": -0.021,
-  "paper_equity_gross_usd": 14.5012,
+  "realized_gross_usd": -5.4743,
+  "open_pnl_usd": 0.0,
+  "paper_equity_gross_usd": 14.5257,
   "estimated_costs_usd": 3.1773,
-  "paper_equity_est_net_usd": 11.324,
-  "open_count": 1,
-  "closed_count": 211,
-  "strategy_closed_count": 131,
+  "paper_equity_est_net_usd": 11.3485,
+  "open_count": 0,
+  "closed_count": 212,
+  "strategy_closed_count": 132,
   "technical_closed_count": 80,
   "strategy_win_count": 38,
-  "strategy_win_rate_pct": 29.00763358778626,
-  "open_legs": [
-    {
-      "coin": "LTC",
-      "direction": "LONG",
-      "entry_usd": 42.79,
-      "current_usd": 42.73,
-      "spot_return_pct": -0.1402,
-      "leveraged_return_pct": -0.4207,
-      "open_pnl_usd": -0.021,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-16T05:07:13.536001+00:00",
-      "entry_breadth": null,
-      "entry_move": null
-    }
-  ],
+  "strategy_win_rate_pct": 28.78787878787879,
+  "open_legs": [],
   "closed_legs": [
-    {
-      "coin": "PEPE",
-      "direction": "LONG",
-      "reason": "INVALID_NO_M2",
-      "spot_return_pct": 0.582617,
-      "leveraged_return_pct": 1.747852,
-      "gross_pnl_usd": 0.087393,
-      "fee_entry_usd": 0.0075,
-      "fee_exit_usd": 0.007543696301486045,
-      "net_pnl_usd": 0.07234890667060345,
-      "technical_close": true,
-      "entry_time": "2026-12-05T02:11:13.791346+00:00",
-      "exit_time": "2026-12-05T02:16:13.754055+00:00"
-    },
     {
       "coin": "ETH",
       "direction": "LONG",
@@ -289,6 +260,20 @@
       "technical_close": false,
       "entry_time": "2026-12-05T17:47:14.080536+00:00",
       "exit_time": "2026-12-05T18:18:14.096667+00:00"
+    },
+    {
+      "coin": "LTC",
+      "direction": "LONG",
+      "reason": "TIME30",
+      "spot_return_pct": 0.02337,
+      "leveraged_return_pct": 0.07011,
+      "gross_pnl_usd": 0.003505,
+      "fee_entry_usd": 0.0075,
+      "fee_exit_usd": 0.007501752745968684,
+      "net_pnl_usd": -0.011496260808600861,
+      "technical_close": false,
+      "entry_time": "2026-12-16T05:07:13.536001+00:00",
+      "exit_time": "2026-12-16T05:38:12.547009+00:00"
     },
     {
       "coin": "RENDER",
