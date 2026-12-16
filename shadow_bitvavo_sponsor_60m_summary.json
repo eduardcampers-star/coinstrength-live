@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T18:44:02.687242+00:00",
+  "generated_at": "2026-12-16T18:49:02.624246+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-16T19:30:01+01:00",
-  "film_timestamp": "2026-12-16T18:42:01.399708+00:00",
+  "latest_timestamp": "2026-12-16T19:45:01+01:00",
+  "film_timestamp": "2026-12-16T18:47:01.106073+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 26,
-      "red": 0,
+      "green": 25,
+      "red": 1,
       "flat": 1
     },
     "breadth_15m": {
-      "green": 25,
+      "green": 27,
       "red": 0,
-      "flat": 2
+      "flat": 0
     },
     "breadth_60m": {
       "green": 22,
@@ -24,57 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 60.0493,
-  "open_pnl_eur": 0.1514,
-  "paper_equity_gross_eur": 80.2007,
+  "realized_gross_eur": 60.2835,
+  "open_pnl_eur": 0.0204,
+  "paper_equity_gross_eur": 80.3039,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 44.82,
-  "paper_equity_est_net_eur": 35.3807,
-  "open_count": 3,
-  "closed_count": 498,
+  "estimated_costs_eur": 44.91,
+  "paper_equity_est_net_eur": 35.3939,
+  "open_count": 2,
+  "closed_count": 499,
   "open_legs": [
-    {
-      "coin": "AVAX",
-      "direction": "SHORT",
-      "entry_eur": 5.23631956744663,
-      "current_eur": 5.145212666291925,
-      "spot_return_pct": 1.7399,
-      "leveraged_return_pct": 5.2197,
-      "open_pnl_eur": 0.261,
-      "roll_active": true,
-      "roll_stop_eur": 5.154571241340572,
-      "entry_time": "2026-12-16T10:34:01.899119+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 2,
-          "red": 24,
-          "flat": 1
-        },
-        "15m": {
-          "green": 5,
-          "red": 19,
-          "flat": 3
-        },
-        "60m": {
-          "green": 22,
-          "red": 4,
-          "flat": 1
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.3913198150124586,
-        "ret_15m_pct": 0.2842928216062468,
-        "ret_60m_pct": 1.0202255235367996
-      }
-    },
     {
       "coin": "PEPE",
       "direction": "LONG",
       "entry_eur": 3.3190396113602394e-06,
-      "current_eur": 3.313753044781713e-06,
-      "spot_return_pct": -0.1593,
-      "leveraged_return_pct": -0.4778,
-      "open_pnl_eur": -0.0239,
+      "current_eur": 3.332677534195241e-06,
+      "spot_return_pct": 0.4109,
+      "leveraged_return_pct": 1.2327,
+      "open_pnl_eur": 0.0616,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-16T15:49:01.787770+00:00",
@@ -105,10 +71,10 @@
       "coin": "LTC",
       "direction": "LONG",
       "entry_eur": 37.93457943925234,
-      "current_eur": 37.71781899943789,
-      "spot_return_pct": -0.5714,
-      "leveraged_return_pct": -1.7142,
-      "open_pnl_eur": -0.0857,
+      "current_eur": 37.83024170882519,
+      "spot_return_pct": -0.275,
+      "leveraged_return_pct": -0.8251,
+      "open_pnl_eur": -0.0413,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-16T16:24:02.161503+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "XLM",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 2.954589,
-      "leveraged_return_pct": 8.863767,
-      "gross_pnl_eur": 0.443188,
-      "entry_time": "2026-12-13T08:24:02.240421+00:00",
-      "exit_time": "2026-12-13T18:04:02.635817+00:00"
-    },
     {
       "coin": "WLD",
       "direction": "LONG",
@@ -326,6 +282,16 @@
       "gross_pnl_eur": 0.253649,
       "entry_time": "2026-12-16T08:14:02.201333+00:00",
       "exit_time": "2026-12-16T12:49:02.386199+00:00"
+    },
+    {
+      "coin": "AVAX",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.561179,
+      "leveraged_return_pct": 4.683537,
+      "gross_pnl_eur": 0.234177,
+      "entry_time": "2026-12-16T10:34:01.899119+00:00",
+      "exit_time": "2026-12-16T18:49:02.623598+00:00"
     },
     {
       "coin": "QNT",
