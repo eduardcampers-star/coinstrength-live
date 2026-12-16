@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T14:59:09.200280+00:00",
+  "generated_at": "2026-12-16T15:04:10.917941+00:00",
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
-  "latest_timestamp": "2026-12-16T15:45:01+01:00",
-  "film_timestamp": "2026-12-16T14:57:01.567322+00:00",
+  "latest_timestamp": "2026-12-16T16:00:01+01:00",
+  "film_timestamp": "2026-12-16T15:02:01.350861+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 2,
-      "red": 23,
-      "flat": 2
+      "green": 9,
+      "red": 11,
+      "flat": 7
     },
     "breadth_15m": {
-      "green": 2,
-      "red": 25,
-      "flat": 0
+      "green": 1,
+      "red": 23,
+      "flat": 3
     },
     "breadth_60m": {
       "green": 0,
@@ -24,57 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 72.4228,
-  "open_pnl_eur": 0.3855,
-  "paper_equity_gross_eur": 92.8083,
+  "realized_gross_eur": 72.5135,
+  "open_pnl_eur": 0.2386,
+  "paper_equity_gross_eur": 92.7521,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 50.22,
-  "paper_equity_est_net_eur": 42.5883,
-  "open_count": 2,
-  "closed_count": 558,
+  "estimated_costs_eur": 50.31,
+  "paper_equity_est_net_eur": 42.4421,
+  "open_count": 1,
+  "closed_count": 559,
   "open_legs": [
-    {
-      "coin": "TRX",
-      "direction": "LONG",
-      "entry_eur": 0.25979400575299244,
-      "current_eur": 0.2616677560930059,
-      "spot_return_pct": 0.7212,
-      "leveraged_return_pct": 2.1637,
-      "open_pnl_eur": 0.1082,
-      "roll_active": true,
-      "roll_stop_eur": 0.2613643622472747,
-      "entry_time": "2026-12-15T21:48:10.312741+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 8,
-          "red": 5,
-          "flat": 14
-        },
-        "15m": {
-          "green": 21,
-          "red": 2,
-          "flat": 4
-        },
-        "60m": {
-          "green": 1,
-          "red": 26,
-          "flat": 0
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.03929974991068175,
-        "ret_15m_pct": 0.04287398620885785,
-        "ret_60m_pct": -0.13908701854493666
-      }
-    },
     {
       "coin": "SUI",
       "direction": "SHORT",
       "entry_eur": 0.4923419660261766,
-      "current_eur": 0.48323839760948734,
-      "spot_return_pct": 1.849,
-      "leveraged_return_pct": 5.5471,
-      "open_pnl_eur": 0.2774,
+      "current_eur": 0.4845091452034341,
+      "spot_return_pct": 1.5909,
+      "leveraged_return_pct": 4.7728,
+      "open_pnl_eur": 0.2386,
       "roll_active": true,
       "roll_stop_eur": 0.48694439779830195,
       "entry_time": "2026-12-16T00:48:09.829636+00:00",
@@ -103,16 +69,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "AVAX",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.455725,
-      "leveraged_return_pct": 4.367175,
-      "gross_pnl_eur": 0.218359,
-      "entry_time": "2026-12-12T14:58:10.343684+00:00",
-      "exit_time": "2026-12-13T01:17:11.700898+00:00"
-    },
     {
       "coin": "PEPE",
       "direction": "LONG",
@@ -302,6 +258,16 @@
       "gross_pnl_eur": 0.23005,
       "entry_time": "2026-12-15T18:23:10.721740+00:00",
       "exit_time": "2026-12-16T00:47:10.372570+00:00"
+    },
+    {
+      "coin": "TRX",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.604462,
+      "leveraged_return_pct": 1.813387,
+      "gross_pnl_eur": 0.090669,
+      "entry_time": "2026-12-15T21:48:10.312741+00:00",
+      "exit_time": "2026-12-16T15:02:09.525483+00:00"
     }
   ]
 }

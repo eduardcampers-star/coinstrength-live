@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 60.33466329707055,
+  "realized_gross_eur": 60.49933926117689,
   "legs": [
     {
       "coin": "SUI",
@@ -19685,7 +19685,7 @@
     {
       "coin": "TRX",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.2585261592788774,
       "entry_time": "2026-12-15T15:24:02.556948+00:00",
       "margin_eur": 5.0,
@@ -19714,7 +19714,13 @@
         "ret_5m_pct": 0.19400732916579067,
         "ret_15m_pct": 0.20840819259793086,
         "ret_60m_pct": 0.17241379310346527
-      }
+      },
+      "exit_eur": 0.2613643622472747,
+      "exit_time": "2026-12-16T15:04:02.517446+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.09784,
+      "leveraged_return_pct": 3.293519,
+      "gross_pnl_eur": 0.164676
     },
     {
       "coin": "HYPE",
@@ -19884,9 +19890,9 @@
       "entry_time": "2026-12-16T10:34:01.899119+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 5.23631956744663,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 5.151175811870099,
+      "roll_stop_eur": 5.19753639417693,
       "entry_breadth": {
         "5m": {
           "green": 2,
