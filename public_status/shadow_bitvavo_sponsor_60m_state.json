@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 60.49933926117689,
+  "realized_gross_eur": 60.04933926117689,
   "legs": [
     {
       "coin": "SUI",
@@ -19919,7 +19919,7 @@
     {
       "coin": "QNT",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 105.83566760037348,
       "entry_time": "2026-12-16T12:34:01.603416+00:00",
       "margin_eur": 5.0,
@@ -19948,6 +19948,46 @@
         "ret_5m_pct": 0.28258565877783415,
         "ret_15m_pct": 0.4600141542816738,
         "ret_60m_pct": 0.7362725095360512
+      },
+      "exit_eur": 102.66059757236228,
+      "exit_time": "2026-12-16T15:49:01.787423+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
+    },
+    {
+      "coin": "PEPE",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 3.3190396113602394e-06,
+      "entry_time": "2026-12-16T15:49:01.787770+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 3.3190396113602394e-06,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 26,
+          "red": 0,
+          "flat": 1
+        },
+        "15m": {
+          "green": 16,
+          "red": 4,
+          "flat": 7
+        },
+        "60m": {
+          "green": 4,
+          "red": 21,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 1.1092560627069314,
+        "ret_15m_pct": 0.5572284918244907,
+        "ret_60m_pct": 0.60252836669763
       }
     }
   ]
