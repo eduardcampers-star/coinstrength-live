@@ -1,28 +1,15 @@
 {
-  "generated_at": "2026-12-16T09:21:02.291108+00:00",
+  "generated_at": "2026-12-16T09:26:01.795428+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 40.6238,
-  "open_pnl_eur": -0.3122,
-  "paper_equity_gross_eur": 60.3116,
-  "open_count": 6,
-  "closed_count": 1075,
+  "realized_gross_eur": 40.4875,
+  "open_pnl_eur": -0.1493,
+  "paper_equity_gross_eur": 60.3382,
+  "open_count": 3,
+  "closed_count": 1078,
   "last_selection_hour": "2026-12-16T10",
   "latest_timestamp": "2026-12-16T10:15:01+01:00",
   "open_legs": [
-    {
-      "coin": "HBAR",
-      "direction": "SHORT",
-      "entry_eur": 0.041983102775972524,
-      "current_eur": 0.04206600783143763,
-      "spot_return_pct": -0.1971,
-      "leveraged_return_pct": -0.5912,
-      "open_pnl_eur": -0.0296,
-      "roll_active": false,
-      "hard_sl_usdt": 0.0465766,
-      "roll_activation_usdt": 0.044541700000000004,
-      "roll_stop_usdt": null
-    },
     {
       "coin": "ADA",
       "direction": "LONG",
@@ -34,19 +21,6 @@
       "roll_active": false,
       "hard_sl_usdt": 0.117661,
       "roll_activation_usdt": 0.12311949999999999,
-      "roll_stop_usdt": null
-    },
-    {
-      "coin": "ETH",
-      "direction": "LONG",
-      "entry_eur": 1303.9419858683527,
-      "current_eur": 1286.4255081111319,
-      "spot_return_pct": -1.3433,
-      "leveraged_return_pct": -4.03,
-      "open_pnl_eur": -0.2015,
-      "roll_active": false,
-      "hard_sl_usdt": 1360.4443999999999,
-      "roll_activation_usdt": 1423.5577999999998,
       "roll_stop_usdt": null
     },
     {
@@ -74,46 +48,9 @@
       "hard_sl_usdt": 65.21548,
       "roll_activation_usdt": 62.366260000000004,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "LINK",
-      "direction": "SHORT",
-      "entry_eur": 6.52683471304995,
-      "current_eur": 6.497296289390267,
-      "spot_return_pct": 0.4546,
-      "leveraged_return_pct": 1.3639,
-      "open_pnl_eur": 0.0682,
-      "roll_active": false,
-      "hard_sl_usdt": 7.2275100000000005,
-      "roll_activation_usdt": 6.911745,
-      "roll_stop_usdt": null
     }
   ],
   "closed_legs": [
-    {
-      "coin": "HBAR",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 2.173713154421475,
-      "leveraged_return_pct": 6.521139463264425,
-      "gross_pnl_eur": 0.32605697316322124
-    },
-    {
-      "coin": "RENDER",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.7212678936605377,
-      "leveraged_return_pct": 2.163803680981613,
-      "gross_pnl_eur": 0.10819018404908064
-    },
-    {
-      "coin": "DOT",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 3.2855219476208175,
-      "leveraged_return_pct": 9.856565842862452,
-      "gross_pnl_eur": 0.49282829214312257
-    },
     {
       "coin": "LTC",
       "direction": "LONG",
@@ -145,6 +82,14 @@
       "spot_return_pct": -2.9999999999999987,
       "leveraged_return_pct": -8.999999999999995,
       "gross_pnl_eur": -0.44999999999999973
+    },
+    {
+      "coin": "HBAR",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.6619195046439907,
+      "leveraged_return_pct": 1.985758513931972,
+      "gross_pnl_eur": 0.0992879256965986
     },
     {
       "coin": "HYPE",
@@ -179,12 +124,28 @@
       "gross_pnl_eur": 0.4266226689271024
     },
     {
+      "coin": "ETH",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000138,
+      "leveraged_return_pct": -9.00000000000004,
+      "gross_pnl_eur": -0.45000000000000207
+    },
+    {
       "coin": "DOGE",
       "direction": "SHORT",
       "reason": "ROLLING_09",
       "spot_return_pct": 1.0268703662098608,
       "leveraged_return_pct": 3.080611098629583,
       "gross_pnl_eur": 0.15403055493147913
+    },
+    {
+      "coin": "LINK",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.4294570329200589,
+      "leveraged_return_pct": 4.288371098760177,
+      "gross_pnl_eur": 0.21441855493800882
     }
   ]
 }
