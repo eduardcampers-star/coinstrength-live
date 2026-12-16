@@ -6371,10 +6371,90 @@
       "spot_return_pct": -2.528445,
       "leveraged_return_pct": -7.585335,
       "gross_pnl_usd": -0.379267
+    },
+    {
+      "coin": "LTC",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 42.79,
+      "entry_time": "2026-12-16T05:07:13.536001+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": 42.64,
+      "price_m2_time": "2026-12-16T05:09:14.074999+00:00",
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-16T05:02:00+00:00",
+      "market_confirm_time": "2026-12-16T05:06:00+00:00",
+      "market_momentum_2_4_pct": 0.026055,
+      "move60_rank": 1,
+      "move60_pct": 2.194656,
+      "basket_id": "V05B:2026-12-16T05:07:13.528852+00:00:LTC,NEAR,RENDER,UNI"
+    },
+    {
+      "coin": "RENDER",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 0.981,
+      "entry_time": "2026-12-16T05:07:13.536024+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": 0.9811,
+      "price_m2_time": "2026-12-16T05:09:14.075227+00:00",
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-16T05:02:00+00:00",
+      "market_confirm_time": "2026-12-16T05:06:00+00:00",
+      "market_momentum_2_4_pct": 0.026055,
+      "move60_rank": 2,
+      "move60_pct": -1.138769,
+      "basket_id": "V05B:2026-12-16T05:07:13.528852+00:00:LTC,NEAR,RENDER,UNI"
+    },
+    {
+      "coin": "NEAR",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 2.3272,
+      "entry_time": "2026-12-16T05:07:13.536033+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": 2.3301,
+      "price_m2_time": "2026-12-16T05:09:14.075393+00:00",
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-16T05:02:00+00:00",
+      "market_confirm_time": "2026-12-16T05:06:00+00:00",
+      "market_momentum_2_4_pct": 0.026055,
+      "move60_rank": 3,
+      "move60_pct": -0.952219,
+      "basket_id": "V05B:2026-12-16T05:07:13.528852+00:00:LTC,NEAR,RENDER,UNI"
+    },
+    {
+      "coin": "UNI",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_usd": 3.838,
+      "entry_time": "2026-12-16T05:07:13.536039+00:00",
+      "margin_usd": 5.0,
+      "leverage": 3.0,
+      "price_m2": 3.846,
+      "price_m2_time": "2026-12-16T05:09:14.075543+00:00",
+      "price_m4": null,
+      "price_m4_time": null,
+      "decision": null,
+      "market_go_time": "2026-12-16T05:02:00+00:00",
+      "market_confirm_time": "2026-12-16T05:06:00+00:00",
+      "market_momentum_2_4_pct": 0.026055,
+      "move60_rank": 4,
+      "move60_pct": -0.929032,
+      "basket_id": "V05B:2026-12-16T05:07:13.528852+00:00:LTC,NEAR,RENDER,UNI"
     }
   ],
   "market_event": {
-    "status": "WAIT_CONFIRM",
+    "status": "ACTIVE",
     "go_time": "2026-12-16T05:02:00+00:00",
     "breadth_prev": {
       "green": 23,
@@ -6386,9 +6466,44 @@
       "red": 1,
       "flat": 4
     },
-    "created_at": "2026-12-16T05:03:13.218918+00:00"
+    "created_at": "2026-12-16T05:03:13.218918+00:00",
+    "confirm_time": "2026-12-16T05:06:00+00:00",
+    "market_momentum_2_4_pct": 0.026055,
+    "confirm_n": 27,
+    "top4": [
+      {
+        "rank": 1,
+        "coin": "LTC",
+        "move60_pct": 2.194656
+      },
+      {
+        "rank": 2,
+        "coin": "RENDER",
+        "move60_pct": -1.138769
+      },
+      {
+        "rank": 3,
+        "coin": "NEAR",
+        "move60_pct": -0.952219
+      },
+      {
+        "rank": 4,
+        "coin": "UNI",
+        "move60_pct": -0.929032
+      }
+    ],
+    "top4_locked": true,
+    "top4_lock_time": "2026-12-16T05:07:13.528852+00:00",
+    "basket_id": "V05B:2026-12-16T05:07:13.528852+00:00:LTC,NEAR,RENDER,UNI",
+    "entry_time": "2026-12-16T05:07:13.536055+00:00",
+    "opened_coins": [
+      "LTC",
+      "RENDER",
+      "NEAR",
+      "UNI"
+    ]
   },
-  "last_market_breadth_green": 1,
+  "last_market_breadth_green": 14,
   "market_burst_locked": false,
   "pending_events": []
 }
