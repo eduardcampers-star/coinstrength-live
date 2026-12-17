@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-17T15:34:01.803017+00:00",
+  "generated_at": "2026-12-17T15:39:02.064646+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-17T16:30:01+01:00",
-  "film_timestamp": "2026-12-17T15:32:01.678893+00:00",
+  "film_timestamp": "2026-12-17T15:37:01.557810+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 4,
-      "red": 17,
-      "flat": 6
-    },
-    "breadth_15m": {
       "green": 1,
       "red": 25,
       "flat": 1
     },
+    "breadth_15m": {
+      "green": 2,
+      "red": 24,
+      "flat": 1
+    },
     "breadth_60m": {
-      "green": 25,
-      "red": 0,
+      "green": 22,
+      "red": 3,
       "flat": 2
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "WLD"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 59.9442,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 45.27,
   "paper_equity_est_net_eur": 34.6742,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 503,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "WLD",
+      "direction": "SHORT",
+      "entry_eur": 0.21275205377147124,
+      "current_eur": 0.21275205377147124,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-17T15:39:02.063666+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 1,
+          "red": 25,
+          "flat": 1
+        },
+        "15m": {
+          "green": 2,
+          "red": 24,
+          "flat": 1
+        },
+        "60m": {
+          "green": 22,
+          "red": 3,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.04409171075836493,
+        "ret_15m_pct": 1.3398838767306742,
+        "ret_60m_pct": 4.7069681587448065
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "ADA",
