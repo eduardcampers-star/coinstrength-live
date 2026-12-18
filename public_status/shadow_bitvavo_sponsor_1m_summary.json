@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T21:59:01.912825+00:00",
+  "generated_at": "2026-12-18T22:04:02.671456+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-18T22:45:01+01:00",
-  "film_timestamp": "2026-12-18T21:57:01.474731+00:00",
+  "latest_timestamp": "2026-12-18T23:00:01+01:00",
+  "film_timestamp": "2026-12-18T22:02:02.023397+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
+      "green": 1,
+      "red": 23,
+      "flat": 3
+    },
+    "breadth_15m": {
       "green": 27,
       "red": 0,
       "flat": 0
-    },
-    "breadth_15m": {
-      "green": 26,
-      "red": 0,
-      "flat": 1
     },
     "breadth_60m": {
       "green": 26,
@@ -24,57 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 88.6336,
-  "open_pnl_eur": -0.5527,
-  "paper_equity_gross_eur": 108.0809,
+  "realized_gross_eur": 88.1836,
+  "open_pnl_eur": -0.1155,
+  "paper_equity_gross_eur": 108.0682,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 51.84,
-  "paper_equity_est_net_eur": 56.2409,
-  "open_count": 3,
-  "closed_count": 576,
+  "estimated_costs_eur": 51.93,
+  "paper_equity_est_net_eur": 56.1382,
+  "open_count": 2,
+  "closed_count": 577,
   "open_legs": [
-    {
-      "coin": "QNT",
-      "direction": "SHORT",
-      "entry_eur": 110.82093045024806,
-      "current_eur": 113.71428571428572,
-      "spot_return_pct": -2.6108,
-      "leveraged_return_pct": -7.8325,
-      "open_pnl_eur": -0.3916,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-18T15:43:01.819499+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 0,
-          "red": 25,
-          "flat": 2
-        },
-        "15m": {
-          "green": 0,
-          "red": 25,
-          "flat": 2
-        },
-        "60m": {
-          "green": 21,
-          "red": 6,
-          "flat": 0
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": -0.32187023547348703,
-        "ret_15m_pct": -0.6919831223628603,
-        "ret_60m_pct": 0.5897939994871537
-      }
-    },
     {
       "coin": "BCH",
       "direction": "SHORT",
       "entry_eur": 165.93437412358603,
-      "current_eur": 167.52224824355974,
-      "spot_return_pct": -0.9569,
-      "leveraged_return_pct": -2.8708,
-      "open_pnl_eur": -0.1435,
+      "current_eur": 168.8395616746277,
+      "spot_return_pct": -1.7508,
+      "leveraged_return_pct": -5.2524,
+      "open_pnl_eur": -0.2626,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-18T17:23:03.056850+00:00",
@@ -105,10 +71,10 @@
       "coin": "HBAR",
       "direction": "LONG",
       "entry_eur": 0.04444548344866281,
-      "current_eur": 0.04439344262295083,
-      "spot_return_pct": -0.1171,
-      "leveraged_return_pct": -0.3513,
-      "open_pnl_eur": -0.0176,
+      "current_eur": 0.04488152102650557,
+      "spot_return_pct": 0.9811,
+      "leveraged_return_pct": 2.9432,
+      "open_pnl_eur": 0.1472,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-18T20:08:02.314694+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "DOGE",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 2.266697,
-      "leveraged_return_pct": 6.800091,
-      "gross_pnl_eur": 0.340005,
-      "entry_time": "2026-12-16T00:48:01.850734+00:00",
-      "exit_time": "2026-12-16T18:47:02.740191+00:00"
-    },
     {
       "coin": "HYPE",
       "direction": "SHORT",
@@ -336,6 +292,16 @@
       "gross_pnl_eur": 0.13365,
       "entry_time": "2026-12-18T10:28:02.992452+00:00",
       "exit_time": "2026-12-18T13:17:02.451282+00:00"
+    },
+    {
+      "coin": "QNT",
+      "direction": "SHORT",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45,
+      "entry_time": "2026-12-18T15:43:01.819499+00:00",
+      "exit_time": "2026-12-18T22:02:02.431117+00:00"
     }
   ]
 }
