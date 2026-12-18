@@ -1,46 +1,48 @@
 {
-  "generated_at": "2026-12-18T20:29:02.245954+00:00",
+  "generated_at": "2026-12-18T20:34:01.966127+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-18T21:15:01+01:00",
-  "film_timestamp": "2026-12-18T20:27:01.676771+00:00",
+  "latest_timestamp": "2026-12-18T21:30:01+01:00",
+  "film_timestamp": "2026-12-18T20:32:01.335752+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 2,
     "breadth_5m": {
-      "green": 3,
-      "red": 13,
-      "flat": 11
+      "green": 25,
+      "red": 0,
+      "flat": 2
     },
     "breadth_15m": {
-      "green": 6,
-      "red": 15,
-      "flat": 6
+      "green": 19,
+      "red": 6,
+      "flat": 2
     },
     "breadth_60m": {
-      "green": 8,
+      "green": 7,
       "red": 16,
-      "flat": 3
+      "flat": 4
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "TAO"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 59.7406,
-  "open_pnl_eur": -0.2242,
-  "paper_equity_gross_eur": 79.5163,
+  "open_pnl_eur": -0.2271,
+  "paper_equity_gross_eur": 79.5135,
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 45.81,
-  "paper_equity_est_net_eur": 33.7063,
-  "open_count": 1,
+  "paper_equity_est_net_eur": 33.7035,
+  "open_count": 2,
   "closed_count": 509,
   "open_legs": [
     {
       "coin": "ONDO",
       "direction": "SHORT",
       "entry_eur": 0.19762550247733007,
-      "current_eur": 0.20057976435384328,
-      "spot_return_pct": -1.4949,
-      "leveraged_return_pct": -4.4846,
-      "open_pnl_eur": -0.2242,
+      "current_eur": 0.2006172839506173,
+      "spot_return_pct": -1.5139,
+      "leveraged_return_pct": -4.5416,
+      "open_pnl_eur": -0.2271,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-18T17:19:02.121065+00:00",
@@ -65,6 +67,40 @@
         "ret_5m_pct": -0.2361832782239004,
         "ret_15m_pct": 0.4757373929590969,
         "ret_60m_pct": 1.2464046021092967
+      }
+    },
+    {
+      "coin": "TAO",
+      "direction": "LONG",
+      "entry_eur": 152.75907220351667,
+      "current_eur": 152.75907220351667,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-18T20:34:01.965443+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 25,
+          "red": 0,
+          "flat": 2
+        },
+        "15m": {
+          "green": 19,
+          "red": 6,
+          "flat": 2
+        },
+        "60m": {
+          "green": 7,
+          "red": 16,
+          "flat": 4
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.723083522274659,
+        "ret_15m_pct": 1.4128825271470857,
+        "ret_60m_pct": 1.3128698224851965
       }
     }
   ],
