@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-18T00:33:02.827688+00:00",
+  "generated_at": "2026-12-18T00:38:03.118724+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-18T01:30:02+01:00",
-  "film_timestamp": "2026-12-18T00:32:01.704496+00:00",
+  "film_timestamp": "2026-12-18T00:37:01.506676+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 1,
     "breadth_5m": {
-      "green": 18,
-      "red": 3,
-      "flat": 6
+      "green": 0,
+      "red": 23,
+      "flat": 4
     },
     "breadth_15m": {
-      "green": 13,
-      "red": 11,
-      "flat": 3
+      "green": 5,
+      "red": 17,
+      "flat": 5
     },
     "breadth_60m": {
-      "green": 25,
+      "green": 26,
       "red": 1,
-      "flat": 1
+      "flat": 0
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "WLD"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 50.7124,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 39.87,
   "paper_equity_est_net_eur": 30.8424,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 443,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "WLD",
+      "direction": "SHORT",
+      "entry_eur": 0.21182495344506516,
+      "current_eur": 0.21182495344506516,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-18T00:38:03.116479+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 23,
+          "flat": 4
+        },
+        "15m": {
+          "green": 5,
+          "red": 17,
+          "flat": 5
+        },
+        "60m": {
+          "green": 26,
+          "red": 1,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.3082342580361108,
+        "ret_15m_pct": -0.22036139268399868,
+        "ret_60m_pct": 2.2121896162528243
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "WLD",
