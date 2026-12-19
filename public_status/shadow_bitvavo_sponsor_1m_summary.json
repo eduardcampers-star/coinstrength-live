@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-19T20:29:03.002072+00:00",
+  "generated_at": "2026-12-19T20:34:02.491472+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-19T21:15:01+01:00",
-  "film_timestamp": "2026-12-19T20:27:01.300458+00:00",
+  "latest_timestamp": "2026-12-19T21:30:01+01:00",
+  "film_timestamp": "2026-12-19T20:32:02.011034+00:00",
   "trigger": {
     "direction": "LONG",
-    "target_legs": 4,
+    "target_legs": 5,
     "breadth_5m": {
+      "green": 18,
+      "red": 1,
+      "flat": 8
+    },
+    "breadth_15m": {
       "green": 26,
       "red": 0,
       "flat": 1
     },
-    "breadth_15m": {
-      "green": 22,
-      "red": 2,
-      "flat": 3
-    },
     "breadth_60m": {
-      "green": 8,
+      "green": 7,
       "red": 16,
-      "flat": 3
+      "flat": 4
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 88.0807,
-  "open_pnl_eur": -0.1003,
-  "paper_equity_gross_eur": 107.9804,
+  "open_pnl_eur": -0.1342,
+  "paper_equity_gross_eur": 107.9465,
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 52.38,
-  "paper_equity_est_net_eur": 55.6004,
-  "open_count": 3,
+  "paper_equity_est_net_eur": 55.5665,
+  "open_count": 4,
   "closed_count": 582,
   "open_legs": [
     {
       "coin": "LINK",
       "direction": "SHORT",
       "entry_eur": 7.345008428544671,
-      "current_eur": 7.352445193929174,
-      "spot_return_pct": -0.1012,
-      "leveraged_return_pct": -0.3037,
-      "open_pnl_eur": -0.0152,
+      "current_eur": 7.360187353629978,
+      "spot_return_pct": -0.2067,
+      "leveraged_return_pct": -0.62,
+      "open_pnl_eur": -0.031,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-18T22:23:03.142276+00:00",
@@ -71,10 +71,10 @@
       "coin": "BCH",
       "direction": "SHORT",
       "entry_eur": 172.49742485251429,
-      "current_eur": 169.8238710886266,
-      "spot_return_pct": 1.5499,
-      "leveraged_return_pct": 4.6497,
-      "open_pnl_eur": 0.2325,
+      "current_eur": 169.94847775175646,
+      "spot_return_pct": 1.4777,
+      "leveraged_return_pct": 4.433,
+      "open_pnl_eur": 0.2217,
       "roll_active": true,
       "roll_stop_eur": 171.18044007490633,
       "entry_time": "2026-12-19T02:33:02.763973+00:00",
@@ -105,10 +105,10 @@
       "coin": "MOODENG",
       "direction": "LONG",
       "entry_eur": 0.023707865168539323,
-      "current_eur": 0.023205920929361065,
-      "spot_return_pct": -2.1172,
-      "leveraged_return_pct": -6.3516,
-      "open_pnl_eur": -0.3176,
+      "current_eur": 0.023194379391100705,
+      "spot_return_pct": -2.1659,
+      "leveraged_return_pct": -6.4977,
+      "open_pnl_eur": -0.3249,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-19T03:08:01.663203+00:00",
@@ -133,6 +133,40 @@
         "ret_5m_pct": 0.4340962904498813,
         "ret_15m_pct": 0.07864726700745894,
         "ret_60m_pct": 1.5968063872255467
+      }
+    },
+    {
+      "coin": "HBAR",
+      "direction": "LONG",
+      "entry_eur": 0.04526463700234193,
+      "current_eur": 0.04526463700234193,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-19T20:33:02.004007+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 18,
+          "red": 1,
+          "flat": 8
+        },
+        "15m": {
+          "green": 26,
+          "red": 0,
+          "flat": 1
+        },
+        "60m": {
+          "green": 7,
+          "red": 16,
+          "flat": 4
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.2902757619738683,
+        "ret_15m_pct": 0.5822416302765809,
+        "ret_60m_pct": 0.2694859038142816
       }
     }
   ],
