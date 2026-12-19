@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 76.96285496687982,
+  "realized_gross_eur": 76.51285496687981,
   "legs": [
     {
       "coin": "FET",
@@ -23623,7 +23623,7 @@
     {
       "coin": "LINK",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 7.208649255827014,
       "entry_time": "2026-12-18T15:33:10.510252+00:00",
       "entry_move_8h_pct": 1.0099685204616904,
@@ -23653,7 +23653,13 @@
         "ret_5m_pct": -0.2726918582002358,
         "ret_15m_pct": -0.05205622071837723,
         "ret_60m_pct": 1.3861386138613874
-      }
+      },
+      "exit_eur": 7.424908733501825,
+      "exit_time": "2026-12-19T00:47:09.333816+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     },
     {
       "coin": "TAO",
@@ -23664,9 +23670,9 @@
       "entry_move_8h_pct": 4.137975006375938,
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 152.75907220351667,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 157.00636942675158,
+      "roll_stop_eur": 155.5933121019108,
       "entry_breadth": {
         "5m": {
           "green": 25,
