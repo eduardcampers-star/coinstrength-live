@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 79.9406749747321,
+  "realized_gross_eur": 79.4906749747321,
   "legs": [
     {
       "coin": "FET",
@@ -23992,7 +23992,7 @@
     {
       "coin": "DOT",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.5565029985007497,
       "entry_time": "2026-12-19T16:33:11.886011+00:00",
       "entry_move_8h_pct": -0.8514190317195358,
@@ -24022,7 +24022,13 @@
         "ret_5m_pct": 0.06735140596061395,
         "ret_15m_pct": 0.35460992907803135,
         "ret_60m_pct": 0.42244001351809946
-      }
+      },
+      "exit_eur": 0.5398079085457271,
+      "exit_time": "2026-12-20T23:02:09.980952+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     },
     {
       "coin": "SUI",
@@ -24303,6 +24309,76 @@
         "ret_5m_pct": 0.5277044854881341,
         "ret_15m_pct": -0.574112734864296,
         "ret_60m_pct": -0.9875259875259834
+      }
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 0.22363738527814198,
+      "entry_time": "2026-12-20T23:03:10.649967+00:00",
+      "entry_move_8h_pct": -4.594486616060733,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 0.22363738527814198,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 27,
+          "red": 0,
+          "flat": 0
+        },
+        "15m": {
+          "green": 22,
+          "red": 1,
+          "flat": 4
+        },
+        "60m": {
+          "green": 0,
+          "red": 26,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.5031446540880502,
+        "ret_15m_pct": 0.37688442211054607,
+        "ret_60m_pct": -0.991325898389106
+      }
+    },
+    {
+      "coin": "SUI",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 0.542610975838172,
+      "entry_time": "2026-12-20T23:04:10.673484+00:00",
+      "entry_move_8h_pct": -2.3757371524852577,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 0.542610975838172,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 27,
+          "red": 0,
+          "flat": 0
+        },
+        "15m": {
+          "green": 22,
+          "red": 1,
+          "flat": 4
+        },
+        "60m": {
+          "green": 0,
+          "red": 26,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.43177892918826455,
+        "ret_15m_pct": 0.43177892918826455,
+        "ret_60m_pct": -0.8863132776546712
       }
     }
   ]
