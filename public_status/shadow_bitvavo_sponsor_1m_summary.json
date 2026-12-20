@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T23:04:02.167380+00:00",
+  "generated_at": "2026-12-20T23:09:01.610024+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-21T00:00:01+01:00",
-  "film_timestamp": "2026-12-20T23:02:01.628546+00:00",
+  "film_timestamp": "2026-12-20T23:07:01.488656+00:00",
   "trigger": {
     "direction": "LONG",
-    "target_legs": 4,
+    "target_legs": 5,
     "breadth_5m": {
+      "green": 24,
+      "red": 0,
+      "flat": 3
+    },
+    "breadth_15m": {
       "green": 27,
       "red": 0,
       "flat": 0
     },
-    "breadth_15m": {
-      "green": 22,
-      "red": 1,
-      "flat": 4
-    },
     "breadth_60m": {
-      "green": 0,
-      "red": 26,
+      "green": 2,
+      "red": 24,
       "flat": 1
     }
   },
@@ -30,7 +30,7 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 52.65,
   "paper_equity_est_net_eur": 54.9761,
-  "open_count": 3,
+  "open_count": 4,
   "closed_count": 585,
   "open_legs": [
     {
@@ -133,6 +133,40 @@
         "ret_5m_pct": -0.15220700152206446,
         "ret_15m_pct": -0.24541170448214578,
         "ret_60m_pct": 0.7266867341664263
+      }
+    },
+    {
+      "coin": "ONDO",
+      "direction": "LONG",
+      "entry_eur": 0.17615658362989323,
+      "current_eur": 0.17615658362989323,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-20T23:08:02.985794+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 24,
+          "red": 0,
+          "flat": 3
+        },
+        "15m": {
+          "green": 27,
+          "red": 0,
+          "flat": 0
+        },
+        "60m": {
+          "green": 2,
+          "red": 24,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.6339144215530945,
+        "ret_15m_pct": 0.9538950715421324,
+        "ret_60m_pct": 0.6871035940803294
       }
     }
   ],
