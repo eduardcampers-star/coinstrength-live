@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 79.84927921772307,
+  "realized_gross_eur": 80.14337006122325,
   "legs": [
     {
       "coin": "FET",
@@ -24560,7 +24560,7 @@
     {
       "coin": "XLM",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.10634296940780241,
       "entry_time": "2026-12-21T06:43:09.374406+00:00",
       "entry_move_8h_pct": -1.5673709733287189,
@@ -24590,7 +24590,13 @@
         "ret_5m_pct": -0.21034180543382242,
         "ret_15m_pct": 0.017568517217148027,
         "ret_60m_pct": -0.26278906797476687
-      }
+      },
+      "exit_eur": 0.1042580031695721,
+      "exit_time": "2026-12-21T17:02:10.026955+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.960606,
+      "leveraged_return_pct": 5.881817,
+      "gross_pnl_eur": 0.294091
     },
     {
       "coin": "HYPE",
@@ -24666,6 +24672,41 @@
         "ret_5m_pct": 0.13020833333332593,
         "ret_15m_pct": 0.13020833333332593,
         "ret_60m_pct": -0.6031882809134026
+      }
+    },
+    {
+      "coin": "LINK",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 7.1779542269967305,
+      "entry_time": "2026-12-21T17:03:11.970793+00:00",
+      "entry_move_8h_pct": -0.9538540861046663,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 7.1779542269967305,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 25,
+          "red": 0,
+          "flat": 2
+        },
+        "15m": {
+          "green": 10,
+          "red": 15,
+          "flat": 2
+        },
+        "60m": {
+          "green": 18,
+          "red": 7,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.1696684938658377,
+        "ret_15m_pct": -0.026051843167895772,
+        "ret_60m_pct": -0.29877890361132975
       }
     }
   ]
