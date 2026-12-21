@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T20:26:01.982196+00:00",
+  "generated_at": "2026-12-21T20:31:01.976073+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 45.4855,
-  "open_pnl_eur": -0.512,
-  "paper_equity_gross_eur": 64.9735,
-  "open_count": 5,
-  "closed_count": 1145,
+  "realized_gross_eur": 45.0355,
+  "open_pnl_eur": -0.1067,
+  "paper_equity_gross_eur": 64.9288,
+  "open_count": 4,
+  "closed_count": 1146,
   "last_selection_hour": "2026-12-21T21",
   "latest_timestamp": "2026-12-21T21:15:01+01:00",
   "open_legs": [
@@ -34,7 +34,7 @@
       "roll_active": true,
       "hard_sl_usdt": 0.0495842,
       "roll_activation_usdt": 0.0474179,
-      "roll_stop_usdt": 0.047786239999999994
+      "roll_stop_usdt": 0.04769543
     },
     {
       "coin": "BTC",
@@ -47,19 +47,6 @@
       "roll_active": false,
       "hard_sl_usdt": 44307.854,
       "roll_activation_usdt": 46363.37299999999,
-      "roll_stop_usdt": null
-    },
-    {
-      "coin": "SUI",
-      "direction": "LONG",
-      "entry_eur": 0.5383609008503878,
-      "current_eur": 0.5238139708629062,
-      "spot_return_pct": -2.7021,
-      "leveraged_return_pct": -8.1062,
-      "open_pnl_eur": -0.4053,
-      "roll_active": false,
-      "hard_sl_usdt": 0.5588169999999999,
-      "roll_activation_usdt": 0.5847414999999999,
       "roll_stop_usdt": null
     },
     {
@@ -77,14 +64,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "WLD",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 0.6784122017989963,
-      "leveraged_return_pct": 2.035236605396989,
-      "gross_pnl_eur": 0.10176183026984945
-    },
     {
       "coin": "ETH",
       "direction": "LONG",
@@ -172,6 +151,14 @@
       "spot_return_pct": -2.9999999999999987,
       "leveraged_return_pct": -8.999999999999995,
       "gross_pnl_eur": -0.44999999999999973
+    },
+    {
+      "coin": "SUI",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0000000000000138,
+      "leveraged_return_pct": -9.00000000000004,
+      "gross_pnl_eur": -0.45000000000000207
     }
   ]
 }
