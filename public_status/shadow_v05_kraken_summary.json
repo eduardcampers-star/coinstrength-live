@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T21:54:13.153046+00:00",
+  "generated_at": "2026-12-22T21:59:13.852122+00:00",
   "strategy": "KRAKEN_V05_CANDIDATE_B",
-  "kraken_live_timestamp": "2026-12-22T21:54:12.363923+00:00",
-  "film_timestamp": "2026-12-22T21:54:07.730178+00:00",
+  "kraken_live_timestamp": "2026-12-22T21:59:13.608271+00:00",
+  "film_timestamp": "2026-12-22T21:59:08.347564+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 26,
-      "red": 0,
-      "flat": 1
+      "green": 15,
+      "red": 6,
+      "flat": 6
     },
     "breadth_15m": {
       "green": 24,
-      "red": 3,
-      "flat": 0
+      "red": 2,
+      "flat": 1
     },
     "breadth_60m": {
       "green": 26,
@@ -25,17 +25,74 @@
   "opened_this_run": [],
   "start_pot_usd": 20.0,
   "realized_gross_usd": -6.0624,
-  "open_pnl_usd": 0.0,
-  "paper_equity_gross_usd": 13.9376,
-  "estimated_costs_usd": 3.237,
-  "paper_equity_est_net_usd": 10.7006,
-  "open_count": 0,
+  "open_pnl_usd": 0.0029,
+  "paper_equity_gross_usd": 13.9405,
+  "estimated_costs_usd": 3.297,
+  "paper_equity_est_net_usd": 10.6436,
+  "open_count": 4,
   "closed_count": 216,
   "strategy_closed_count": 136,
   "technical_closed_count": 80,
   "strategy_win_count": 38,
   "strategy_win_rate_pct": 27.941176470588236,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "QNT",
+      "direction": "LONG",
+      "entry_usd": 124.76,
+      "current_usd": 124.98,
+      "spot_return_pct": 0.1763,
+      "leveraged_return_pct": 0.529,
+      "open_pnl_usd": 0.0265,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-22T21:56:13.828525+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "NEAR",
+      "direction": "LONG",
+      "entry_usd": 2.2518,
+      "current_usd": 2.2515,
+      "spot_return_pct": -0.0133,
+      "leveraged_return_pct": -0.04,
+      "open_pnl_usd": -0.002,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-22T21:56:13.828547+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "ADA",
+      "direction": "LONG",
+      "entry_usd": 0.13071,
+      "current_usd": 0.13061,
+      "spot_return_pct": -0.0765,
+      "leveraged_return_pct": -0.2295,
+      "open_pnl_usd": -0.0115,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-22T21:56:13.828555+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    },
+    {
+      "coin": "UNI",
+      "direction": "LONG",
+      "entry_usd": 4.479,
+      "current_usd": 4.476,
+      "spot_return_pct": -0.067,
+      "leveraged_return_pct": -0.2009,
+      "open_pnl_usd": -0.01,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-22T21:56:13.828560+00:00",
+      "entry_breadth": null,
+      "entry_move": null
+    }
+  ],
   "closed_legs": [
     {
       "coin": "ETH",
