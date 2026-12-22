@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T21:21:01.577065+00:00",
+  "generated_at": "2026-12-22T21:26:01.376143+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 46.3571,
-  "open_pnl_eur": 0.3833,
-  "paper_equity_gross_eur": 66.7404,
-  "open_count": 6,
-  "closed_count": 1161,
+  "realized_gross_eur": 46.9447,
+  "open_pnl_eur": -0.2779,
+  "paper_equity_gross_eur": 66.6667,
+  "open_count": 4,
+  "closed_count": 1163,
   "last_selection_hour": "2026-12-22T22",
   "latest_timestamp": "2026-12-22T22:15:01+01:00",
   "open_legs": [
@@ -22,19 +22,6 @@
       "hard_sl_usdt": 0.2878541,
       "roll_activation_usdt": 0.27527795,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "BTC",
-      "direction": "LONG",
-      "entry_eur": 42749.83621899859,
-      "current_eur": 44305.41549953315,
-      "spot_return_pct": 3.6388,
-      "leveraged_return_pct": 10.9164,
-      "open_pnl_eur": 0.5458,
-      "roll_active": true,
-      "hard_sl_usdt": 44307.854,
-      "roll_activation_usdt": 46363.37299999999,
-      "roll_stop_usdt": 47151.78
     },
     {
       "coin": "VET",
@@ -74,30 +61,9 @@
       "hard_sl_usdt": 3.1204899999999997e-06,
       "roll_activation_usdt": 3.2652549999999997e-06,
       "roll_stop_usdt": null
-    },
-    {
-      "coin": "WLD",
-      "direction": "LONG",
-      "entry_eur": 0.22673387473163448,
-      "current_eur": 0.22847805788982262,
-      "spot_return_pct": 0.7693,
-      "leveraged_return_pct": 2.3078,
-      "open_pnl_eur": 0.1154,
-      "roll_active": false,
-      "hard_sl_usdt": 0.235613,
-      "roll_activation_usdt": 0.24654349999999997,
-      "roll_stop_usdt": null
     }
   ],
   "closed_legs": [
-    {
-      "coin": "AVAX",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.1749738584872977,
-      "leveraged_return_pct": 3.524921575461893,
-      "gross_pnl_eur": 0.17624607877309464
-    },
     {
       "coin": "WLD",
       "direction": "SHORT",
@@ -185,6 +151,14 @@
       "spot_return_pct": -3.000000000000002,
       "leveraged_return_pct": -9.000000000000007,
       "gross_pnl_eur": -0.45000000000000034
+    },
+    {
+      "coin": "WLD",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.6911486208316164,
+      "leveraged_return_pct": 2.0734458624948493,
+      "gross_pnl_eur": 0.10367229312474248
     }
   ]
 }
