@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-22T17:26:04.124543+00:00",
+  "generated_at": "2026-12-22T17:46:04.046801+00:00",
   "window": "rolling_24h",
   "strategy": "CoinPulse-BEAR-Reversal-v0.1",
-  "events_24h": 10,
-  "strong_24h": 2,
+  "events_24h": 11,
+  "strong_24h": 3,
   "results": {
     "5m": {
       "canonical": {
-        "n": 10,
-        "avg_return_pct": -0.1391,
+        "n": 11,
+        "avg_return_pct": -0.1292,
         "positive": 5
       },
       "mover3d": {
-        "n": 10,
-        "avg_return_pct": 0.1029,
+        "n": 11,
+        "avg_return_pct": 0.0854,
         "positive": 5
       },
       "hybrid_rebound_v2": {
-        "n": 10,
-        "avg_return_pct": 0.0024,
+        "n": 11,
+        "avg_return_pct": -0.0132,
         "positive": 8
       }
     },
     "15m": {
       "canonical": {
-        "n": 10,
-        "avg_return_pct": 0.0013,
-        "positive": 6
+        "n": 11,
+        "avg_return_pct": 0.0155,
+        "positive": 7
       },
       "mover3d": {
-        "n": 10,
-        "avg_return_pct": 0.1881,
-        "positive": 6
+        "n": 11,
+        "avg_return_pct": 0.2032,
+        "positive": 7
       },
       "hybrid_rebound_v2": {
-        "n": 10,
-        "avg_return_pct": 0.0575,
-        "positive": 7
+        "n": 11,
+        "avg_return_pct": 0.0792,
+        "positive": 8
       }
     },
     "30m": {
       "canonical": {
-        "n": 9,
-        "avg_return_pct": -0.3015,
+        "n": 10,
+        "avg_return_pct": -0.3094,
         "positive": 4
       },
       "mover3d": {
-        "n": 9,
-        "avg_return_pct": 0.2636,
+        "n": 10,
+        "avg_return_pct": 0.1944,
         "positive": 7
       },
       "hybrid_rebound_v2": {
-        "n": 9,
-        "avg_return_pct": -0.1125,
+        "n": 10,
+        "avg_return_pct": -0.1904,
         "positive": 6
       }
     },
@@ -80,26 +80,6 @@
     "snapshots": 288
   },
   "recent_events": [
-    {
-      "trigger_time": "2026-12-21T23:06:00+00:00",
-      "level": "TRIGGER",
-      "signals": [
-        "SUI",
-        "WLD"
-      ],
-      "canonical": [
-        "WLD",
-        "SOL"
-      ],
-      "mover3d": [
-        "FET",
-        "VET"
-      ],
-      "hybrid": [
-        "WLD",
-        "VET"
-      ]
-    },
     {
       "trigger_time": "2026-12-22T00:14:00+00:00",
       "level": "TRIGGER",
@@ -283,6 +263,27 @@
       "hybrid": [
         "WLD",
         "NEAR"
+      ]
+    },
+    {
+      "trigger_time": "2026-12-22T17:24:00+00:00",
+      "level": "STRONG",
+      "signals": [
+        "PEPE",
+        "SHIB",
+        "VET"
+      ],
+      "canonical": [
+        "PEPE",
+        "TRX"
+      ],
+      "mover3d": [
+        "FET",
+        "VET"
+      ],
+      "hybrid": [
+        "WLD",
+        "FET"
       ]
     }
   ]
