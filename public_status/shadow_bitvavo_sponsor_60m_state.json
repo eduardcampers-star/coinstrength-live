@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 62.64110106294442,
+  "realized_gross_eur": 62.19110106294442,
   "legs": [
     {
       "coin": "SUI",
@@ -21439,7 +21439,7 @@
     {
       "coin": "TAO",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 150.50967922940242,
       "entry_time": "2026-12-23T04:59:02.035389+00:00",
       "margin_eur": 5.0,
@@ -21468,7 +21468,13 @@
         "ret_5m_pct": 0.06828480973368745,
         "ret_15m_pct": 0.24875621890545485,
         "ret_60m_pct": 1.339033130068512
-      }
+      },
+      "exit_eur": 155.0249696062845,
+      "exit_time": "2026-12-23T17:49:02.040671+00:00",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45
     },
     {
       "coin": "HYPE",
@@ -21478,9 +21484,9 @@
       "entry_time": "2026-12-23T11:14:02.033904+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 62.25016359727026,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 63.603704743193944,
+      "roll_stop_eur": 63.0312714005052,
       "entry_breadth": {
         "5m": {
           "green": 22,
