@@ -1,46 +1,48 @@
 {
-  "generated_at": "2026-12-23T21:59:03.044688+00:00",
+  "generated_at": "2026-12-23T22:04:02.728301+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-23T22:45:02+01:00",
-  "film_timestamp": "2026-12-23T21:57:01.389658+00:00",
+  "latest_timestamp": "2026-12-23T23:00:01+01:00",
+  "film_timestamp": "2026-12-23T22:02:02.049046+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 4,
-      "red": 9,
-      "flat": 14
+      "green": 26,
+      "red": 0,
+      "flat": 1
     },
     "breadth_15m": {
-      "green": 3,
-      "red": 19,
-      "flat": 5
+      "green": 24,
+      "red": 0,
+      "flat": 3
     },
     "breadth_60m": {
       "green": 2,
-      "red": 25,
-      "flat": 0
+      "red": 23,
+      "flat": 2
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "AVAX"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 62.6751,
-  "open_pnl_eur": 0.0024,
-  "paper_equity_gross_eur": 82.6775,
+  "open_pnl_eur": 0.004,
+  "paper_equity_gross_eur": 82.6791,
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 48.33,
-  "paper_equity_est_net_eur": 34.3475,
-  "open_count": 2,
+  "paper_equity_est_net_eur": 34.3491,
+  "open_count": 3,
   "closed_count": 537,
   "open_legs": [
     {
       "coin": "BTC",
       "direction": "LONG",
       "entry_eur": 44320.534379671146,
-      "current_eur": 43899.85961628451,
-      "spot_return_pct": -0.9492,
-      "leveraged_return_pct": -2.8475,
-      "open_pnl_eur": -0.1424,
+      "current_eur": 43929.540563301205,
+      "spot_return_pct": -0.8822,
+      "leveraged_return_pct": -2.6466,
+      "open_pnl_eur": -0.1323,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-23T03:04:02.257694+00:00",
@@ -71,10 +73,10 @@
       "coin": "FET",
       "direction": "SHORT",
       "entry_eur": 0.07515673247871246,
-      "current_eur": 0.07443144595226954,
-      "spot_return_pct": 0.965,
-      "leveraged_return_pct": 2.8951,
-      "open_pnl_eur": 0.1448,
+      "current_eur": 0.0744736595864134,
+      "spot_return_pct": 0.9089,
+      "leveraged_return_pct": 2.7266,
+      "open_pnl_eur": 0.1363,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-23T18:09:01.661270+00:00",
@@ -99,6 +101,40 @@
         "ret_5m_pct": -0.22371364653244186,
         "ret_15m_pct": -0.2485089463220569,
         "ret_60m_pct": 1.5174506828528056
+      }
+    },
+    {
+      "coin": "AVAX",
+      "direction": "LONG",
+      "entry_eur": 5.41873304014223,
+      "current_eur": 5.41873304014223,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-23T22:04:02.727656+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 26,
+          "red": 0,
+          "flat": 1
+        },
+        "15m": {
+          "green": 24,
+          "red": 0,
+          "flat": 3
+        },
+        "60m": {
+          "green": 2,
+          "red": 23,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.20732550103661485,
+        "ret_15m_pct": 0.2766251728907321,
+        "ret_60m_pct": 0.3633846686277975
       }
     }
   ],
