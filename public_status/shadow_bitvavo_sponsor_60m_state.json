@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 63.697716473753765,
+  "realized_gross_eur": 63.8820940600699,
   "legs": [
     {
       "coin": "SUI",
@@ -21645,7 +21645,7 @@
     {
       "coin": "RENDER",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.9899878356882194,
       "entry_time": "2026-12-24T08:49:01.838855+00:00",
       "margin_eur": 5.0,
@@ -21674,7 +21674,13 @@
         "ret_5m_pct": -0.3780718336483968,
         "ret_15m_pct": -0.2838221381267658,
         "ret_60m_pct": 1.2487992315081797
-      }
+      },
+      "exit_eur": 0.9778190645131174,
+      "exit_time": "2026-12-24T22:19:03.323135+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.229184,
+      "leveraged_return_pct": 3.687552,
+      "gross_pnl_eur": 0.184378
     },
     {
       "coin": "VET",
@@ -21718,9 +21724,9 @@
       "entry_time": "2026-12-24T19:49:02.756058+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 64.11314413741599,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 65.1303129378795,
+      "roll_stop_eur": 64.54414012143857,
       "entry_breadth": {
         "5m": {
           "green": 25,
