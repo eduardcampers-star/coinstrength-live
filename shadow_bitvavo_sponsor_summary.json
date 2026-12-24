@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-24T22:38:02.059951+00:00",
+  "generated_at": "2026-12-24T22:43:01.768973+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-24T23:30:01+01:00",
-  "film_timestamp": "2026-12-24T22:37:01.269158+00:00",
+  "film_timestamp": "2026-12-24T22:42:02.004331+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 5,
     "breadth_5m": {
-      "green": 6,
-      "red": 11,
-      "flat": 10
+      "green": 0,
+      "red": 27,
+      "flat": 0
     },
     "breadth_15m": {
-      "green": 24,
-      "red": 1,
-      "flat": 2
+      "green": 1,
+      "red": 25,
+      "flat": 1
     },
     "breadth_60m": {
-      "green": 26,
-      "red": 0,
-      "flat": 1
+      "green": 25,
+      "red": 2,
+      "flat": 0
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "VET"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 58.3988,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 43.29,
   "paper_equity_est_net_eur": 35.1088,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 481,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "VET",
+      "direction": "SHORT",
+      "entry_eur": 0.004303998505231689,
+      "current_eur": 0.004303998505231689,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-24T22:43:01.768276+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 0,
+          "red": 27,
+          "flat": 0
+        },
+        "15m": {
+          "green": 1,
+          "red": 25,
+          "flat": 1
+        },
+        "60m": {
+          "green": 25,
+          "red": 2,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.25962786672435456,
+        "ret_15m_pct": 0.7209962857767094,
+        "ret_60m_pct": 2.3534635879218557
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "VET",
