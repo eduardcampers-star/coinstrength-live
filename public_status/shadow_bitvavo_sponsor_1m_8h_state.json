@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 83.11544272174761,
+  "realized_gross_eur": 83.8615815420461,
   "legs": [
     {
       "coin": "FET",
@@ -25216,7 +25216,7 @@
     {
       "coin": "BTC",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 43908.91255605381,
       "entry_time": "2026-12-23T02:49:11.112199+00:00",
       "entry_move_8h_pct": 3.824029689191266,
@@ -25246,7 +25246,13 @@
         "ret_5m_pct": 0.4783252867397225,
         "ret_15m_pct": 0.883565552484944,
         "ret_60m_pct": -0.05484151015309191
-      }
+      },
+      "exit_eur": 46093.05550373134,
+      "exit_time": "2026-12-24T15:47:11.435147+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 4.974259,
+      "leveraged_return_pct": 14.922776,
+      "gross_pnl_eur": 0.746139
     },
     {
       "coin": "QNT",
@@ -25480,6 +25486,41 @@
         "ret_5m_pct": -0.1338688085676054,
         "ret_15m_pct": -0.5775211017325588,
         "ret_60m_pct": -0.3561887800534236
+      }
+    },
+    {
+      "coin": "XRP",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 0.7615004198936269,
+      "entry_time": "2026-12-24T15:48:11.326163+00:00",
+      "entry_move_8h_pct": 3.316875553867571,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 0.7615004198936269,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 3,
+          "red": 16,
+          "flat": 8
+        },
+        "15m": {
+          "green": 3,
+          "red": 24,
+          "flat": 0
+        },
+        "60m": {
+          "green": 25,
+          "red": 2,
+          "flat": 0
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.4771809617031719,
+        "ret_15m_pct": -0.7443563148261112,
+        "ret_60m_pct": 1.8277416124186319
       }
     }
   ]
