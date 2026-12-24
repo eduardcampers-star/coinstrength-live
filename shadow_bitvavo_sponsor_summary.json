@@ -1,80 +1,46 @@
 {
-  "generated_at": "2026-12-24T10:58:02.088063+00:00",
+  "generated_at": "2026-12-24T11:03:02.106585+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-24T11:45:01+01:00",
-  "film_timestamp": "2026-12-24T10:57:01.902661+00:00",
+  "latest_timestamp": "2026-12-24T12:00:01+01:00",
+  "film_timestamp": "2026-12-24T11:02:01.132509+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 2,
-      "red": 22,
-      "flat": 3
+      "green": 0,
+      "red": 25,
+      "flat": 2
     },
     "breadth_15m": {
       "green": 2,
-      "red": 22,
-      "flat": 3
+      "red": 25,
+      "flat": 0
     },
     "breadth_60m": {
-      "green": 5,
-      "red": 22,
-      "flat": 0
+      "green": 2,
+      "red": 23,
+      "flat": 2
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 57.1388,
-  "open_pnl_eur": 0.9087,
-  "paper_equity_gross_eur": 78.0476,
+  "realized_gross_eur": 57.4212,
+  "open_pnl_eur": 0.563,
+  "paper_equity_gross_eur": 77.9842,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 42.75,
-  "paper_equity_est_net_eur": 35.2976,
-  "open_count": 3,
-  "closed_count": 475,
+  "estimated_costs_eur": 42.84,
+  "paper_equity_est_net_eur": 35.1442,
+  "open_count": 2,
+  "closed_count": 476,
   "open_legs": [
-    {
-      "coin": "DOGE",
-      "direction": "LONG",
-      "entry_eur": 0.046021666044079194,
-      "current_eur": 0.04704562453253552,
-      "spot_return_pct": 2.2249,
-      "leveraged_return_pct": 6.6748,
-      "open_pnl_eur": 0.3337,
-      "roll_active": true,
-      "roll_stop_eur": 0.04688791651067016,
-      "entry_time": "2026-12-23T02:43:01.843899+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 18,
-          "red": 3,
-          "flat": 6
-        },
-        "15m": {
-          "green": 16,
-          "red": 5,
-          "flat": 6
-        },
-        "60m": {
-          "green": 1,
-          "red": 26,
-          "flat": 0
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.06076564715413735,
-        "ret_15m_pct": 0.0,
-        "ret_60m_pct": -0.8231278859666791
-      }
-    },
     {
       "coin": "BTC",
       "direction": "LONG",
       "entry_eur": 43936.92767706971,
-      "current_eur": 45162.8646222887,
-      "spot_return_pct": 2.7902,
-      "leveraged_return_pct": 8.3707,
-      "open_pnl_eur": 0.4185,
+      "current_eur": 45083.22423789041,
+      "spot_return_pct": 2.609,
+      "leveraged_return_pct": 7.8269,
+      "open_pnl_eur": 0.3913,
       "roll_active": true,
       "roll_stop_eur": 44756.398840688096,
       "entry_time": "2026-12-23T03:48:02.733979+00:00",
@@ -105,10 +71,10 @@
       "coin": "ONDO",
       "direction": "SHORT",
       "entry_eur": 0.15598390567979786,
-      "current_eur": 0.15435676888556468,
-      "spot_return_pct": 1.0431,
-      "leveraged_return_pct": 3.1294,
-      "open_pnl_eur": 0.1565,
+      "current_eur": 0.15419861604638116,
+      "spot_return_pct": 1.1445,
+      "leveraged_return_pct": 3.4336,
+      "open_pnl_eur": 0.1717,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-24T08:48:02.560309+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "TAO",
-      "direction": "SHORT",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.800243,
-      "leveraged_return_pct": 5.400728,
-      "gross_pnl_eur": 0.270036,
-      "entry_time": "2026-12-19T13:28:01.936708+00:00",
-      "exit_time": "2026-12-19T21:18:02.559111+00:00"
-    },
     {
       "coin": "WLD",
       "direction": "LONG",
@@ -296,6 +252,16 @@
       "gross_pnl_eur": -0.45,
       "entry_time": "2026-12-22T23:58:01.663496+00:00",
       "exit_time": "2026-12-23T02:33:02.556114+00:00"
+    },
+    {
+      "coin": "DOGE",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.882267,
+      "leveraged_return_pct": 5.6468,
+      "gross_pnl_eur": 0.28234,
+      "entry_time": "2026-12-23T02:43:01.843899+00:00",
+      "exit_time": "2026-12-24T11:03:02.105842+00:00"
     },
     {
       "coin": "MOODENG",
