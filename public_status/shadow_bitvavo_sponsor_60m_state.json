@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 65.0125705741843,
+  "realized_gross_eur": 65.16412311112438,
   "legs": [
     {
       "coin": "SUI",
@@ -21805,7 +21805,7 @@
     {
       "coin": "HBAR",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 0.04470808033629145,
       "entry_time": "2026-12-25T00:04:02.785496+00:00",
       "margin_eur": 5.0,
@@ -21834,7 +21834,13 @@
         "ret_5m_pct": 0.14601585314975019,
         "ret_15m_pct": 0.20872469213106815,
         "ret_60m_pct": 0.9461732548359914
-      }
+      },
+      "exit_eur": 0.04425637213651239,
+      "exit_time": "2026-12-25T21:49:02.193105+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.01035,
+      "leveraged_return_pct": 3.031051,
+      "gross_pnl_eur": 0.151553
     },
     {
       "coin": "MOODENG",
@@ -21998,9 +22004,9 @@
       "entry_time": "2026-12-25T18:04:04.728082+00:00",
       "margin_eur": 5.0,
       "leverage": 3.0,
-      "roll_active": false,
-      "best_eur": 0.07503274087932647,
-      "roll_stop_eur": null,
+      "roll_active": true,
+      "best_eur": 0.0762688101691747,
+      "roll_stop_eur": 0.07558239087765212,
       "entry_breadth": {
         "5m": {
           "green": 23,
