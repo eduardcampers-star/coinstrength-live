@@ -1,80 +1,46 @@
 {
-  "generated_at": "2026-12-25T23:13:02.468931+00:00",
+  "generated_at": "2026-12-25T23:18:02.429806+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-26T00:00:01+01:00",
-  "film_timestamp": "2026-12-25T23:12:01.542972+00:00",
+  "latest_timestamp": "2026-12-26T00:15:01+01:00",
+  "film_timestamp": "2026-12-25T23:17:01.123718+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 19,
-      "red": 1,
-      "flat": 7
+      "green": 1,
+      "red": 13,
+      "flat": 13
     },
     "breadth_15m": {
-      "green": 26,
-      "red": 1,
-      "flat": 0
+      "green": 24,
+      "red": 0,
+      "flat": 3
     },
     "breadth_60m": {
-      "green": 5,
-      "red": 17,
-      "flat": 5
+      "green": 2,
+      "red": 22,
+      "flat": 3
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 58.508,
-  "open_pnl_eur": 0.3363,
-  "paper_equity_gross_eur": 78.8443,
+  "realized_gross_eur": 58.7396,
+  "open_pnl_eur": 0.0326,
+  "paper_equity_gross_eur": 78.7722,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 43.65,
-  "paper_equity_est_net_eur": 35.1943,
-  "open_count": 3,
-  "closed_count": 485,
+  "estimated_costs_eur": 43.74,
+  "paper_equity_est_net_eur": 35.0322,
+  "open_count": 2,
+  "closed_count": 486,
   "open_legs": [
-    {
-      "coin": "XLM",
-      "direction": "SHORT",
-      "entry_eur": 0.11256539611360239,
-      "current_eur": 0.11023820644558618,
-      "spot_return_pct": 2.0674,
-      "leveraged_return_pct": 6.2022,
-      "open_pnl_eur": 0.3101,
-      "roll_active": true,
-      "roll_stop_eur": 0.11082768424990647,
-      "entry_time": "2026-12-25T02:23:02.782983+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 1,
-          "red": 24,
-          "flat": 2
-        },
-        "15m": {
-          "green": 0,
-          "red": 23,
-          "flat": 4
-        },
-        "60m": {
-          "green": 22,
-          "red": 2,
-          "flat": 3
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": -0.15768943480786168,
-        "ret_15m_pct": -0.19082386127934337,
-        "ret_60m_pct": 0.5348487380912648
-      }
-    },
     {
       "coin": "XRP",
       "direction": "LONG",
       "entry_eur": 0.7625724434473733,
-      "current_eur": 0.7630079402148529,
-      "spot_return_pct": 0.0571,
-      "leveraged_return_pct": 0.1713,
-      "open_pnl_eur": 0.0086,
+      "current_eur": 0.7657169546940682,
+      "spot_return_pct": 0.4124,
+      "leveraged_return_pct": 1.2371,
+      "open_pnl_eur": 0.0619,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-25T13:38:02.307480+00:00",
@@ -105,10 +71,10 @@
       "coin": "ETH",
       "direction": "SHORT",
       "entry_eur": 1485.289719626168,
-      "current_eur": 1483.549743110696,
-      "spot_return_pct": 0.1171,
-      "leveraged_return_pct": 0.3514,
-      "open_pnl_eur": 0.0176,
+      "current_eur": 1488.1830920130778,
+      "spot_return_pct": -0.1948,
+      "leveraged_return_pct": -0.5844,
+      "open_pnl_eur": -0.0292,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-25T22:33:01.918116+00:00",
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "FET",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 2.302345,
-      "leveraged_return_pct": 6.907034,
-      "gross_pnl_eur": 0.345352,
-      "entry_time": "2026-12-22T00:53:02.938808+00:00",
-      "exit_time": "2026-12-22T04:33:01.867949+00:00"
-    },
     {
       "coin": "FET",
       "direction": "LONG",
@@ -326,6 +282,16 @@
       "gross_pnl_eur": 0.240453,
       "entry_time": "2026-12-25T00:48:02.416931+00:00",
       "exit_time": "2026-12-25T13:18:02.101845+00:00"
+    },
+    {
+      "coin": "XLM",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.543735,
+      "leveraged_return_pct": 4.631206,
+      "gross_pnl_eur": 0.23156,
+      "entry_time": "2026-12-25T02:23:02.782983+00:00",
+      "exit_time": "2026-12-25T23:18:02.429165+00:00"
     },
     {
       "coin": "VET",
