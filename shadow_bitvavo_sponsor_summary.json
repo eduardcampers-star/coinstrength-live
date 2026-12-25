@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T13:33:02.399729+00:00",
+  "generated_at": "2026-12-25T13:38:02.308090+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-25T14:30:01+01:00",
-  "film_timestamp": "2026-12-25T13:32:01.130043+00:00",
+  "film_timestamp": "2026-12-25T13:37:02.075339+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 2,
     "breadth_5m": {
-      "green": 24,
-      "red": 0,
-      "flat": 3
+      "green": 20,
+      "red": 1,
+      "flat": 6
     },
     "breadth_15m": {
-      "green": 15,
-      "red": 3,
-      "flat": 9
+      "green": 19,
+      "red": 2,
+      "flat": 6
     },
     "breadth_60m": {
       "green": 0,
@@ -22,7 +22,9 @@
       "flat": 1
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "XRP"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 58.8065,
   "open_pnl_eur": 0.276,
@@ -30,7 +32,7 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 43.47,
   "paper_equity_est_net_eur": 35.6124,
-  "open_count": 3,
+  "open_count": 4,
   "closed_count": 483,
   "open_legs": [
     {
@@ -133,6 +135,40 @@
         "ret_5m_pct": 0.2151000215099952,
         "ret_15m_pct": 0.40948275862069394,
         "ret_60m_pct": 0.3229974160206872
+      }
+    },
+    {
+      "coin": "XRP",
+      "direction": "LONG",
+      "entry_eur": 0.7625724434473733,
+      "current_eur": 0.7625724434473733,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-25T13:38:02.307480+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 20,
+          "red": 1,
+          "flat": 6
+        },
+        "15m": {
+          "green": 19,
+          "red": 2,
+          "flat": 6
+        },
+        "60m": {
+          "green": 0,
+          "red": 26,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.06124448799607052,
+        "ret_15m_pct": 0.11029411764706953,
+        "ret_60m_pct": -1.7322266329844904
       }
     }
   ],
