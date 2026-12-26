@@ -1,6 +1,6 @@
 {
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 65.93067805835602,
+  "realized_gross_eur": 66.07316134822446,
   "legs": [
     {
       "coin": "SUI",
@@ -22045,7 +22045,7 @@
     {
       "coin": "LTC",
       "direction": "SHORT",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 39.53271028037383,
       "entry_time": "2026-12-25T22:34:02.660827+00:00",
       "margin_eur": 5.0,
@@ -22074,7 +22074,13 @@
         "ret_5m_pct": -0.14157621519584884,
         "ret_15m_pct": 0.07093875620713952,
         "ret_60m_pct": 1.4868105515587482
-      }
+      },
+      "exit_eur": 39.15719357249626,
+      "exit_time": "2026-12-26T10:49:01.664001+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 0.949889,
+      "leveraged_return_pct": 2.849666,
+      "gross_pnl_eur": 0.142483
     },
     {
       "coin": "WLD",
@@ -22108,6 +22114,40 @@
         "ret_5m_pct": 0.5407493240633388,
         "ret_15m_pct": 0.6184770003865525,
         "ret_60m_pct": 0.6963249516440895
+      }
+    },
+    {
+      "coin": "ONDO",
+      "direction": "LONG",
+      "status": "OPEN",
+      "entry_eur": 0.14432508173750583,
+      "entry_time": "2026-12-26T10:49:01.664402+00:00",
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 0.14432508173750583,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 23,
+          "red": 0,
+          "flat": 4
+        },
+        "15m": {
+          "green": 19,
+          "red": 3,
+          "flat": 5
+        },
+        "60m": {
+          "green": 8,
+          "red": 16,
+          "flat": 3
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.12953367875645494,
+        "ret_15m_pct": 0.19442644199609838,
+        "ret_60m_pct": 0.3896103896103842
       }
     }
   ]
