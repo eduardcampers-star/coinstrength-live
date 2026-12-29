@@ -2,8 +2,8 @@
   "strategy": "EARLY_KRAKEN_PAPER_V1",
   "mode": "RESEARCH_PAPER",
   "created_at": "2026-10-14T18:24:17.972527+00:00",
-  "realized_pnl_usd": -4.797416300000032,
-  "total_fees_usd": 7.672568488450006,
+  "realized_pnl_usd": -4.688616300000032,
+  "total_fees_usd": 7.687235438450006,
   "max_positions": 4,
   "target_margin_usd": 5.0,
   "min_margin_usd": 4.0,
@@ -12042,14 +12042,19 @@
       "margin_usd": 4.981333333333334,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": 0.1632000000000005,
+      "unrealized_gross_pnl_usd": 0.1087999999999994,
       "coin": "UNI",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_time": "2026-12-29T08:57:51.277471+00:00",
       "roll_active": true,
-      "current_exit_price_usd": 4.619,
+      "current_exit_price_usd": 4.636,
       "best_exit_price_usd": 4.593,
-      "roll_stop_usd": 4.6343369999999995
+      "roll_stop_usd": 4.6343369999999995,
+      "exit_time": "2026-12-29T15:38:52.024726+00:00",
+      "exit_reason": "ROLLING_09",
+      "exit_price": 4.636,
+      "gross_pnl_usd": 0.10880000000000045,
+      "net_pnl_usd": 0.09391040000000045
     },
     {
       "direction": "SHORT",
@@ -12061,16 +12066,32 @@
       "margin_usd": 4.99932,
       "leverage": 3.0,
       "fee_rate": 0.0005,
-      "unrealized_gross_pnl_usd": 0.08747999999999981,
+      "unrealized_gross_pnl_usd": 0.04211999999999941,
       "coin": "DOGE",
       "status": "OPEN",
       "entry_time": "2026-12-29T14:47:51.640648+00:00",
       "roll_active": false,
-      "current_exit_price_usd": 0.04602
+      "current_exit_price_usd": 0.04616
+    },
+    {
+      "direction": "LONG",
+      "quantity": 0.0003,
+      "entry_bid": 48328.0,
+      "entry_ask": 48329.0,
+      "entry_price": 48329.0,
+      "notional_usd": 14.4987,
+      "margin_usd": 4.8329,
+      "leverage": 3.0,
+      "fee_rate": 0.0005,
+      "unrealized_gross_pnl_usd": -0.0003,
+      "coin": "BTC",
+      "status": "OPEN",
+      "entry_time": "2026-12-29T15:39:51.338628+00:00",
+      "roll_active": false
     }
   ],
-  "closed_trades": 516,
+  "closed_trades": 517,
   "start_capital_usd": 25.0,
-  "last_paper_cycle_utc": "2026-12-29T15:34:51.660060+00:00",
-  "last_entry_film_minute": "2026-12-29T14:46:00+00:00"
+  "last_paper_cycle_utc": "2026-12-29T15:39:51.338628+00:00",
+  "last_entry_film_minute": "2026-12-29T15:38:00+00:00"
 }
