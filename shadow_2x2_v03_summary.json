@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T11:06:01.411131+00:00",
+  "generated_at": "2026-12-30T11:11:02.089900+00:00",
   "strategy": "shadow_2x2_v03",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 50.7454,
-  "open_pnl_eur": -0.4495,
-  "paper_equity_gross_eur": 70.2959,
-  "open_count": 7,
-  "closed_count": 1227,
+  "realized_gross_eur": 50.9036,
+  "open_pnl_eur": -0.7257,
+  "paper_equity_gross_eur": 70.1779,
+  "open_count": 6,
+  "closed_count": 1228,
   "last_selection_hour": "2026-12-30T12",
   "latest_timestamp": "2026-12-30T12:00:01+01:00",
   "open_legs": [
@@ -63,19 +63,6 @@
       "roll_stop_usdt": null
     },
     {
-      "coin": "MOODENG",
-      "direction": "LONG",
-      "entry_eur": 0.022407146215326756,
-      "current_eur": 0.022819740064042193,
-      "spot_return_pct": 1.8413,
-      "leveraged_return_pct": 5.524,
-      "open_pnl_eur": 0.2762,
-      "roll_active": true,
-      "hard_sl_usdt": 0.0231151,
-      "roll_activation_usdt": 0.02418745,
-      "roll_stop_usdt": 0.0240813
-    },
-    {
       "coin": "DOT",
       "direction": "LONG",
       "entry_eur": 0.5087587116217743,
@@ -103,14 +90,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "ADA",
-      "direction": "SHORT",
-      "reason": "HARD_SL",
-      "spot_return_pct": -2.9999999999999973,
-      "leveraged_return_pct": -8.999999999999991,
-      "gross_pnl_eur": -0.44999999999999957
-    },
     {
       "coin": "WLD",
       "direction": "LONG",
@@ -198,6 +177,14 @@
       "spot_return_pct": 1.9059202059201974,
       "leveraged_return_pct": 5.717760617760592,
       "gross_pnl_eur": 0.2858880308880296
+    },
+    {
+      "coin": "MOODENG",
+      "direction": "LONG",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 1.0545530843474538,
+      "leveraged_return_pct": 3.1636592530423613,
+      "gross_pnl_eur": 0.15818296265211806
     }
   ]
 }
