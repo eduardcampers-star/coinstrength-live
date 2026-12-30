@@ -1,28 +1,30 @@
 {
-  "generated_at": "2026-12-30T09:08:02.683960+00:00",
+  "generated_at": "2026-12-30T09:13:02.020463+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
   "latest_timestamp": "2026-12-30T10:00:01+01:00",
-  "film_timestamp": "2026-12-30T09:07:01.690921+00:00",
+  "film_timestamp": "2026-12-30T09:12:01.304410+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "SHORT",
+    "target_legs": 1,
     "breadth_5m": {
-      "green": 2,
-      "red": 23,
-      "flat": 2
+      "green": 5,
+      "red": 17,
+      "flat": 5
     },
     "breadth_15m": {
-      "green": 15,
-      "red": 6,
-      "flat": 6
+      "green": 9,
+      "red": 16,
+      "flat": 2
     },
     "breadth_60m": {
-      "green": 26,
+      "green": 25,
       "red": 1,
-      "flat": 0
+      "flat": 1
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "NEAR"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 57.5984,
   "open_pnl_eur": 0.0735,
@@ -30,7 +32,7 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 44.73,
   "paper_equity_est_net_eur": 32.9419,
-  "open_count": 3,
+  "open_count": 4,
   "closed_count": 497,
   "open_legs": [
     {
@@ -133,6 +135,40 @@
         "ret_5m_pct": 0.6126616746085611,
         "ret_15m_pct": 0.5442176870748217,
         "ret_60m_pct": -0.40431266846362446
+      }
+    },
+    {
+      "coin": "NEAR",
+      "direction": "SHORT",
+      "entry_eur": 2.256545488792616,
+      "current_eur": 2.256545488792616,
+      "spot_return_pct": -0.0,
+      "leveraged_return_pct": -0.0,
+      "open_pnl_eur": -0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2026-12-30T09:13:02.019815+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 5,
+          "red": 17,
+          "flat": 5
+        },
+        "15m": {
+          "green": 9,
+          "red": 16,
+          "flat": 2
+        },
+        "60m": {
+          "green": 25,
+          "red": 1,
+          "flat": 1
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": 0.37641154328731385,
+        "ret_15m_pct": 0.29251984956122357,
+        "ret_60m_pct": 1.781170483460559
       }
     }
   ],
