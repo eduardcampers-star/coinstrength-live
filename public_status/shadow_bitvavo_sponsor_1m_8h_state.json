@@ -2,7 +2,7 @@
   "strategy": "BITVAVO_SPONSOR_v04_1M_8H",
   "created_at": "2026-10-02T13:14:10.418159+00:00",
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 85.19113316163423,
+  "realized_gross_eur": 85.86769723618298,
   "legs": [
     {
       "coin": "FET",
@@ -26370,7 +26370,7 @@
     {
       "coin": "ETH",
       "direction": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_eur": 1477.8488153441142,
       "entry_time": "2026-12-30T06:58:10.814650+00:00",
       "entry_move_8h_pct": 2.243470907730827,
@@ -26400,7 +26400,13 @@
         "ret_5m_pct": -0.04006741501573208,
         "ret_15m_pct": 0.01272653227448739,
         "ret_60m_pct": -0.23929063339024337
-      }
+      },
+      "exit_eur": 1544.5061097491987,
+      "exit_time": "2026-12-31T01:47:09.841337+00:00",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 4.510427,
+      "leveraged_return_pct": 13.531281,
+      "gross_pnl_eur": 0.676564
     },
     {
       "coin": "ONDO",
@@ -26628,6 +26634,41 @@
         "ret_5m_pct": -0.6097407244355924,
         "ret_15m_pct": -0.545511705893309,
         "ret_60m_pct": 1.029844596765761
+      }
+    },
+    {
+      "coin": "BCH",
+      "direction": "SHORT",
+      "status": "OPEN",
+      "entry_eur": 178.9175938148218,
+      "entry_time": "2026-12-31T01:47:09.841920+00:00",
+      "entry_move_8h_pct": 4.200757783757059,
+      "margin_eur": 5.0,
+      "leverage": 3.0,
+      "roll_active": false,
+      "best_eur": 178.9175938148218,
+      "roll_stop_eur": null,
+      "entry_breadth": {
+        "5m": {
+          "green": 1,
+          "red": 24,
+          "flat": 2
+        },
+        "15m": {
+          "green": 1,
+          "red": 26,
+          "flat": 0
+        },
+        "60m": {
+          "green": 20,
+          "red": 5,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.047266425082714836,
+        "ret_15m_pct": -0.9420704731171625,
+        "ret_60m_pct": 1.2501994999202015
       }
     }
   ]
