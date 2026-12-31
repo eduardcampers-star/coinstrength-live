@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T21:28:02.380728+00:00",
+  "generated_at": "2026-12-31T21:33:02.120640+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2026-12-31T22:15:01+01:00",
-  "film_timestamp": "2026-12-31T21:27:01.430330+00:00",
+  "latest_timestamp": "2026-12-31T22:30:01+01:00",
+  "film_timestamp": "2026-12-31T21:32:01.157768+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 18,
-      "red": 2,
-      "flat": 7
+      "green": 14,
+      "red": 4,
+      "flat": 9
     },
     "breadth_15m": {
       "green": 26,
@@ -17,30 +17,30 @@
       "flat": 1
     },
     "breadth_60m": {
-      "green": 23,
-      "red": 3,
+      "green": 24,
+      "red": 2,
       "flat": 1
     }
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 56.1949,
-  "open_pnl_eur": 1.0539,
-  "paper_equity_gross_eur": 77.2488,
+  "realized_gross_eur": 56.6022,
+  "open_pnl_eur": 0.7232,
+  "paper_equity_gross_eur": 77.3254,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 45.54,
-  "paper_equity_est_net_eur": 31.7088,
-  "open_count": 3,
-  "closed_count": 506,
+  "estimated_costs_eur": 45.63,
+  "paper_equity_est_net_eur": 31.6954,
+  "open_count": 2,
+  "closed_count": 507,
   "open_legs": [
     {
       "coin": "TRX",
       "direction": "LONG",
       "entry_eur": 0.26697496263079223,
-      "current_eur": 0.2717063454424737,
-      "spot_return_pct": 1.7722,
-      "leveraged_return_pct": 5.3167,
-      "open_pnl_eur": 0.2658,
+      "current_eur": 0.2717117117117117,
+      "spot_return_pct": 1.7742,
+      "leveraged_return_pct": 5.3227,
+      "open_pnl_eur": 0.2661,
       "roll_active": true,
       "roll_stop_eur": 0.26949334092202615,
       "entry_time": "2026-12-26T08:13:03.152682+00:00",
@@ -68,49 +68,15 @@
       }
     },
     {
-      "coin": "ETH",
-      "direction": "SHORT",
-      "entry_eur": 1552.7154440882518,
-      "current_eur": 1506.3833823389928,
-      "spot_return_pct": 2.9839,
-      "leveraged_return_pct": 8.9518,
-      "open_pnl_eur": 0.4476,
-      "roll_active": true,
-      "roll_stop_eur": 1510.554852160728,
-      "entry_time": "2026-12-31T04:28:02.720828+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 0,
-          "red": 26,
-          "flat": 1
-        },
-        "15m": {
-          "green": 0,
-          "red": 24,
-          "flat": 3
-        },
-        "60m": {
-          "green": 16,
-          "red": 9,
-          "flat": 2
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": -0.26326005726209356,
-        "ret_15m_pct": -0.20817527994416718,
-        "ret_60m_pct": 0.2505929480339786
-      }
-    },
-    {
       "coin": "HYPE",
       "direction": "LONG",
       "entry_eur": 65.83104460649682,
-      "current_eur": 67.32523949539979,
-      "spot_return_pct": 2.2697,
-      "leveraged_return_pct": 6.8092,
-      "open_pnl_eur": 0.3405,
+      "current_eur": 67.83688952110005,
+      "spot_return_pct": 3.047,
+      "leveraged_return_pct": 9.1409,
+      "open_pnl_eur": 0.457,
       "roll_active": true,
-      "roll_stop_eur": 66.91835135647885,
+      "roll_stop_eur": 67.22635751541014,
       "entry_time": "2026-12-31T17:18:02.048237+00:00",
       "entry_breadth": {
         "5m": {
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "XRP",
-      "direction": "LONG",
-      "reason": "HARD_SL",
-      "spot_return_pct": -3.0,
-      "leveraged_return_pct": -9.0,
-      "gross_pnl_eur": -0.45,
-      "entry_time": "2026-12-25T13:38:02.307480+00:00",
-      "exit_time": "2026-12-27T23:18:02.080016+00:00"
-    },
     {
       "coin": "ETH",
       "direction": "SHORT",
@@ -336,6 +292,16 @@
       "gross_pnl_eur": -0.45,
       "entry_time": "2026-12-31T02:33:03.216957+00:00",
       "exit_time": "2026-12-31T13:33:02.481629+00:00"
+    },
+    {
+      "coin": "ETH",
+      "direction": "SHORT",
+      "reason": "ROLLING_09",
+      "spot_return_pct": 2.715281,
+      "leveraged_return_pct": 8.145844,
+      "gross_pnl_eur": 0.407292,
+      "entry_time": "2026-12-31T04:28:02.720828+00:00",
+      "exit_time": "2026-12-31T21:33:02.119424+00:00"
     }
   ]
 }
