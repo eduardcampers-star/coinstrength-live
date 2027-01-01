@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-01T21:14:02.315050+00:00",
+  "generated_at": "2027-01-01T21:19:02.403623+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2027-01-01T22:00:01+01:00",
-  "film_timestamp": "2027-01-01T21:12:01.786077+00:00",
+  "latest_timestamp": "2027-01-01T22:15:01+01:00",
+  "film_timestamp": "2027-01-01T21:17:01.833995+00:00",
   "trigger": {
     "direction": null,
     "target_legs": 0,
     "breadth_5m": {
-      "green": 0,
-      "red": 27,
-      "flat": 0
+      "green": 1,
+      "red": 21,
+      "flat": 5
     },
     "breadth_15m": {
       "green": 0,
@@ -24,23 +24,23 @@
   },
   "opened_this_run": [],
   "start_pot_eur": 20.0,
-  "realized_gross_eur": 93.567,
-  "open_pnl_eur": -0.081,
-  "paper_equity_gross_eur": 113.4861,
+  "realized_gross_eur": 93.117,
+  "open_pnl_eur": 0.4343,
+  "paper_equity_gross_eur": 113.5513,
   "estimated_cost_per_closed_trade_eur": 0.09,
-  "estimated_costs_eur": 56.97,
-  "paper_equity_est_net_eur": 56.5161,
-  "open_count": 3,
-  "closed_count": 633,
+  "estimated_costs_eur": 57.06,
+  "paper_equity_est_net_eur": 56.4913,
+  "open_count": 2,
+  "closed_count": 634,
   "open_legs": [
     {
       "coin": "TRX",
       "direction": "SHORT",
       "entry_eur": 0.27085218702865765,
-      "current_eur": 0.2721442125237191,
-      "spot_return_pct": -0.477,
-      "leveraged_return_pct": -1.4311,
-      "open_pnl_eur": -0.0716,
+      "current_eur": 0.2719259962049336,
+      "spot_return_pct": -0.3965,
+      "leveraged_return_pct": -1.1894,
+      "open_pnl_eur": -0.0595,
       "roll_active": false,
       "roll_stop_eur": null,
       "entry_time": "2026-12-30T22:28:02.617558+00:00",
@@ -68,49 +68,15 @@
       }
     },
     {
-      "coin": "TAO",
-      "direction": "LONG",
-      "entry_eur": 148.04432237901315,
-      "current_eur": 144.64895635673625,
-      "spot_return_pct": -2.2935,
-      "leveraged_return_pct": -6.8804,
-      "open_pnl_eur": -0.344,
-      "roll_active": false,
-      "roll_stop_eur": null,
-      "entry_time": "2026-12-31T17:18:02.027424+00:00",
-      "entry_breadth": {
-        "5m": {
-          "green": 24,
-          "red": 1,
-          "flat": 2
-        },
-        "15m": {
-          "green": 20,
-          "red": 3,
-          "flat": 4
-        },
-        "60m": {
-          "green": 2,
-          "red": 23,
-          "flat": 2
-        }
-      },
-      "entry_move": {
-        "ret_5m_pct": 0.5316082751553264,
-        "ret_15m_pct": 1.0623913463395862,
-        "ret_60m_pct": 0.7316134000770136
-      }
-    },
-    {
       "coin": "HBAR",
       "direction": "SHORT",
       "entry_eur": 0.042038337445435565,
-      "current_eur": 0.04110056925996205,
-      "spot_return_pct": 2.2307,
-      "leveraged_return_pct": 6.6922,
-      "open_pnl_eur": 0.3346,
+      "current_eur": 0.04065464895635673,
+      "spot_return_pct": 3.2915,
+      "leveraged_return_pct": 9.8745,
+      "open_pnl_eur": 0.4937,
       "roll_active": true,
-      "roll_stop_eur": 0.0414704743833017,
+      "roll_stop_eur": 0.04102054079696394,
       "entry_time": "2027-01-01T13:58:01.957376+00:00",
       "entry_breadth": {
         "5m": {
@@ -137,16 +103,6 @@
     }
   ],
   "closed_legs": [
-    {
-      "coin": "BCH",
-      "direction": "LONG",
-      "reason": "ROLLING_09",
-      "spot_return_pct": 1.307214,
-      "leveraged_return_pct": 3.921643,
-      "gross_pnl_eur": 0.196082,
-      "entry_time": "2026-12-25T19:28:02.461999+00:00",
-      "exit_time": "2026-12-27T20:17:02.394305+00:00"
-    },
     {
       "coin": "VET",
       "direction": "LONG",
@@ -306,6 +262,16 @@
       "gross_pnl_eur": -0.45,
       "entry_time": "2026-12-31T08:23:02.366418+00:00",
       "exit_time": "2026-12-31T15:47:03.009943+00:00"
+    },
+    {
+      "coin": "TAO",
+      "direction": "LONG",
+      "reason": "HARD_SL",
+      "spot_return_pct": -3.0,
+      "leveraged_return_pct": -9.0,
+      "gross_pnl_eur": -0.45,
+      "entry_time": "2026-12-31T17:18:02.027424+00:00",
+      "exit_time": "2027-01-01T21:17:02.233846+00:00"
     },
     {
       "coin": "SHIB",
