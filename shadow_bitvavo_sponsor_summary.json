@@ -1,28 +1,30 @@
 {
-  "generated_at": "2027-01-02T08:28:01.659090+00:00",
+  "generated_at": "2027-01-02T08:33:03.350598+00:00",
   "strategy": "BITVAVO_SPONSOR_v04",
-  "latest_timestamp": "2027-01-02T09:15:01+01:00",
-  "film_timestamp": "2027-01-02T08:27:01.907040+00:00",
+  "latest_timestamp": "2027-01-02T09:30:01+01:00",
+  "film_timestamp": "2027-01-02T08:32:01.666759+00:00",
   "trigger": {
-    "direction": null,
-    "target_legs": 0,
+    "direction": "LONG",
+    "target_legs": 2,
     "breadth_5m": {
-      "green": 0,
-      "red": 23,
-      "flat": 4
+      "green": 21,
+      "red": 0,
+      "flat": 6
     },
     "breadth_15m": {
-      "green": 1,
-      "red": 26,
-      "flat": 0
+      "green": 18,
+      "red": 5,
+      "flat": 4
     },
     "breadth_60m": {
-      "green": 0,
-      "red": 26,
-      "flat": 1
+      "green": 3,
+      "red": 22,
+      "flat": 2
     }
   },
-  "opened_this_run": [],
+  "opened_this_run": [
+    "QNT"
+  ],
   "start_pot_eur": 20.0,
   "realized_gross_eur": 58.0663,
   "open_pnl_eur": 0.0,
@@ -30,9 +32,44 @@
   "estimated_cost_per_closed_trade_eur": 0.09,
   "estimated_costs_eur": 46.62,
   "paper_equity_est_net_eur": 31.4463,
-  "open_count": 0,
+  "open_count": 1,
   "closed_count": 518,
-  "open_legs": [],
+  "open_legs": [
+    {
+      "coin": "QNT",
+      "direction": "LONG",
+      "entry_eur": 109.52561669829221,
+      "current_eur": 109.52561669829221,
+      "spot_return_pct": 0.0,
+      "leveraged_return_pct": 0.0,
+      "open_pnl_eur": 0.0,
+      "roll_active": false,
+      "roll_stop_eur": null,
+      "entry_time": "2027-01-02T08:33:03.350028+00:00",
+      "entry_breadth": {
+        "5m": {
+          "green": 21,
+          "red": 0,
+          "flat": 6
+        },
+        "15m": {
+          "green": 18,
+          "red": 5,
+          "flat": 4
+        },
+        "60m": {
+          "green": 3,
+          "red": 22,
+          "flat": 2
+        }
+      },
+      "entry_move": {
+        "ret_5m_pct": -0.008677542519952564,
+        "ret_15m_pct": 0.3221312902664142,
+        "ret_60m_pct": 0.35708064797075334
+      }
+    }
+  ],
   "closed_legs": [
     {
       "coin": "ONDO",
